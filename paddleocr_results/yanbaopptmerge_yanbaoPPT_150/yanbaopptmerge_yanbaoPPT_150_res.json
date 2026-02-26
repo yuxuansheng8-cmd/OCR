@@ -1,0 +1,294 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/yanbaopptmerge_yanbaoPPT_150.jpg",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "Click To Edit Title Style ",
+            "block_bbox": [
+                32,
+                42,
+                953,
+                132
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "footer",
+            "block_content": "COMPANYLOGOTYPEINSERT ",
+            "block_bbox": [
+                286,
+                1448,
+                605,
+                1471
+            ],
+            "block_id": 1,
+            "block_order": null
+        },
+        {
+            "block_label": "footer",
+            "block_content": "第一PPT模板网：www.1ppt.com ",
+            "block_bbox": [
+                676,
+                1438,
+                1212,
+                1473
+            ],
+            "block_id": 2,
+            "block_order": null
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 14,
+                "label": "footer",
+                "score": 0.6274040341377258,
+                "coordinate": [
+                    676.9107666015625,
+                    1438.426025390625,
+                    1212.0986328125,
+                    1473.084716796875
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.5759428143501282,
+                "coordinate": [
+                    32.409942626953125,
+                    42.57373046875,
+                    953.6204833984375,
+                    132.03732299804688
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "footer",
+                "score": 0.554377019405365,
+                "coordinate": [
+                    286.64385986328125,
+                    1448.691650390625,
+                    605.6837768554688,
+                    1471.447509765625
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    35,
+                    1397
+                ],
+                [
+                    285,
+                    1397
+                ],
+                [
+                    285,
+                    1476
+                ],
+                [
+                    35,
+                    1476
+                ]
+            ],
+            [
+                [
+                    676,
+                    1433
+                ],
+                [
+                    1213,
+                    1435
+                ],
+                [
+                    1213,
+                    1476
+                ],
+                [
+                    675,
+                    1474
+                ]
+            ],
+            [
+                [
+                    287,
+                    1449
+                ],
+                [
+                    608,
+                    1449
+                ],
+                [
+                    608,
+                    1472
+                ],
+                [
+                    287,
+                    1472
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "'LOGO'",
+            "第一PPT模板网：www.1ppt.com",
+            "COMPANYLOGOTYPEINSERT",
+            "Click To Edit Title Style"
+        ],
+        "rec_scores": [
+            0.9158475995063782,
+            0.9455844163894653,
+            0.9782716035842896,
+            0.9527945518493652
+        ],
+        "rec_polys": [
+            [
+                [
+                    35,
+                    1397
+                ],
+                [
+                    285,
+                    1397
+                ],
+                [
+                    285,
+                    1476
+                ],
+                [
+                    35,
+                    1476
+                ]
+            ],
+            [
+                [
+                    676,
+                    1433
+                ],
+                [
+                    1213,
+                    1435
+                ],
+                [
+                    1213,
+                    1476
+                ],
+                [
+                    675,
+                    1474
+                ]
+            ],
+            [
+                [
+                    287,
+                    1449
+                ],
+                [
+                    608,
+                    1449
+                ],
+                [
+                    608,
+                    1472
+                ],
+                [
+                    287,
+                    1472
+                ]
+            ],
+            [
+                [
+                    32,
+                    42
+                ],
+                [
+                    953,
+                    42
+                ],
+                [
+                    953,
+                    132
+                ],
+                [
+                    32,
+                    132
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                35.0,
+                1397.0,
+                285.0,
+                1476.0
+            ],
+            [
+                675.0,
+                1433.0,
+                1213.0,
+                1476.0
+            ],
+            [
+                287.0,
+                1449.0,
+                608.0,
+                1472.0
+            ],
+            [
+                32.409942626953125,
+                42.57373046875,
+                953.6204833984375,
+                132.03732299804688
+            ]
+        ]
+    }
+}

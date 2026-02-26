@@ -1,0 +1,674 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/PPT_lecture1_page_005.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2667,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "doc_title",
+            "block_content": "System of f linear equations ",
+            "block_bbox": [
+                188,
+                163,
+                1547,
+                282
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "A collection of one or more equations involving the same variables.Example:",
+            "block_bbox": [
+                186,
+                408,
+                2435,
+                595
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "formula",
+            "block_content": "The system of lineai \\begin{array}{l} 万倌啮心 \\begin{cases}2x_{1}+3x_{2}+4x_{3}=5\\\\\\quad5x_{3}+6x_{4}=7\\end{cases}\\\\\\begin{cases}2x_{1}+3x_{2}+4x_{3}+0x_{4}=5\\\\\\quad0x_{1}+0x_{2}+5x_{3}+6x_{4}=7\\end{cases}\\end{array}",
+            "block_bbox": [
+                874,
+                624,
+                1983,
+                1036
+            ],
+            "block_id": 2,
+            "block_order": 3
+        },
+        {
+            "block_label": "text",
+            "block_content": "Hence it is a system of equations involving the variables $x_{1},x_{2},x_{3},x_{4}$ ",
+            "block_bbox": [
+                187,
+                1064,
+                2474,
+                1145
+            ],
+            "block_id": 3,
+            "block_order": 4
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8732680678367615,
+                "coordinate": [
+                    186.8450927734375,
+                    408.98736572265625,
+                    2435.951171875,
+                    595.2892456054688
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.7947584390640259,
+                "coordinate": [
+                    2070.881591796875,
+                    1077.64892578125,
+                    2465.799560546875,
+                    1145.1083984375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.7497377395629883,
+                "coordinate": [
+                    187.5499267578125,
+                    1064.5115966796875,
+                    2474.748046875,
+                    1145.3719482421875
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.7428708672523499,
+                "coordinate": [
+                    188.289306640625,
+                    163.4744873046875,
+                    1547.02099609375,
+                    282.60784912109375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.5868741273880005,
+                "coordinate": [
+                    210.3702392578125,
+                    623.7047119140625,
+                    1992.0919189453125,
+                    817.1260986328125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.491497278213501,
+                "coordinate": [
+                    206.431396484375,
+                    841.7625732421875,
+                    1832.79150390625,
+                    1035.1986083984375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.4301842749118805,
+                "coordinate": [
+                    209.473388671875,
+                    904.6102294921875,
+                    860.06201171875,
+                    977.9068603515625
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.33482804894447327,
+                "coordinate": [
+                    874.7491455078125,
+                    624.3037109375,
+                    1983.9293212890625,
+                    1036.846435546875
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    189,
+                    162
+                ],
+                [
+                    729,
+                    156
+                ],
+                [
+                    730,
+                    293
+                ],
+                [
+                    191,
+                    299
+                ]
+            ],
+            [
+                [
+                    660,
+                    157
+                ],
+                [
+                    1561,
+                    165
+                ],
+                [
+                    1560,
+                    292
+                ],
+                [
+                    659,
+                    284
+                ]
+            ],
+            [
+                [
+                    191,
+                    407
+                ],
+                [
+                    2447,
+                    407
+                ],
+                [
+                    2447,
+                    494
+                ],
+                [
+                    191,
+                    494
+                ]
+            ],
+            [
+                [
+                    197,
+                    519
+                ],
+                [
+                    504,
+                    519
+                ],
+                [
+                    504,
+                    602
+                ],
+                [
+                    197,
+                    602
+                ]
+            ],
+            [
+                [
+                    214,
+                    683
+                ],
+                [
+                    888,
+                    685
+                ],
+                [
+                    887,
+                    767
+                ],
+                [
+                    214,
+                    765
+                ]
+            ],
+            [
+                [
+                    218,
+                    904
+                ],
+                [
+                    867,
+                    908
+                ],
+                [
+                    866,
+                    979
+                ],
+                [
+                    218,
+                    976
+                ]
+            ],
+            [
+                [
+                    196,
+                    1061
+                ],
+                [
+                    2065,
+                    1061
+                ],
+                [
+                    2065,
+                    1148
+                ],
+                [
+                    196,
+                    1148
+                ]
+            ],
+            [
+                [
+                    2473,
+                    1122
+                ],
+                [
+                    2483,
+                    1122
+                ],
+                [
+                    2483,
+                    1130
+                ],
+                [
+                    2473,
+                    1130
+                ]
+            ],
+            [
+                [
+                    2070,
+                    1077
+                ],
+                [
+                    2465,
+                    1077
+                ],
+                [
+                    2465,
+                    1145
+                ],
+                [
+                    2070,
+                    1145
+                ]
+            ],
+            [
+                [
+                    874,
+                    624
+                ],
+                [
+                    1983,
+                    624
+                ],
+                [
+                    1983,
+                    1036
+                ],
+                [
+                    874,
+                    1036
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "System of",
+            "f linear equations",
+            "A collection of one or more equations involving the same variables.",
+            "Example:",
+            "The system of lineai",
+            "can be rewritten as",
+            "Hence it is a system of equations involving the variables",
+            "口",
+            "x_{1},x_{2},x_{3},x_{4}",
+            "\\begin{array}{l} 万倌啮心 \\begin{cases}2x_{1}+3x_{2}+4x_{3}=5\\\\\\quad5x_{3}+6x_{4}=7\\end{cases}\\\\\\begin{cases}2x_{1}+3x_{2}+4x_{3}+0x_{4}=5\\\\\\quad0x_{1}+0x_{2}+5x_{3}+6x_{4}=7\\end{cases}\\end{array}"
+        ],
+        "rec_scores": [
+            0.978628396987915,
+            0.9921150207519531,
+            0.9869725108146667,
+            0.9984712600708008,
+            0.9428510665893555,
+            0.9778856039047241,
+            0.9760050177574158,
+            0.20319882035255432,
+            1,
+            1
+        ],
+        "rec_polys": [
+            [
+                [
+                    189,
+                    162
+                ],
+                [
+                    729,
+                    156
+                ],
+                [
+                    730,
+                    293
+                ],
+                [
+                    191,
+                    299
+                ]
+            ],
+            [
+                [
+                    660,
+                    157
+                ],
+                [
+                    1561,
+                    165
+                ],
+                [
+                    1560,
+                    292
+                ],
+                [
+                    659,
+                    284
+                ]
+            ],
+            [
+                [
+                    191,
+                    407
+                ],
+                [
+                    2447,
+                    407
+                ],
+                [
+                    2447,
+                    494
+                ],
+                [
+                    191,
+                    494
+                ]
+            ],
+            [
+                [
+                    197,
+                    519
+                ],
+                [
+                    504,
+                    519
+                ],
+                [
+                    504,
+                    602
+                ],
+                [
+                    197,
+                    602
+                ]
+            ],
+            [
+                [
+                    214,
+                    683
+                ],
+                [
+                    888,
+                    685
+                ],
+                [
+                    887,
+                    767
+                ],
+                [
+                    214,
+                    765
+                ]
+            ],
+            [
+                [
+                    218,
+                    904
+                ],
+                [
+                    867,
+                    908
+                ],
+                [
+                    866,
+                    979
+                ],
+                [
+                    218,
+                    976
+                ]
+            ],
+            [
+                [
+                    196,
+                    1061
+                ],
+                [
+                    2065,
+                    1061
+                ],
+                [
+                    2065,
+                    1148
+                ],
+                [
+                    196,
+                    1148
+                ]
+            ],
+            [
+                [
+                    2473,
+                    1122
+                ],
+                [
+                    2483,
+                    1122
+                ],
+                [
+                    2483,
+                    1130
+                ],
+                [
+                    2473,
+                    1130
+                ]
+            ],
+            [
+                [
+                    2070,
+                    1077
+                ],
+                [
+                    2465,
+                    1077
+                ],
+                [
+                    2465,
+                    1145
+                ],
+                [
+                    2070,
+                    1145
+                ]
+            ],
+            [
+                [
+                    874,
+                    624
+                ],
+                [
+                    1983,
+                    624
+                ],
+                [
+                    1983,
+                    1036
+                ],
+                [
+                    874,
+                    1036
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                189.0,
+                156.0,
+                730.0,
+                299.0
+            ],
+            [
+                659.0,
+                157.0,
+                1561.0,
+                292.0
+            ],
+            [
+                191.0,
+                407.0,
+                2447.0,
+                494.0
+            ],
+            [
+                197.0,
+                519.0,
+                504.0,
+                602.0
+            ],
+            [
+                214.0,
+                683.0,
+                888.0,
+                767.0
+            ],
+            [
+                218.0,
+                904.0,
+                867.0,
+                979.0
+            ],
+            [
+                196.0,
+                1061.0,
+                2065.0,
+                1148.0
+            ],
+            [
+                2473.0,
+                1122.0,
+                2483.0,
+                1130.0
+            ],
+            [
+                2070.881591796875,
+                1077.64892578125,
+                2465.799560546875,
+                1145.1083984375
+            ],
+            [
+                874.7491455078125,
+                624.3037109375,
+                1983.9293212890625,
+                1036.846435546875
+            ]
+        ]
+    },
+    "formula_res_list": [
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "x_{1},x_{2},x_{3},x_{4}",
+            "formula_region_id": 1,
+            "dt_polys": [
+                2070.881591796875,
+                1077.64892578125,
+                2465.799560546875,
+                1145.1083984375
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\begin{array}{l} 万倌啮心 \\begin{cases}2x_{1}+3x_{2}+4x_{3}=5\\\\\\quad5x_{3}+6x_{4}=7\\end{cases}\\\\\\begin{cases}2x_{1}+3x_{2}+4x_{3}+0x_{4}=5\\\\\\quad0x_{1}+0x_{2}+5x_{3}+6x_{4}=7\\end{cases}\\end{array}",
+            "formula_region_id": 2,
+            "dt_polys": [
+                874.7491455078125,
+                624.3037109375,
+                1983.9293212890625,
+                1036.846435546875
+            ]
+        }
+    ]
+}

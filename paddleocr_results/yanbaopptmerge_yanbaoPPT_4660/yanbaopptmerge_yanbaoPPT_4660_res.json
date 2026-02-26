@@ -1,0 +1,403 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/yanbaopptmerge_yanbaoPPT_4660.jpg",
+    "page_index": null,
+    "page_count": null,
+    "width": 2667,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "image",
+            "block_content": "活动内\n\n容\n\n",
+            "block_bbox": [
+                893,
+                0,
+                1837,
+                394
+            ],
+            "block_id": 0,
+            "block_order": null
+        },
+        {
+            "block_label": "text",
+            "block_content": "艾滋病宣传活动内容：艾滋病知识宣传活动，将艾滋病相关知识对居民进行讲解，提高大家对艾滋病的认识，能更好的关爱艾滋病患者和积极地预防艾滋病。",
+            "block_bbox": [
+                311,
+                485,
+                2354,
+                610
+            ],
+            "block_id": 1,
+            "block_order": 1
+        },
+        {
+            "block_label": "image",
+            "block_content": "AIbSX A ",
+            "block_bbox": [
+                292,
+                672,
+                2368,
+                1201
+            ],
+            "block_id": 2,
+            "block_order": null
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9292851686477661,
+                "coordinate": [
+                    311.17120361328125,
+                    485.1617431640625,
+                    2354.97509765625,
+                    610.0926513671875
+                ]
+            },
+            {
+                "cls_id": 1,
+                "label": "image",
+                "score": 0.7734165787696838,
+                "coordinate": [
+                    893.5717163085938,
+                    0.0382843017578125,
+                    1837.87744140625,
+                    394.6221923828125
+                ]
+            },
+            {
+                "cls_id": 1,
+                "label": "image",
+                "score": 0.6609635949134827,
+                "coordinate": [
+                    292.817626953125,
+                    672.8331298828125,
+                    2368.81591796875,
+                    1201.6727294921875
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    1128,
+                    60
+                ],
+                [
+                    1464,
+                    58
+                ],
+                [
+                    1465,
+                    164
+                ],
+                [
+                    1129,
+                    167
+                ]
+            ],
+            [
+                [
+                    1245,
+                    166
+                ],
+                [
+                    1353,
+                    166
+                ],
+                [
+                    1353,
+                    273
+                ],
+                [
+                    1245,
+                    273
+                ]
+            ],
+            [
+                [
+                    396,
+                    480
+                ],
+                [
+                    2360,
+                    478
+                ],
+                [
+                    2360,
+                    552
+                ],
+                [
+                    396,
+                    554
+                ]
+            ],
+            [
+                [
+                    310,
+                    546
+                ],
+                [
+                    2170,
+                    551
+                ],
+                [
+                    2170,
+                    624
+                ],
+                [
+                    310,
+                    620
+                ]
+            ],
+            [
+                [
+                    192,
+                    640
+                ],
+                [
+                    1495,
+                    682
+                ],
+                [
+                    1474,
+                    1331
+                ],
+                [
+                    171,
+                    1289
+                ]
+            ],
+            [
+                [
+                    1363,
+                    1108
+                ],
+                [
+                    1601,
+                    1089
+                ],
+                [
+                    1608,
+                    1175
+                ],
+                [
+                    1370,
+                    1194
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "活动内",
+            "容",
+            "艾滋病宣传活动内容：艾滋病知识宣传活动，将艾滋病相关知识对居民进行讲解",
+            "，提高大家对艾滋病的认识，能更好的关爱艾滋病患者和积极地预防艾滋病。",
+            "AIbSX",
+            "A"
+        ],
+        "rec_scores": [
+            0.9960677623748779,
+            0.9972979426383972,
+            0.9985639452934265,
+            0.9991602301597595,
+            0.5957862138748169,
+            0.2546660006046295
+        ],
+        "rec_polys": [
+            [
+                [
+                    1128,
+                    60
+                ],
+                [
+                    1464,
+                    58
+                ],
+                [
+                    1465,
+                    164
+                ],
+                [
+                    1129,
+                    167
+                ]
+            ],
+            [
+                [
+                    1245,
+                    166
+                ],
+                [
+                    1353,
+                    166
+                ],
+                [
+                    1353,
+                    273
+                ],
+                [
+                    1245,
+                    273
+                ]
+            ],
+            [
+                [
+                    396,
+                    480
+                ],
+                [
+                    2360,
+                    478
+                ],
+                [
+                    2360,
+                    552
+                ],
+                [
+                    396,
+                    554
+                ]
+            ],
+            [
+                [
+                    310,
+                    546
+                ],
+                [
+                    2170,
+                    551
+                ],
+                [
+                    2170,
+                    624
+                ],
+                [
+                    310,
+                    620
+                ]
+            ],
+            [
+                [
+                    192,
+                    640
+                ],
+                [
+                    1495,
+                    682
+                ],
+                [
+                    1474,
+                    1331
+                ],
+                [
+                    171,
+                    1289
+                ]
+            ],
+            [
+                [
+                    1363,
+                    1108
+                ],
+                [
+                    1601,
+                    1089
+                ],
+                [
+                    1608,
+                    1175
+                ],
+                [
+                    1370,
+                    1194
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                1128,
+                58,
+                1465,
+                167
+            ],
+            [
+                1245,
+                166,
+                1353,
+                273
+            ],
+            [
+                396,
+                478,
+                2360,
+                554
+            ],
+            [
+                310,
+                546,
+                2170,
+                624
+            ],
+            [
+                171,
+                640,
+                1495,
+                1331
+            ],
+            [
+                1363,
+                1089,
+                1608,
+                1194
+            ]
+        ]
+    }
+}

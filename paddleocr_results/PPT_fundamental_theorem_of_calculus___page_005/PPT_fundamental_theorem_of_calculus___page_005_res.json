@@ -1,0 +1,539 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/PPT_fundamental_theorem_of_calculus___page_005.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "Generally, this is what we could do:",
+            "block_bbox": [
+                68,
+                20,
+                1361,
+                104
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\begin{array}{l}\\text{Area of}1\\text{rectangle}\\approx f(x)\\times h\\\\f(x)\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text}\\text\\text{\\text}\\text\\text{}\\text\\text{}\\text\\text{\\text}\\text\\text{}\\text\\text{}\\text\\text\\text{}\\text\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text\\text}\\text\\text{\\text}\\text{\\text}\\text\\text{}\\text\\text\\text{}\\text\\text{\\text}\\text\\text{\\text}\\text\\text\\text{}\\text\\text\\text{}\\text\\text\\text{}\\text\\text\\text{}\\text\\text\\text{}\\text\\text\\text\\text{}\\text\\text\\text\\text{}\\text\\text{}\\text\\text\\text\\text ",
+            "block_bbox": [
+                61,
+                144,
+                1508,
+                780
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "text",
+            "block_content": "Actual area under the $\\mathrm{curve}=\\lim_{\\mathrm{h}\\to0}f(x)\\times h$ ",
+            "block_bbox": [
+                56,
+                897,
+                1645,
+                1057
+            ],
+            "block_id": 2,
+            "block_order": 3
+        },
+        {
+            "block_label": "text",
+            "block_content": "which is written as $\\int f(x)d x$ \n( but evaluating this limit is incredibly complicated)",
+            "block_bbox": [
+                55,
+                1104,
+                1910,
+                1352
+            ],
+            "block_id": 3,
+            "block_order": 4
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.6626336574554443,
+                "coordinate": [
+                    61.1837158203125,
+                    144.102294921875,
+                    1508.343505859375,
+                    780.9136962890625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.6418003439903259,
+                "coordinate": [
+                    68.45379638671875,
+                    20.63146209716797,
+                    1361.607177734375,
+                    104.53653717041016
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.6149633526802063,
+                "coordinate": [
+                    875.6973266601562,
+                    898.05078125,
+                    1642.84423828125,
+                    1057.328857421875
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.5413897633552551,
+                "coordinate": [
+                    789.18994140625,
+                    1100.48876953125,
+                    1106.483642578125,
+                    1244.28271484375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.45259180665016174,
+                "coordinate": [
+                    62.31195068359375,
+                    1259.0997314453125,
+                    1909.630126953125,
+                    1350.7427978515625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.4497826397418976,
+                "coordinate": [
+                    55.9072265625,
+                    1104.253662109375,
+                    1910.6953125,
+                    1352.870849609375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.4459177255630493,
+                "coordinate": [
+                    56.7994384765625,
+                    897.22998046875,
+                    1645.8763427734375,
+                    1057.066650390625
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    77,
+                    24
+                ],
+                [
+                    1361,
+                    18
+                ],
+                [
+                    1361,
+                    106
+                ],
+                [
+                    78,
+                    112
+                ]
+            ],
+            [
+                [
+                    64,
+                    905
+                ],
+                [
+                    865,
+                    901
+                ],
+                [
+                    865,
+                    983
+                ],
+                [
+                    65,
+                    986
+                ]
+            ],
+            [
+                [
+                    64,
+                    1149
+                ],
+                [
+                    756,
+                    1153
+                ],
+                [
+                    756,
+                    1239
+                ],
+                [
+                    63,
+                    1235
+                ]
+            ],
+            [
+                [
+                    66,
+                    1258
+                ],
+                [
+                    1919,
+                    1258
+                ],
+                [
+                    1919,
+                    1358
+                ],
+                [
+                    66,
+                    1358
+                ]
+            ],
+            [
+                [
+                    61,
+                    144
+                ],
+                [
+                    1508,
+                    144
+                ],
+                [
+                    1508,
+                    780
+                ],
+                [
+                    61,
+                    780
+                ]
+            ],
+            [
+                [
+                    875,
+                    898
+                ],
+                [
+                    1642,
+                    898
+                ],
+                [
+                    1642,
+                    1057
+                ],
+                [
+                    875,
+                    1057
+                ]
+            ],
+            [
+                [
+                    789,
+                    1100
+                ],
+                [
+                    1106,
+                    1100
+                ],
+                [
+                    1106,
+                    1244
+                ],
+                [
+                    789,
+                    1244
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "Generally, this is what we could do:",
+            "Actual area under the",
+            "which is written as",
+            "( but evaluating this limit is incredibly complicated)",
+            "\\begin{array}{l}\\text{Area of}1\\text{rectangle}\\approx f(x)\\times h\\\\f(x)\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text}\\text\\text{\\text}\\text\\text{}\\text\\text{}\\text\\text{\\text}\\text\\text{}\\text\\text{}\\text\\text\\text{}\\text\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text\\text}\\text\\text{\\text}\\text{\\text}\\text\\text{}\\text\\text\\text{}\\text\\text{\\text}\\text\\text{\\text}\\text\\text\\text{}\\text\\text\\text{}\\text\\text\\text{}\\text\\text\\text{}\\text\\text\\text{}\\text\\text\\text\\text{}\\text\\text\\text\\text{}\\text\\text{}\\text\\text\\text\\text ",
+            "\\mathrm{curve}=\\lim_{\\mathrm{h}\\to0}f(x)\\times h",
+            "\\int f(x)d x"
+        ],
+        "rec_scores": [
+            0.9702104926109314,
+            0.9762110710144043,
+            0.985757052898407,
+            0.9729244709014893,
+            1,
+            1,
+            1
+        ],
+        "rec_polys": [
+            [
+                [
+                    77,
+                    24
+                ],
+                [
+                    1361,
+                    18
+                ],
+                [
+                    1361,
+                    106
+                ],
+                [
+                    78,
+                    112
+                ]
+            ],
+            [
+                [
+                    64,
+                    905
+                ],
+                [
+                    865,
+                    901
+                ],
+                [
+                    865,
+                    983
+                ],
+                [
+                    65,
+                    986
+                ]
+            ],
+            [
+                [
+                    64,
+                    1149
+                ],
+                [
+                    756,
+                    1153
+                ],
+                [
+                    756,
+                    1239
+                ],
+                [
+                    63,
+                    1235
+                ]
+            ],
+            [
+                [
+                    66,
+                    1258
+                ],
+                [
+                    1919,
+                    1258
+                ],
+                [
+                    1919,
+                    1358
+                ],
+                [
+                    66,
+                    1358
+                ]
+            ],
+            [
+                [
+                    61,
+                    144
+                ],
+                [
+                    1508,
+                    144
+                ],
+                [
+                    1508,
+                    780
+                ],
+                [
+                    61,
+                    780
+                ]
+            ],
+            [
+                [
+                    875,
+                    898
+                ],
+                [
+                    1642,
+                    898
+                ],
+                [
+                    1642,
+                    1057
+                ],
+                [
+                    875,
+                    1057
+                ]
+            ],
+            [
+                [
+                    789,
+                    1100
+                ],
+                [
+                    1106,
+                    1100
+                ],
+                [
+                    1106,
+                    1244
+                ],
+                [
+                    789,
+                    1244
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                77.0,
+                18.0,
+                1361.0,
+                112.0
+            ],
+            [
+                64.0,
+                901.0,
+                865.0,
+                986.0
+            ],
+            [
+                63.0,
+                1149.0,
+                756.0,
+                1239.0
+            ],
+            [
+                66.0,
+                1258.0,
+                1919.0,
+                1358.0
+            ],
+            [
+                61.1837158203125,
+                144.102294921875,
+                1508.343505859375,
+                780.9136962890625
+            ],
+            [
+                875.6973266601562,
+                898.05078125,
+                1642.84423828125,
+                1057.328857421875
+            ],
+            [
+                789.18994140625,
+                1100.48876953125,
+                1106.483642578125,
+                1244.28271484375
+            ]
+        ]
+    },
+    "formula_res_list": [
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\begin{array}{l}\\text{Area of}1\\text{rectangle}\\approx f(x)\\times h\\\\f(x)\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text}\\text\\text{\\text}\\text\\text{}\\text\\text{}\\text\\text{\\text}\\text\\text{}\\text\\text{}\\text\\text\\text{}\\text\\text\\text{}\\text\\text{}\\text\\text{}\\text\\text\\text}\\text\\text{\\text}\\text{\\text}\\text\\text{}\\text\\text\\text{}\\text\\text{\\text}\\text\\text{\\text}\\text\\text\\text{}\\text\\text\\text{}\\text\\text\\text{}\\text\\text\\text{}\\text\\text\\text{}\\text\\text\\text\\text{}\\text\\text\\text\\text{}\\text\\text{}\\text\\text\\text\\text ",
+            "formula_region_id": 1,
+            "dt_polys": [
+                61.1837158203125,
+                144.102294921875,
+                1508.343505859375,
+                780.9136962890625
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\mathrm{curve}=\\lim_{\\mathrm{h}\\to0}f(x)\\times h",
+            "formula_region_id": 2,
+            "dt_polys": [
+                875.6973266601562,
+                898.05078125,
+                1642.84423828125,
+                1057.328857421875
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\int f(x)d x",
+            "formula_region_id": 3,
+            "dt_polys": [
+                789.18994140625,
+                1100.48876953125,
+                1106.483642578125,
+                1244.28271484375
+            ]
+        }
+    ]
+}

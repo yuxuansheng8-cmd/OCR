@@ -1,0 +1,380 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/yanbaopptmerge_yanbaoPPT_770.jpg",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1125,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "组成燃料的主要元素一碳",
+            "block_bbox": [
+                437,
+                326,
+                1559,
+                436
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "image",
+            "block_content": "第一PPT模板网-WWW.1PPT.COM JUUU 初中化学",
+            "block_bbox": [
+                5,
+                657,
+                1998,
+                1121
+            ],
+            "block_id": 1,
+            "block_order": null
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 1,
+                "label": "image",
+                "score": 0.5906291007995605,
+                "coordinate": [
+                    5.65069580078125,
+                    657.5897216796875,
+                    1998.04931640625,
+                    1121.3216552734375
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.48653343319892883,
+                "coordinate": [
+                    437.81353759765625,
+                    326.63616943359375,
+                    1559.73193359375,
+                    436.6756591796875
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    1446,
+                    65
+                ],
+                [
+                    1597,
+                    111
+                ],
+                [
+                    1575,
+                    186
+                ],
+                [
+                    1423,
+                    140
+                ]
+            ],
+            [
+                [
+                    426,
+                    313
+                ],
+                [
+                    1575,
+                    318
+                ],
+                [
+                    1574,
+                    462
+                ],
+                [
+                    425,
+                    458
+                ]
+            ],
+            [
+                [
+                    1391,
+                    518
+                ],
+                [
+                    1468,
+                    529
+                ],
+                [
+                    1462,
+                    572
+                ],
+                [
+                    1384,
+                    561
+                ]
+            ],
+            [
+                [
+                    520,
+                    848
+                ],
+                [
+                    1476,
+                    848
+                ],
+                [
+                    1476,
+                    915
+                ],
+                [
+                    520,
+                    915
+                ]
+            ],
+            [
+                [
+                    0,
+                    967
+                ],
+                [
+                    203,
+                    967
+                ],
+                [
+                    203,
+                    1079
+                ],
+                [
+                    0,
+                    1079
+                ]
+            ],
+            [
+                [
+                    1805,
+                    987
+                ],
+                [
+                    1981,
+                    987
+                ],
+                [
+                    1981,
+                    1042
+                ],
+                [
+                    1805,
+                    1042
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "C3H8",
+            "组成燃料的主要元素一碳",
+            "3C0",
+            "第一PPT模板网-WWW.1PPT.COM",
+            "JUUU",
+            "初中化学"
+        ],
+        "rec_scores": [
+            0.8889303803443909,
+            0.9906278848648071,
+            0.9436807632446289,
+            0.97822505235672,
+            0.4523940682411194,
+            0.9973679780960083
+        ],
+        "rec_polys": [
+            [
+                [
+                    1446,
+                    65
+                ],
+                [
+                    1597,
+                    111
+                ],
+                [
+                    1575,
+                    186
+                ],
+                [
+                    1423,
+                    140
+                ]
+            ],
+            [
+                [
+                    426,
+                    313
+                ],
+                [
+                    1575,
+                    318
+                ],
+                [
+                    1574,
+                    462
+                ],
+                [
+                    425,
+                    458
+                ]
+            ],
+            [
+                [
+                    1391,
+                    518
+                ],
+                [
+                    1468,
+                    529
+                ],
+                [
+                    1462,
+                    572
+                ],
+                [
+                    1384,
+                    561
+                ]
+            ],
+            [
+                [
+                    520,
+                    848
+                ],
+                [
+                    1476,
+                    848
+                ],
+                [
+                    1476,
+                    915
+                ],
+                [
+                    520,
+                    915
+                ]
+            ],
+            [
+                [
+                    0,
+                    967
+                ],
+                [
+                    203,
+                    967
+                ],
+                [
+                    203,
+                    1079
+                ],
+                [
+                    0,
+                    1079
+                ]
+            ],
+            [
+                [
+                    1805,
+                    987
+                ],
+                [
+                    1981,
+                    987
+                ],
+                [
+                    1981,
+                    1042
+                ],
+                [
+                    1805,
+                    1042
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                1423,
+                65,
+                1597,
+                186
+            ],
+            [
+                425,
+                313,
+                1575,
+                462
+            ],
+            [
+                1384,
+                518,
+                1468,
+                572
+            ],
+            [
+                520,
+                848,
+                1476,
+                915
+            ],
+            [
+                0,
+                967,
+                203,
+                1079
+            ],
+            [
+                1805,
+                987,
+                1981,
+                1042
+            ]
+        ]
+    }
+}

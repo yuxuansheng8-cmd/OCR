@@ -1,0 +1,1172 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/PPT_MMAT5390Lecture1_page_023.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "What is a digital image?",
+            "block_bbox": [
+                476,
+                49,
+                1421,
+                135
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Mathematical definition:",
+            "block_bbox": [
+                47,
+                216,
+                832,
+                269
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "text",
+            "block_content": "A2D((grayscale) digital image is a 2D function defined on a 2D domain (usually rectangular domain):",
+            "block_bbox": [
+                142,
+                297,
+                1883,
+                409
+            ],
+            "block_id": 2,
+            "block_order": 3
+        },
+        {
+            "block_label": "formula",
+            "block_content": "f:\\Omega\\to\\mathbb{R}",
+            "block_bbox": [
+                757,
+                447,
+                1098,
+                519
+            ],
+            "block_id": 3,
+            "block_order": 4
+        },
+        {
+            "block_label": "text",
+            "block_content": "$f(x,y)$ is called the brightness/intensity/grey level;",
+            "block_bbox": [
+                142,
+                570,
+                1447,
+                626
+            ],
+            "block_id": 4,
+            "block_order": 5
+        },
+        {
+            "block_label": "text",
+            "block_content": "$(\\mathbf{x},\\mathbf{y})$ is the spatial coordinates of the image.",
+            "block_bbox": [
+                143,
+                648,
+                1256,
+                698
+            ],
+            "block_id": 5,
+            "block_order": 6
+        },
+        {
+            "block_label": "text",
+            "block_content": "■Thus, a 2D digital image looks like this:",
+            "block_bbox": [
+                145,
+                719,
+                1155,
+                770
+            ],
+            "block_id": 6,
+            "block_order": 7
+        },
+        {
+            "block_label": "formula",
+            "block_content": "f(x,y)=\\begin{bmatrix}f(1,1)&f(1,2)&\\ldots&f(1,N)\\\\f(2,1)&f(2,2)&\\ldots&f(2,N)\\\\\\vdots&\\vdots&&\\vdots\\\\f(N,1)&f(N,2)&\\ldots&f(N,N)\\end{bmatrix}",
+            "block_bbox": [
+                458,
+                799,
+                1453,
+                1082
+            ],
+            "block_id": 7,
+            "block_order": 8
+        },
+        {
+            "block_label": "text",
+            "block_content": "Each element in the matrix is called pixel (picture element);",
+            "block_bbox": [
+                144,
+                1151,
+                1623,
+                1201
+            ],
+            "block_id": 8,
+            "block_order": 9
+        },
+        {
+            "block_label": "text",
+            "block_content": "Usually,$0\\leq f(x,y)\\leq G-1\\quad{\\mathrm{\\boldmath~{\\sf~a n d}~}}\\left(N=2^{n},G=2^{m}\\right)$ ",
+            "block_bbox": [
+                143,
+                1221,
+                1412,
+                1277
+            ],
+            "block_id": 9,
+            "block_order": 10
+        },
+        {
+            "block_label": "text",
+            "block_content": "IMAGE PROCESSING ISRELATED TOLINEAR ALGEBRA!!",
+            "block_bbox": [
+                218,
+                1351,
+                1783,
+                1405
+            ],
+            "block_id": 10,
+            "block_order": 11
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9685128927230835,
+                "coordinate": [
+                    142.47332763671875,
+                    297.081787109375,
+                    1883.23486328125,
+                    409.9202880859375
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.9654707908630371,
+                "coordinate": [
+                    458.21484375,
+                    799.688720703125,
+                    1453.3607177734375,
+                    1082.305908203125
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.9544004201889038,
+                "coordinate": [
+                    757.375732421875,
+                    447.87933349609375,
+                    1098.6578369140625,
+                    519.95849609375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9374644160270691,
+                "coordinate": [
+                    142.008544921875,
+                    570.43603515625,
+                    1447.26220703125,
+                    626.177490234375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9365649223327637,
+                "coordinate": [
+                    143.48883056640625,
+                    648.19482421875,
+                    1256.38330078125,
+                    698.592041015625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9317774772644043,
+                "coordinate": [
+                    145.60757446289062,
+                    719.053466796875,
+                    1155.0677490234375,
+                    770.197021484375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9306084513664246,
+                "coordinate": [
+                    144.08984375,
+                    1151.466796875,
+                    1623.542236328125,
+                    1201.58056640625
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.8454865217208862,
+                "coordinate": [
+                    47.149444580078125,
+                    216.64108276367188,
+                    832.1195068359375,
+                    269.1128234863281
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8046335577964783,
+                "coordinate": [
+                    143.49505615234375,
+                    1221.041015625,
+                    1412.885498046875,
+                    1277.6494140625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.7706150412559509,
+                "coordinate": [
+                    218.3712158203125,
+                    1351.043212890625,
+                    1783.7159423828125,
+                    1405.090087890625
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.7050135731697083,
+                "coordinate": [
+                    210.1881103515625,
+                    569.2738037109375,
+                    357.15966796875,
+                    623.2635498046875
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.5182324647903442,
+                "coordinate": [
+                    476.1080322265625,
+                    49.80465316772461,
+                    1421.993408203125,
+                    135.7012939453125
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.4760281443595886,
+                "coordinate": [
+                    212.44761657714844,
+                    650.4949951171875,
+                    317.65087890625,
+                    701.7789306640625
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.3610558807849884,
+                "coordinate": [
+                    408.3511962890625,
+                    1221.015625,
+                    1409.40087890625,
+                    1278.25439453125
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    472,
+                    42
+                ],
+                [
+                    1435,
+                    48
+                ],
+                [
+                    1434,
+                    150
+                ],
+                [
+                    472,
+                    143
+                ]
+            ],
+            [
+                [
+                    126,
+                    213
+                ],
+                [
+                    831,
+                    215
+                ],
+                [
+                    831,
+                    276
+                ],
+                [
+                    126,
+                    274
+                ]
+            ],
+            [
+                [
+                    213,
+                    300
+                ],
+                [
+                    361,
+                    300
+                ],
+                [
+                    361,
+                    350
+                ],
+                [
+                    213,
+                    350
+                ]
+            ],
+            [
+                [
+                    334,
+                    297
+                ],
+                [
+                    1893,
+                    292
+                ],
+                [
+                    1893,
+                    353
+                ],
+                [
+                    334,
+                    358
+                ]
+            ],
+            [
+                [
+                    212,
+                    358
+                ],
+                [
+                    920,
+                    356
+                ],
+                [
+                    920,
+                    418
+                ],
+                [
+                    212,
+                    420
+                ]
+            ],
+            [
+                [
+                    400,
+                    571
+                ],
+                [
+                    1451,
+                    575
+                ],
+                [
+                    1450,
+                    635
+                ],
+                [
+                    400,
+                    632
+                ]
+            ],
+            [
+                [
+                    322,
+                    642
+                ],
+                [
+                    1260,
+                    645
+                ],
+                [
+                    1260,
+                    709
+                ],
+                [
+                    322,
+                    706
+                ]
+            ],
+            [
+                [
+                    210,
+                    717
+                ],
+                [
+                    1157,
+                    717
+                ],
+                [
+                    1157,
+                    778
+                ],
+                [
+                    210,
+                    778
+                ]
+            ],
+            [
+                [
+                    155,
+                    744
+                ],
+                [
+                    174,
+                    744
+                ],
+                [
+                    174,
+                    762
+                ],
+                [
+                    155,
+                    762
+                ]
+            ],
+            [
+                [
+                    210,
+                    1148
+                ],
+                [
+                    1624,
+                    1151
+                ],
+                [
+                    1624,
+                    1208
+                ],
+                [
+                    210,
+                    1205
+                ]
+            ],
+            [
+                [
+                    212,
+                    1220
+                ],
+                [
+                    410,
+                    1225
+                ],
+                [
+                    408,
+                    1282
+                ],
+                [
+                    210,
+                    1277
+                ]
+            ],
+            [
+                [
+                    227,
+                    1355
+                ],
+                [
+                    1785,
+                    1355
+                ],
+                [
+                    1785,
+                    1409
+                ],
+                [
+                    227,
+                    1409
+                ]
+            ],
+            [
+                [
+                    458,
+                    799
+                ],
+                [
+                    1453,
+                    799
+                ],
+                [
+                    1453,
+                    1082
+                ],
+                [
+                    458,
+                    1082
+                ]
+            ],
+            [
+                [
+                    757,
+                    447
+                ],
+                [
+                    1098,
+                    447
+                ],
+                [
+                    1098,
+                    519
+                ],
+                [
+                    757,
+                    519
+                ]
+            ],
+            [
+                [
+                    210,
+                    569
+                ],
+                [
+                    357,
+                    569
+                ],
+                [
+                    357,
+                    623
+                ],
+                [
+                    210,
+                    623
+                ]
+            ],
+            [
+                [
+                    212,
+                    650
+                ],
+                [
+                    317,
+                    650
+                ],
+                [
+                    317,
+                    701
+                ],
+                [
+                    212,
+                    701
+                ]
+            ],
+            [
+                [
+                    408,
+                    1221
+                ],
+                [
+                    1409,
+                    1221
+                ],
+                [
+                    1409,
+                    1278
+                ],
+                [
+                    408,
+                    1278
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "What is a digital image?",
+            "Mathematical definition:",
+            "A2D(",
+            "(grayscale) digital image is a 2D function defined on a 2D domain",
+            "(usually rectangular domain):",
+            "is called the brightness/intensity/grey level;",
+            "is the spatial coordinates of the image.",
+            "Thus, a 2D digital image looks like this:",
+            "■",
+            "Each element in the matrix is called pixel (picture element);",
+            "Usually,",
+            "IMAGE PROCESSING ISRELATED TOLINEAR ALGEBRA!!",
+            "f(x,y)=\\begin{bmatrix}f(1,1)&f(1,2)&\\ldots&f(1,N)\\\\f(2,1)&f(2,2)&\\ldots&f(2,N)\\\\\\vdots&\\vdots&&\\vdots\\\\f(N,1)&f(N,2)&\\ldots&f(N,N)\\end{bmatrix}",
+            "f:\\Omega\\to\\mathbb{R}",
+            "f(x,y)",
+            "(\\mathbf{x},\\mathbf{y})",
+            "0\\leq f(x,y)\\leq G-1\\quad{\\mathrm{\\boldmath~{\\sf~a n d}~}}\\left(N=2^{n},G=2^{m}\\right)"
+        ],
+        "rec_scores": [
+            0.9918956756591797,
+            0.9809792637825012,
+            0.8730294704437256,
+            0.9756909608840942,
+            0.9961565732955933,
+            0.9773715734481812,
+            0.9863075017929077,
+            0.9823200106620789,
+            0.7030983567237854,
+            0.9784703254699707,
+            0.9988782405853271,
+            0.8743524551391602,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "rec_polys": [
+            [
+                [
+                    472,
+                    42
+                ],
+                [
+                    1435,
+                    48
+                ],
+                [
+                    1434,
+                    150
+                ],
+                [
+                    472,
+                    143
+                ]
+            ],
+            [
+                [
+                    126,
+                    213
+                ],
+                [
+                    831,
+                    215
+                ],
+                [
+                    831,
+                    276
+                ],
+                [
+                    126,
+                    274
+                ]
+            ],
+            [
+                [
+                    213,
+                    300
+                ],
+                [
+                    361,
+                    300
+                ],
+                [
+                    361,
+                    350
+                ],
+                [
+                    213,
+                    350
+                ]
+            ],
+            [
+                [
+                    334,
+                    297
+                ],
+                [
+                    1893,
+                    292
+                ],
+                [
+                    1893,
+                    353
+                ],
+                [
+                    334,
+                    358
+                ]
+            ],
+            [
+                [
+                    212,
+                    358
+                ],
+                [
+                    920,
+                    356
+                ],
+                [
+                    920,
+                    418
+                ],
+                [
+                    212,
+                    420
+                ]
+            ],
+            [
+                [
+                    400,
+                    571
+                ],
+                [
+                    1451,
+                    575
+                ],
+                [
+                    1450,
+                    635
+                ],
+                [
+                    400,
+                    632
+                ]
+            ],
+            [
+                [
+                    322,
+                    642
+                ],
+                [
+                    1260,
+                    645
+                ],
+                [
+                    1260,
+                    709
+                ],
+                [
+                    322,
+                    706
+                ]
+            ],
+            [
+                [
+                    210,
+                    717
+                ],
+                [
+                    1157,
+                    717
+                ],
+                [
+                    1157,
+                    778
+                ],
+                [
+                    210,
+                    778
+                ]
+            ],
+            [
+                [
+                    155,
+                    744
+                ],
+                [
+                    174,
+                    744
+                ],
+                [
+                    174,
+                    762
+                ],
+                [
+                    155,
+                    762
+                ]
+            ],
+            [
+                [
+                    210,
+                    1148
+                ],
+                [
+                    1624,
+                    1151
+                ],
+                [
+                    1624,
+                    1208
+                ],
+                [
+                    210,
+                    1205
+                ]
+            ],
+            [
+                [
+                    212,
+                    1220
+                ],
+                [
+                    410,
+                    1225
+                ],
+                [
+                    408,
+                    1282
+                ],
+                [
+                    210,
+                    1277
+                ]
+            ],
+            [
+                [
+                    227,
+                    1355
+                ],
+                [
+                    1785,
+                    1355
+                ],
+                [
+                    1785,
+                    1409
+                ],
+                [
+                    227,
+                    1409
+                ]
+            ],
+            [
+                [
+                    458,
+                    799
+                ],
+                [
+                    1453,
+                    799
+                ],
+                [
+                    1453,
+                    1082
+                ],
+                [
+                    458,
+                    1082
+                ]
+            ],
+            [
+                [
+                    757,
+                    447
+                ],
+                [
+                    1098,
+                    447
+                ],
+                [
+                    1098,
+                    519
+                ],
+                [
+                    757,
+                    519
+                ]
+            ],
+            [
+                [
+                    210,
+                    569
+                ],
+                [
+                    357,
+                    569
+                ],
+                [
+                    357,
+                    623
+                ],
+                [
+                    210,
+                    623
+                ]
+            ],
+            [
+                [
+                    212,
+                    650
+                ],
+                [
+                    317,
+                    650
+                ],
+                [
+                    317,
+                    701
+                ],
+                [
+                    212,
+                    701
+                ]
+            ],
+            [
+                [
+                    408,
+                    1221
+                ],
+                [
+                    1409,
+                    1221
+                ],
+                [
+                    1409,
+                    1278
+                ],
+                [
+                    408,
+                    1278
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                472.0,
+                42.0,
+                1435.0,
+                150.0
+            ],
+            [
+                126.0,
+                213.0,
+                831.0,
+                276.0
+            ],
+            [
+                213.0,
+                300.0,
+                361.0,
+                350.0
+            ],
+            [
+                334.0,
+                292.0,
+                1893.0,
+                358.0
+            ],
+            [
+                212.0,
+                356.0,
+                920.0,
+                420.0
+            ],
+            [
+                400.0,
+                571.0,
+                1451.0,
+                635.0
+            ],
+            [
+                322.0,
+                642.0,
+                1260.0,
+                709.0
+            ],
+            [
+                210.0,
+                717.0,
+                1157.0,
+                778.0
+            ],
+            [
+                155.0,
+                744.0,
+                174.0,
+                762.0
+            ],
+            [
+                210.0,
+                1148.0,
+                1624.0,
+                1208.0
+            ],
+            [
+                210.0,
+                1220.0,
+                410.0,
+                1282.0
+            ],
+            [
+                227.0,
+                1355.0,
+                1785.0,
+                1409.0
+            ],
+            [
+                458.21484375,
+                799.688720703125,
+                1453.3607177734375,
+                1082.305908203125
+            ],
+            [
+                757.375732421875,
+                447.87933349609375,
+                1098.6578369140625,
+                519.95849609375
+            ],
+            [
+                210.1881103515625,
+                569.2738037109375,
+                357.15966796875,
+                623.2635498046875
+            ],
+            [
+                212.44761657714844,
+                650.4949951171875,
+                317.65087890625,
+                701.7789306640625
+            ],
+            [
+                408.3511962890625,
+                1221.015625,
+                1409.40087890625,
+                1278.25439453125
+            ]
+        ]
+    },
+    "formula_res_list": [
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "f(x,y)=\\begin{bmatrix}f(1,1)&f(1,2)&\\ldots&f(1,N)\\\\f(2,1)&f(2,2)&\\ldots&f(2,N)\\\\\\vdots&\\vdots&&\\vdots\\\\f(N,1)&f(N,2)&\\ldots&f(N,N)\\end{bmatrix}",
+            "formula_region_id": 1,
+            "dt_polys": [
+                458.21484375,
+                799.688720703125,
+                1453.3607177734375,
+                1082.305908203125
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "f:\\Omega\\to\\mathbb{R}",
+            "formula_region_id": 2,
+            "dt_polys": [
+                757.375732421875,
+                447.87933349609375,
+                1098.6578369140625,
+                519.95849609375
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "f(x,y)",
+            "formula_region_id": 3,
+            "dt_polys": [
+                210.1881103515625,
+                569.2738037109375,
+                357.15966796875,
+                623.2635498046875
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "(\\mathbf{x},\\mathbf{y})",
+            "formula_region_id": 4,
+            "dt_polys": [
+                212.44761657714844,
+                650.4949951171875,
+                317.65087890625,
+                701.7789306640625
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "0\\leq f(x,y)\\leq G-1\\quad{\\mathrm{\\boldmath~{\\sf~a n d}~}}\\left(N=2^{n},G=2^{m}\\right)",
+            "formula_region_id": 5,
+            "dt_polys": [
+                408.3511962890625,
+                1221.015625,
+                1409.40087890625,
+                1278.25439453125
+            ]
+        }
+    ]
+}

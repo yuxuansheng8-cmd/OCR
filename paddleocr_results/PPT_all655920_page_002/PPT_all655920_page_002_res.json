@@ -1,0 +1,673 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/PPT_all655920_page_002.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Course layout ",
+            "block_bbox": [
+                649,
+                134,
+                1340,
+                240
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "Two introductory classes (October 30th and November 3rd) with basic structures and vocabulary. The material provided is quite easy,in order to make sure all students can understand, even if they have zero or low proficiency in English.\n",
+            "block_bbox": [
+                105,
+                315,
+                1899,
+                935
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "text",
+            "block_content": "Classes focusing on a number of scientific articles, one for each of the classes you are attending now. First semester: Anatomy,Human sciences, General nursing, Biology,Chemistry.\n",
+            "block_bbox": [
+                107,
+                977,
+                1740,
+                1489
+            ],
+            "block_id": 2,
+            "block_order": 3
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9328377842903137,
+                "coordinate": [
+                    105.02618408203125,
+                    315.7473449707031,
+                    1899.657958984375,
+                    935.55224609375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9208816885948181,
+                "coordinate": [
+                    107.0770263671875,
+                    977.0908203125,
+                    1740.6080322265625,
+                    1489.71923828125
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.8027466535568237,
+                "coordinate": [
+                    649.7452392578125,
+                    134.8936767578125,
+                    1340.3079833984375,
+                    240.3013916015625
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    650,
+                    123
+                ],
+                [
+                    1357,
+                    136
+                ],
+                [
+                    1354,
+                    256
+                ],
+                [
+                    648,
+                    243
+                ]
+            ],
+            [
+                [
+                    181,
+                    315
+                ],
+                [
+                    1777,
+                    312
+                ],
+                [
+                    1777,
+                    403
+                ],
+                [
+                    182,
+                    406
+                ]
+            ],
+            [
+                [
+                    185,
+                    421
+                ],
+                [
+                    1678,
+                    418
+                ],
+                [
+                    1678,
+                    509
+                ],
+                [
+                    186,
+                    512
+                ]
+            ],
+            [
+                [
+                    183,
+                    520
+                ],
+                [
+                    1910,
+                    529
+                ],
+                [
+                    1910,
+                    627
+                ],
+                [
+                    182,
+                    619
+                ]
+            ],
+            [
+                [
+                    182,
+                    630
+                ],
+                [
+                    1561,
+                    630
+                ],
+                [
+                    1561,
+                    724
+                ],
+                [
+                    182,
+                    724
+                ]
+            ],
+            [
+                [
+                    187,
+                    741
+                ],
+                [
+                    1698,
+                    740
+                ],
+                [
+                    1698,
+                    832
+                ],
+                [
+                    188,
+                    833
+                ]
+            ],
+            [
+                [
+                    188,
+                    847
+                ],
+                [
+                    984,
+                    845
+                ],
+                [
+                    984,
+                    944
+                ],
+                [
+                    189,
+                    947
+                ]
+            ],
+            [
+                [
+                    182,
+                    970
+                ],
+                [
+                    1701,
+                    972
+                ],
+                [
+                    1701,
+                    1070
+                ],
+                [
+                    181,
+                    1068
+                ]
+            ],
+            [
+                [
+                    182,
+                    1076
+                ],
+                [
+                    1757,
+                    1080
+                ],
+                [
+                    1757,
+                    1178
+                ],
+                [
+                    181,
+                    1174
+                ]
+            ],
+            [
+                [
+                    182,
+                    1187
+                ],
+                [
+                    1653,
+                    1190
+                ],
+                [
+                    1653,
+                    1288
+                ],
+                [
+                    181,
+                    1285
+                ]
+            ],
+            [
+                [
+                    181,
+                    1281
+                ],
+                [
+                    1725,
+                    1297
+                ],
+                [
+                    1724,
+                    1402
+                ],
+                [
+                    180,
+                    1386
+                ]
+            ],
+            [
+                [
+                    188,
+                    1403
+                ],
+                [
+                    579,
+                    1410
+                ],
+                [
+                    578,
+                    1496
+                ],
+                [
+                    186,
+                    1490
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "Course layout",
+            "Two introductory classes (October 30th and",
+            "November 3rd) with basic structures and",
+            "vocabulary. The material provided is quite easy,",
+            "in order to make sure all students can",
+            "understand, even if they have zero or low",
+            "proficiency in English.",
+            "Classes focusing on a number of scientific",
+            "articles, one for each of the classes you are",
+            "attending now. First semester: Anatomy,",
+            "Human sciences, General nursing, Biology,",
+            "Chemistry."
+        ],
+        "rec_scores": [
+            0.9962583184242249,
+            0.9695454835891724,
+            0.9868048429489136,
+            0.9791266322135925,
+            0.9849715232849121,
+            0.984257698059082,
+            0.9882060885429382,
+            0.9667535424232483,
+            0.9729347229003906,
+            0.9647802710533142,
+            0.9655073285102844,
+            0.9519840478897095
+        ],
+        "rec_polys": [
+            [
+                [
+                    650,
+                    123
+                ],
+                [
+                    1357,
+                    136
+                ],
+                [
+                    1354,
+                    256
+                ],
+                [
+                    648,
+                    243
+                ]
+            ],
+            [
+                [
+                    181,
+                    315
+                ],
+                [
+                    1777,
+                    312
+                ],
+                [
+                    1777,
+                    403
+                ],
+                [
+                    182,
+                    406
+                ]
+            ],
+            [
+                [
+                    185,
+                    421
+                ],
+                [
+                    1678,
+                    418
+                ],
+                [
+                    1678,
+                    509
+                ],
+                [
+                    186,
+                    512
+                ]
+            ],
+            [
+                [
+                    183,
+                    520
+                ],
+                [
+                    1910,
+                    529
+                ],
+                [
+                    1910,
+                    627
+                ],
+                [
+                    182,
+                    619
+                ]
+            ],
+            [
+                [
+                    182,
+                    630
+                ],
+                [
+                    1561,
+                    630
+                ],
+                [
+                    1561,
+                    724
+                ],
+                [
+                    182,
+                    724
+                ]
+            ],
+            [
+                [
+                    187,
+                    741
+                ],
+                [
+                    1698,
+                    740
+                ],
+                [
+                    1698,
+                    832
+                ],
+                [
+                    188,
+                    833
+                ]
+            ],
+            [
+                [
+                    188,
+                    847
+                ],
+                [
+                    984,
+                    845
+                ],
+                [
+                    984,
+                    944
+                ],
+                [
+                    189,
+                    947
+                ]
+            ],
+            [
+                [
+                    182,
+                    970
+                ],
+                [
+                    1701,
+                    972
+                ],
+                [
+                    1701,
+                    1070
+                ],
+                [
+                    181,
+                    1068
+                ]
+            ],
+            [
+                [
+                    182,
+                    1076
+                ],
+                [
+                    1757,
+                    1080
+                ],
+                [
+                    1757,
+                    1178
+                ],
+                [
+                    181,
+                    1174
+                ]
+            ],
+            [
+                [
+                    182,
+                    1187
+                ],
+                [
+                    1653,
+                    1190
+                ],
+                [
+                    1653,
+                    1288
+                ],
+                [
+                    181,
+                    1285
+                ]
+            ],
+            [
+                [
+                    181,
+                    1281
+                ],
+                [
+                    1725,
+                    1297
+                ],
+                [
+                    1724,
+                    1402
+                ],
+                [
+                    180,
+                    1386
+                ]
+            ],
+            [
+                [
+                    188,
+                    1403
+                ],
+                [
+                    579,
+                    1410
+                ],
+                [
+                    578,
+                    1496
+                ],
+                [
+                    186,
+                    1490
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                648,
+                123,
+                1357,
+                256
+            ],
+            [
+                181,
+                312,
+                1777,
+                406
+            ],
+            [
+                185,
+                418,
+                1678,
+                512
+            ],
+            [
+                182,
+                520,
+                1910,
+                627
+            ],
+            [
+                182,
+                630,
+                1561,
+                724
+            ],
+            [
+                187,
+                740,
+                1698,
+                833
+            ],
+            [
+                188,
+                845,
+                984,
+                947
+            ],
+            [
+                181,
+                970,
+                1701,
+                1070
+            ],
+            [
+                181,
+                1076,
+                1757,
+                1178
+            ],
+            [
+                181,
+                1187,
+                1653,
+                1288
+            ],
+            [
+                180,
+                1281,
+                1725,
+                1402
+            ],
+            [
+                186,
+                1403,
+                579,
+                1496
+            ]
+        ]
+    }
+}

@@ -1,0 +1,473 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/PPT_CalculusReview_page_014.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Gradients ",
+            "block_bbox": [
+                728,
+                130,
+                1262,
+                234
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "del C (or grad C)",
+            "block_bbox": [
+                111,
+                367,
+                801,
+                450
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\nabla C=\\mathbf{i}{\\frac{\\partial C}{\\partial x}}+\\mathbf{j}{\\frac{\\partial C}{\\partial y}}",
+            "block_bbox": [
+                457,
+                572,
+                1407,
+                891
+            ],
+            "block_id": 2,
+            "block_order": 3
+        },
+        {
+            "block_label": "text",
+            "block_content": "Diffusion (Fick's 1st Law:",
+            "block_bbox": [
+                111,
+                1038,
+                1067,
+                1121
+            ],
+            "block_id": 3,
+            "block_order": 4
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\mathbf{J}=-D\\nabla C ",
+            "block_bbox": [
+                607,
+                1207,
+                1342,
+                1343
+            ],
+            "block_id": 4,
+            "block_order": 5
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.9396205544471741,
+                "coordinate": [
+                    457.97967529296875,
+                    572.409423828125,
+                    1407.169677734375,
+                    891.886962890625
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.910905122756958,
+                "coordinate": [
+                    607.6722412109375,
+                    1207.0904541015625,
+                    1342.5518798828125,
+                    1343.2960205078125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8765507340431213,
+                "coordinate": [
+                    111.0087890625,
+                    1038.92138671875,
+                    1067.060791015625,
+                    1121.31494140625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8403003811836243,
+                "coordinate": [
+                    111.72763061523438,
+                    367.28564453125,
+                    801.3804931640625,
+                    450.2684326171875
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.6997756958007812,
+                "coordinate": [
+                    728.7650146484375,
+                    130.36083984375,
+                    1262.2012939453125,
+                    234.5284423828125
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    730,
+                    126
+                ],
+                [
+                    1271,
+                    131
+                ],
+                [
+                    1270,
+                    249
+                ],
+                [
+                    729,
+                    244
+                ]
+            ],
+            [
+                [
+                    179,
+                    360
+                ],
+                [
+                    805,
+                    362
+                ],
+                [
+                    804,
+                    462
+                ],
+                [
+                    178,
+                    460
+                ]
+            ],
+            [
+                [
+                    1310,
+                    889
+                ],
+                [
+                    1326,
+                    889
+                ],
+                [
+                    1326,
+                    897
+                ],
+                [
+                    1310,
+                    897
+                ]
+            ],
+            [
+                [
+                    181,
+                    1022
+                ],
+                [
+                    1077,
+                    1034
+                ],
+                [
+                    1076,
+                    1136
+                ],
+                [
+                    180,
+                    1125
+                ]
+            ],
+            [
+                [
+                    457,
+                    572
+                ],
+                [
+                    1407,
+                    572
+                ],
+                [
+                    1407,
+                    891
+                ],
+                [
+                    457,
+                    891
+                ]
+            ],
+            [
+                [
+                    607,
+                    1207
+                ],
+                [
+                    1342,
+                    1207
+                ],
+                [
+                    1342,
+                    1343
+                ],
+                [
+                    607,
+                    1343
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "Gradients",
+            "del C (or grad C)",
+            "1",
+            "Diffusion (Fick's 1st Law:",
+            "\\nabla C=\\mathbf{i}{\\frac{\\partial C}{\\partial x}}+\\mathbf{j}{\\frac{\\partial C}{\\partial y}}",
+            "\\mathbf{J}=-D\\nabla C"
+        ],
+        "rec_scores": [
+            0.9998339414596558,
+            0.9627246856689453,
+            0.3804306387901306,
+            0.8864018321037292,
+            1,
+            1
+        ],
+        "rec_polys": [
+            [
+                [
+                    730,
+                    126
+                ],
+                [
+                    1271,
+                    131
+                ],
+                [
+                    1270,
+                    249
+                ],
+                [
+                    729,
+                    244
+                ]
+            ],
+            [
+                [
+                    179,
+                    360
+                ],
+                [
+                    805,
+                    362
+                ],
+                [
+                    804,
+                    462
+                ],
+                [
+                    178,
+                    460
+                ]
+            ],
+            [
+                [
+                    1310,
+                    889
+                ],
+                [
+                    1326,
+                    889
+                ],
+                [
+                    1326,
+                    897
+                ],
+                [
+                    1310,
+                    897
+                ]
+            ],
+            [
+                [
+                    181,
+                    1022
+                ],
+                [
+                    1077,
+                    1034
+                ],
+                [
+                    1076,
+                    1136
+                ],
+                [
+                    180,
+                    1125
+                ]
+            ],
+            [
+                [
+                    457,
+                    572
+                ],
+                [
+                    1407,
+                    572
+                ],
+                [
+                    1407,
+                    891
+                ],
+                [
+                    457,
+                    891
+                ]
+            ],
+            [
+                [
+                    607,
+                    1207
+                ],
+                [
+                    1342,
+                    1207
+                ],
+                [
+                    1342,
+                    1343
+                ],
+                [
+                    607,
+                    1343
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                729.0,
+                126.0,
+                1271.0,
+                249.0
+            ],
+            [
+                178.0,
+                360.0,
+                805.0,
+                462.0
+            ],
+            [
+                1310.0,
+                889.0,
+                1326.0,
+                897.0
+            ],
+            [
+                180.0,
+                1022.0,
+                1077.0,
+                1136.0
+            ],
+            [
+                457.97967529296875,
+                572.409423828125,
+                1407.169677734375,
+                891.886962890625
+            ],
+            [
+                607.6722412109375,
+                1207.0904541015625,
+                1342.5518798828125,
+                1343.2960205078125
+            ]
+        ]
+    },
+    "formula_res_list": [
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\nabla C=\\mathbf{i}{\\frac{\\partial C}{\\partial x}}+\\mathbf{j}{\\frac{\\partial C}{\\partial y}}",
+            "formula_region_id": 1,
+            "dt_polys": [
+                457.97967529296875,
+                572.409423828125,
+                1407.169677734375,
+                891.886962890625
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\mathbf{J}=-D\\nabla C",
+            "formula_region_id": 2,
+            "dt_polys": [
+                607.6722412109375,
+                1207.0904541015625,
+                1342.5518798828125,
+                1343.2960205078125
+            ]
+        }
+    ]
+}

@@ -1,0 +1,845 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/PPT_linear-algebra primer_page_016.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "doc_title",
+            "block_content": "Determinant of a Matrix ",
+            "block_bbox": [
+                458,
+                121,
+                1518,
+                206
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "Used for inversion If det $(\\mathbf{A})=0$ , then A has no inverse ",
+            "block_bbox": [
+                167,
+                293,
+                972,
+                423
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\begin{aligned}&A=\\begin{bmatrix}a&b\\\\ c&d\\end{bmatrix}&\\det(A)=ad-bc\\\\&A^{-1}=\\frac{1}{ad-bc}\\begin{bmatrix}d&-b\\\\ -c&a\\end{bmatrix}\\\\ \\end{aligned}",
+            "block_bbox": [
+                148,
+                464,
+                1196,
+                926
+            ],
+            "block_id": 2,
+            "block_order": 3
+        },
+        {
+            "block_label": "text",
+            "block_content": "http://www.euclideanspace.com/maths/algebra/matrix/functio ns/inverse/threeD/index.htm \n",
+            "block_bbox": [
+                125,
+                1101,
+                1777,
+                1244
+            ],
+            "block_id": 3,
+            "block_order": 4
+        },
+        {
+            "block_label": "text",
+            "block_content": "Rensselaer Polytechnic Institute ",
+            "block_bbox": [
+                90,
+                1389,
+                524,
+                1422
+            ],
+            "block_id": 4,
+            "block_order": 5
+        },
+        {
+            "block_label": "text",
+            "block_content": "Shivkumar Kalyanaraman ",
+            "block_bbox": [
+                1364,
+                1366,
+                1895,
+                1415
+            ],
+            "block_id": 5,
+            "block_order": 6
+        },
+        {
+            "block_label": "number",
+            "block_content": "16",
+            "block_bbox": [
+                966,
+                1448,
+                1014,
+                1485
+            ],
+            "block_id": 6,
+            "block_order": null
+        },
+        {
+            "block_label": "footer",
+            "block_content": "Google : \"shiv rpi\"",
+            "block_bbox": [
+                1596,
+                1437,
+                1977,
+                1490
+            ],
+            "block_id": 7,
+            "block_order": null
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9292436838150024,
+                "coordinate": [
+                    125.04803466796875,
+                    1101.89404296875,
+                    1777.92236328125,
+                    1244.11376953125
+                ]
+            },
+            {
+                "cls_id": 3,
+                "label": "number",
+                "score": 0.8851026296615601,
+                "coordinate": [
+                    966.4263916015625,
+                    1448.54296875,
+                    1014.7139892578125,
+                    1485.73583984375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8497162461280823,
+                "coordinate": [
+                    1364.6041259765625,
+                    1366.1318359375,
+                    1895.8736572265625,
+                    1415.00537109375
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "footer",
+                "score": 0.8120399117469788,
+                "coordinate": [
+                    1596.4940185546875,
+                    1437.0841064453125,
+                    1977.4556884765625,
+                    1490.1475830078125
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "doc_title",
+                "score": 0.7969893217086792,
+                "coordinate": [
+                    458.0025634765625,
+                    121.58781433105469,
+                    1518.9827880859375,
+                    206.1813201904297
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.6671736240386963,
+                "coordinate": [
+                    90.64239501953125,
+                    1389.45849609375,
+                    524.6774291992188,
+                    1422.51611328125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.6177941560745239,
+                "coordinate": [
+                    168.8663330078125,
+                    366.1966552734375,
+                    971.285888671875,
+                    421.64593505859375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.556466817855835,
+                "coordinate": [
+                    170.8055877685547,
+                    292.9328918457031,
+                    593.9357299804688,
+                    344.8316345214844
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.538488507270813,
+                "coordinate": [
+                    295.47412109375,
+                    368.1296691894531,
+                    461.136962890625,
+                    421.7757263183594
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.5328750014305115,
+                "coordinate": [
+                    167.5933837890625,
+                    293.28717041015625,
+                    972.2027587890625,
+                    423.02972412109375
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.46001455187797546,
+                "coordinate": [
+                    148.75537109375,
+                    464.67840576171875,
+                    1196.97314453125,
+                    926.2199096679688
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    453,
+                    113
+                ],
+                [
+                    1528,
+                    119
+                ],
+                [
+                    1528,
+                    217
+                ],
+                [
+                    452,
+                    210
+                ]
+            ],
+            [
+                [
+                    174,
+                    296
+                ],
+                [
+                    592,
+                    296
+                ],
+                [
+                    592,
+                    344
+                ],
+                [
+                    174,
+                    344
+                ]
+            ],
+            [
+                [
+                    169,
+                    365
+                ],
+                [
+                    306,
+                    367
+                ],
+                [
+                    305,
+                    422
+                ],
+                [
+                    168,
+                    420
+                ]
+            ],
+            [
+                [
+                    458,
+                    370
+                ],
+                [
+                    973,
+                    370
+                ],
+                [
+                    973,
+                    421
+                ],
+                [
+                    458,
+                    421
+                ]
+            ],
+            [
+                [
+                    129,
+                    1105
+                ],
+                [
+                    1782,
+                    1103
+                ],
+                [
+                    1782,
+                    1171
+                ],
+                [
+                    129,
+                    1173
+                ]
+            ],
+            [
+                [
+                    133,
+                    1187
+                ],
+                [
+                    896,
+                    1187
+                ],
+                [
+                    896,
+                    1245
+                ],
+                [
+                    133,
+                    1245
+                ]
+            ],
+            [
+                [
+                    1364,
+                    1364
+                ],
+                [
+                    1899,
+                    1369
+                ],
+                [
+                    1899,
+                    1420
+                ],
+                [
+                    1364,
+                    1415
+                ]
+            ],
+            [
+                [
+                    94,
+                    1391
+                ],
+                [
+                    526,
+                    1391
+                ],
+                [
+                    526,
+                    1422
+                ],
+                [
+                    94,
+                    1422
+                ]
+            ],
+            [
+                [
+                    960,
+                    1441
+                ],
+                [
+                    1026,
+                    1441
+                ],
+                [
+                    1026,
+                    1497
+                ],
+                [
+                    960,
+                    1497
+                ]
+            ],
+            [
+                [
+                    1597,
+                    1432
+                ],
+                [
+                    1988,
+                    1432
+                ],
+                [
+                    1988,
+                    1494
+                ],
+                [
+                    1597,
+                    1494
+                ]
+            ],
+            [
+                [
+                    295,
+                    368
+                ],
+                [
+                    461,
+                    368
+                ],
+                [
+                    461,
+                    421
+                ],
+                [
+                    295,
+                    421
+                ]
+            ],
+            [
+                [
+                    148,
+                    464
+                ],
+                [
+                    1196,
+                    464
+                ],
+                [
+                    1196,
+                    926
+                ],
+                [
+                    148,
+                    926
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "Determinant of a Matrix",
+            "Used for inversion",
+            "If det",
+            ", then A has no inverse",
+            "http://www.euclideanspace.com/maths/algebra/matrix/functio",
+            "ns/inverse/threeD/index.htm",
+            "Shivkumar Kalyanaraman",
+            "Rensselaer Polytechnic Institute",
+            "16",
+            "Google : \"shiv rpi\"",
+            "(\\mathbf{A})=0",
+            "\\begin{aligned}&A=\\begin{bmatrix}a&b\\\\ c&d\\end{bmatrix}&\\det(A)=ad-bc\\\\&A^{-1}=\\frac{1}{ad-bc}\\begin{bmatrix}d&-b\\\\ -c&a\\end{bmatrix}\\\\ \\end{aligned}"
+        ],
+        "rec_scores": [
+            0.9795281887054443,
+            0.9744201302528381,
+            0.9910567402839661,
+            0.9696383476257324,
+            0.9859352111816406,
+            0.9952540397644043,
+            0.9947214722633362,
+            0.9866060018539429,
+            0.999854326248169,
+            0.9518550038337708,
+            1,
+            1
+        ],
+        "rec_polys": [
+            [
+                [
+                    453,
+                    113
+                ],
+                [
+                    1528,
+                    119
+                ],
+                [
+                    1528,
+                    217
+                ],
+                [
+                    452,
+                    210
+                ]
+            ],
+            [
+                [
+                    174,
+                    296
+                ],
+                [
+                    592,
+                    296
+                ],
+                [
+                    592,
+                    344
+                ],
+                [
+                    174,
+                    344
+                ]
+            ],
+            [
+                [
+                    169,
+                    365
+                ],
+                [
+                    306,
+                    367
+                ],
+                [
+                    305,
+                    422
+                ],
+                [
+                    168,
+                    420
+                ]
+            ],
+            [
+                [
+                    458,
+                    370
+                ],
+                [
+                    973,
+                    370
+                ],
+                [
+                    973,
+                    421
+                ],
+                [
+                    458,
+                    421
+                ]
+            ],
+            [
+                [
+                    129,
+                    1105
+                ],
+                [
+                    1782,
+                    1103
+                ],
+                [
+                    1782,
+                    1171
+                ],
+                [
+                    129,
+                    1173
+                ]
+            ],
+            [
+                [
+                    133,
+                    1187
+                ],
+                [
+                    896,
+                    1187
+                ],
+                [
+                    896,
+                    1245
+                ],
+                [
+                    133,
+                    1245
+                ]
+            ],
+            [
+                [
+                    1364,
+                    1364
+                ],
+                [
+                    1899,
+                    1369
+                ],
+                [
+                    1899,
+                    1420
+                ],
+                [
+                    1364,
+                    1415
+                ]
+            ],
+            [
+                [
+                    94,
+                    1391
+                ],
+                [
+                    526,
+                    1391
+                ],
+                [
+                    526,
+                    1422
+                ],
+                [
+                    94,
+                    1422
+                ]
+            ],
+            [
+                [
+                    960,
+                    1441
+                ],
+                [
+                    1026,
+                    1441
+                ],
+                [
+                    1026,
+                    1497
+                ],
+                [
+                    960,
+                    1497
+                ]
+            ],
+            [
+                [
+                    1597,
+                    1432
+                ],
+                [
+                    1988,
+                    1432
+                ],
+                [
+                    1988,
+                    1494
+                ],
+                [
+                    1597,
+                    1494
+                ]
+            ],
+            [
+                [
+                    295,
+                    368
+                ],
+                [
+                    461,
+                    368
+                ],
+                [
+                    461,
+                    421
+                ],
+                [
+                    295,
+                    421
+                ]
+            ],
+            [
+                [
+                    148,
+                    464
+                ],
+                [
+                    1196,
+                    464
+                ],
+                [
+                    1196,
+                    926
+                ],
+                [
+                    148,
+                    926
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                452.0,
+                113.0,
+                1528.0,
+                217.0
+            ],
+            [
+                174.0,
+                296.0,
+                592.0,
+                344.0
+            ],
+            [
+                168.0,
+                365.0,
+                306.0,
+                422.0
+            ],
+            [
+                458.0,
+                370.0,
+                973.0,
+                421.0
+            ],
+            [
+                129.0,
+                1103.0,
+                1782.0,
+                1173.0
+            ],
+            [
+                133.0,
+                1187.0,
+                896.0,
+                1245.0
+            ],
+            [
+                1364.0,
+                1364.0,
+                1899.0,
+                1420.0
+            ],
+            [
+                94.0,
+                1391.0,
+                526.0,
+                1422.0
+            ],
+            [
+                960.0,
+                1441.0,
+                1026.0,
+                1497.0
+            ],
+            [
+                1597.0,
+                1432.0,
+                1988.0,
+                1494.0
+            ],
+            [
+                295.47412109375,
+                368.1296691894531,
+                461.136962890625,
+                421.7757263183594
+            ],
+            [
+                148.75537109375,
+                464.67840576171875,
+                1196.97314453125,
+                926.2199096679688
+            ]
+        ]
+    },
+    "formula_res_list": [
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "(\\mathbf{A})=0",
+            "formula_region_id": 1,
+            "dt_polys": [
+                295.47412109375,
+                368.1296691894531,
+                461.136962890625,
+                421.7757263183594
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\begin{aligned}&A=\\begin{bmatrix}a&b\\\\ c&d\\end{bmatrix}&\\det(A)=ad-bc\\\\&A^{-1}=\\frac{1}{ad-bc}\\begin{bmatrix}d&-b\\\\ -c&a\\end{bmatrix}\\\\ \\end{aligned}",
+            "formula_region_id": 2,
+            "dt_polys": [
+                148.75537109375,
+                464.67840576171875,
+                1196.97314453125,
+                926.2199096679688
+            ]
+        }
+    ]
+}

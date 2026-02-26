@@ -1,0 +1,380 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/yanbaopptmerge_yanbaoPPT_5305.jpg",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1125,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "语交际：走进他们的童年岁月布置作业\n",
+            "block_bbox": [
+                5,
+                28,
+                652,
+                196
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "利用课余时间，和自己周围的人进行交流，了解更多人的童年生活。",
+            "block_bbox": [
+                53,
+                362,
+                1765,
+                586
+            ],
+            "block_id": 1,
+            "block_order": 2
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.7554568648338318,
+                "coordinate": [
+                    53.6416015625,
+                    362.3558349609375,
+                    1765.290283203125,
+                    586.9173583984375
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.31460925936698914,
+                "coordinate": [
+                    5.661163330078125,
+                    28.500205993652344,
+                    652.599853515625,
+                    196.616455078125
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    4,
+                    35
+                ],
+                [
+                    185,
+                    35
+                ],
+                [
+                    185,
+                    84
+                ],
+                [
+                    4,
+                    84
+                ]
+            ],
+            [
+                [
+                    198,
+                    34
+                ],
+                [
+                    648,
+                    34
+                ],
+                [
+                    648,
+                    85
+                ],
+                [
+                    198,
+                    85
+                ]
+            ],
+            [
+                [
+                    46,
+                    113
+                ],
+                [
+                    367,
+                    113
+                ],
+                [
+                    367,
+                    198
+                ],
+                [
+                    46,
+                    198
+                ]
+            ],
+            [
+                [
+                    56,
+                    360
+                ],
+                [
+                    1775,
+                    360
+                ],
+                [
+                    1775,
+                    481
+                ],
+                [
+                    56,
+                    481
+                ]
+            ],
+            [
+                [
+                    54,
+                    481
+                ],
+                [
+                    228,
+                    481
+                ],
+                [
+                    228,
+                    603
+                ],
+                [
+                    54,
+                    603
+                ]
+            ],
+            [
+                [
+                    261,
+                    485
+                ],
+                [
+                    1307,
+                    483
+                ],
+                [
+                    1308,
+                    597
+                ],
+                [
+                    261,
+                    599
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "语交际：",
+            "走进他们的童年岁月",
+            "布置作业",
+            "利用课余时间，和自己周围的人进行交",
+            "流，",
+            "了解更多人的童年生活。"
+        ],
+        "rec_scores": [
+            0.9859029650688171,
+            0.998688817024231,
+            0.9995408058166504,
+            0.9971027374267578,
+            0.9833664894104004,
+            0.9969676733016968
+        ],
+        "rec_polys": [
+            [
+                [
+                    4,
+                    35
+                ],
+                [
+                    185,
+                    35
+                ],
+                [
+                    185,
+                    84
+                ],
+                [
+                    4,
+                    84
+                ]
+            ],
+            [
+                [
+                    198,
+                    34
+                ],
+                [
+                    648,
+                    34
+                ],
+                [
+                    648,
+                    85
+                ],
+                [
+                    198,
+                    85
+                ]
+            ],
+            [
+                [
+                    46,
+                    113
+                ],
+                [
+                    367,
+                    113
+                ],
+                [
+                    367,
+                    198
+                ],
+                [
+                    46,
+                    198
+                ]
+            ],
+            [
+                [
+                    56,
+                    360
+                ],
+                [
+                    1775,
+                    360
+                ],
+                [
+                    1775,
+                    481
+                ],
+                [
+                    56,
+                    481
+                ]
+            ],
+            [
+                [
+                    54,
+                    481
+                ],
+                [
+                    228,
+                    481
+                ],
+                [
+                    228,
+                    603
+                ],
+                [
+                    54,
+                    603
+                ]
+            ],
+            [
+                [
+                    261,
+                    485
+                ],
+                [
+                    1307,
+                    483
+                ],
+                [
+                    1308,
+                    597
+                ],
+                [
+                    261,
+                    599
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                4,
+                35,
+                185,
+                84
+            ],
+            [
+                198,
+                34,
+                648,
+                85
+            ],
+            [
+                46,
+                113,
+                367,
+                198
+            ],
+            [
+                56,
+                360,
+                1775,
+                481
+            ],
+            [
+                54,
+                481,
+                228,
+                603
+            ],
+            [
+                261,
+                483,
+                1308,
+                599
+            ]
+        ]
+    }
+}

@@ -1,0 +1,1308 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/book_en_搬书匠-3473-Reactive Programming with RxJS-2015-英文版_page_003.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 1500,
+    "height": 1800,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Early praise for Reactive Programming with RxJS ",
+            "block_bbox": [
+                456,
+                381,
+                1117,
+                412
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "Every significant shift in software development demands rethinking our approaches. Real-time and asynchronous web applications pose a huge challenge in web development today. This book does an excellent job explaining how RxJS addresses those challenges and teaches you how to rethink your world in terms of Observables.\n",
+            "block_bbox": [
+                292,
+                486,
+                1277,
+                648
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Zef Hemel ",
+            "block_bbox": [
+                333,
+                667,
+                464,
+                690
+            ],
+            "block_id": 2,
+            "block_order": 3
+        },
+        {
+            "block_label": "text",
+            "block_content": "VP engineering, STX Next ",
+            "block_bbox": [
+                332,
+                702,
+                648,
+                728
+            ],
+            "block_id": 3,
+            "block_order": 4
+        },
+        {
+            "block_label": "text",
+            "block_content": "This book is as hot as reactive programming itself! With great writing, clear explanations, and practical examples, this is a fantastic resource for learning RxJS.",
+            "block_bbox": [
+                291,
+                767,
+                1277,
+                827
+            ],
+            "block_id": 4,
+            "block_order": 5
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Fred Daoud ",
+            "block_bbox": [
+                331,
+                843,
+                483,
+                865
+            ],
+            "block_id": 5,
+            "block_order": 6
+        },
+        {
+            "block_label": "text",
+            "block_content": "Software-development contractor ",
+            "block_bbox": [
+                332,
+                879,
+                741,
+                902
+            ],
+            "block_id": 6,
+            "block_order": 7
+        },
+        {
+            "block_label": "text",
+            "block_content": "Be proactive and learn reactive programming with this book before it's too late.Rx.Observable.fromBook(book).subscribe(function(value) {...do amazing stuff...});",
+            "block_bbox": [
+                292,
+                943,
+                1276,
+                1003
+            ],
+            "block_id": 7,
+            "block_order": 8
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Javier Collado Cabeza ",
+            "block_bbox": [
+                293,
+                1019,
+                613,
+                1043
+            ],
+            "block_id": 8,
+            "block_order": 9
+        },
+        {
+            "block_label": "text",
+            "block_content": "Senior software developer, NowSecure, Inc.",
+            "block_bbox": [
+                331,
+                1055,
+                861,
+                1078
+            ],
+            "block_id": 9,
+            "block_order": 10
+        },
+        {
+            "block_label": "text",
+            "block_content": "A very readable book with great content. This book is eminently useful and provides a clear roadmap for learning reactive programming with RxJS with practical examples.\n",
+            "block_bbox": [
+                291,
+                1120,
+                1276,
+                1215
+            ],
+            "block_id": 10,
+            "block_order": 11
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Ramaninder Singh Jhajj ",
+            "block_bbox": [
+                330,
+                1230,
+                641,
+                1256
+            ],
+            "block_id": 11,
+            "block_order": 12
+        },
+        {
+            "block_label": "text",
+            "block_content": "Software engineer, Area Services & Development, Know-Center, Austria ",
+            "block_bbox": [
+                330,
+                1266,
+                1209,
+                1290
+            ],
+            "block_id": 12,
+            "block_order": 13
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9842315912246704,
+                "coordinate": [
+                    292.9500732421875,
+                    486.72705078125,
+                    1277.970947265625,
+                    648.5762939453125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9771547913551331,
+                "coordinate": [
+                    291.3553466796875,
+                    1120.703369140625,
+                    1276.25244140625,
+                    1215.888916015625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9654660224914551,
+                "coordinate": [
+                    291.6229553222656,
+                    767.725341796875,
+                    1277.6817626953125,
+                    827.91455078125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9537782073020935,
+                "coordinate": [
+                    292.28179931640625,
+                    943.9982299804688,
+                    1276.839599609375,
+                    1003.5659790039062
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9284437298774719,
+                "coordinate": [
+                    331.03082275390625,
+                    1055.4119873046875,
+                    861.5773315429688,
+                    1078.5030517578125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9153484106063843,
+                "coordinate": [
+                    330.667724609375,
+                    1266.4619140625,
+                    1209.8917236328125,
+                    1290.92431640625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9056637287139893,
+                "coordinate": [
+                    332.2735595703125,
+                    879.4024658203125,
+                    741.981201171875,
+                    902.5350341796875
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.8876523971557617,
+                "coordinate": [
+                    330.39593505859375,
+                    1230.5123291015625,
+                    641.84912109375,
+                    1256.2344970703125
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.8731988072395325,
+                "coordinate": [
+                    333.0565185546875,
+                    667.7796630859375,
+                    464.86474609375,
+                    690.3604736328125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.851740837097168,
+                "coordinate": [
+                    332.7930908203125,
+                    702.9019165039062,
+                    648.3748779296875,
+                    728.9492797851562
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.8429200649261475,
+                "coordinate": [
+                    331.905029296875,
+                    843.177001953125,
+                    483.292724609375,
+                    865.83984375
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.8412810564041138,
+                "coordinate": [
+                    456.98016357421875,
+                    381.114990234375,
+                    1117.6650390625,
+                    412.556884765625
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.7733720541000366,
+                "coordinate": [
+                    293.10260009765625,
+                    1019.087890625,
+                    613.5458374023438,
+                    1043.37255859375
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    460,
+                    381
+                ],
+                [
+                    1121,
+                    381
+                ],
+                [
+                    1121,
+                    414
+                ],
+                [
+                    460,
+                    414
+                ]
+            ],
+            [
+                [
+                    298,
+                    487
+                ],
+                [
+                    1280,
+                    487
+                ],
+                [
+                    1280,
+                    514
+                ],
+                [
+                    298,
+                    514
+                ]
+            ],
+            [
+                [
+                    297,
+                    520
+                ],
+                [
+                    1272,
+                    521
+                ],
+                [
+                    1272,
+                    548
+                ],
+                [
+                    297,
+                    547
+                ]
+            ],
+            [
+                [
+                    299,
+                    558
+                ],
+                [
+                    1278,
+                    558
+                ],
+                [
+                    1278,
+                    583
+                ],
+                [
+                    299,
+                    583
+                ]
+            ],
+            [
+                [
+                    297,
+                    591
+                ],
+                [
+                    1279,
+                    592
+                ],
+                [
+                    1279,
+                    619
+                ],
+                [
+                    297,
+                    618
+                ]
+            ],
+            [
+                [
+                    295,
+                    623
+                ],
+                [
+                    375,
+                    625
+                ],
+                [
+                    374,
+                    655
+                ],
+                [
+                    294,
+                    653
+                ]
+            ],
+            [
+                [
+                    333,
+                    666
+                ],
+                [
+                    467,
+                    666
+                ],
+                [
+                    467,
+                    694
+                ],
+                [
+                    333,
+                    694
+                ]
+            ],
+            [
+                [
+                    335,
+                    704
+                ],
+                [
+                    649,
+                    704
+                ],
+                [
+                    649,
+                    728
+                ],
+                [
+                    335,
+                    728
+                ]
+            ],
+            [
+                [
+                    296,
+                    766
+                ],
+                [
+                    1279,
+                    768
+                ],
+                [
+                    1279,
+                    796
+                ],
+                [
+                    296,
+                    794
+                ]
+            ],
+            [
+                [
+                    298,
+                    805
+                ],
+                [
+                    1257,
+                    805
+                ],
+                [
+                    1257,
+                    829
+                ],
+                [
+                    298,
+                    829
+                ]
+            ],
+            [
+                [
+                    334,
+                    844
+                ],
+                [
+                    483,
+                    844
+                ],
+                [
+                    483,
+                    868
+                ],
+                [
+                    334,
+                    868
+                ]
+            ],
+            [
+                [
+                    336,
+                    880
+                ],
+                [
+                    741,
+                    880
+                ],
+                [
+                    741,
+                    904
+                ],
+                [
+                    336,
+                    904
+                ]
+            ],
+            [
+                [
+                    297,
+                    945
+                ],
+                [
+                    1262,
+                    944
+                ],
+                [
+                    1262,
+                    968
+                ],
+                [
+                    297,
+                    969
+                ]
+            ],
+            [
+                [
+                    298,
+                    978
+                ],
+                [
+                    1278,
+                    980
+                ],
+                [
+                    1278,
+                    1004
+                ],
+                [
+                    298,
+                    1002
+                ]
+            ],
+            [
+                [
+                    334,
+                    1021
+                ],
+                [
+                    612,
+                    1021
+                ],
+                [
+                    612,
+                    1045
+                ],
+                [
+                    334,
+                    1045
+                ]
+            ],
+            [
+                [
+                    336,
+                    1057
+                ],
+                [
+                    861,
+                    1057
+                ],
+                [
+                    861,
+                    1080
+                ],
+                [
+                    336,
+                    1080
+                ]
+            ],
+            [
+                [
+                    298,
+                    1123
+                ],
+                [
+                    1280,
+                    1123
+                ],
+                [
+                    1280,
+                    1147
+                ],
+                [
+                    298,
+                    1147
+                ]
+            ],
+            [
+                [
+                    296,
+                    1155
+                ],
+                [
+                    1274,
+                    1156
+                ],
+                [
+                    1274,
+                    1183
+                ],
+                [
+                    296,
+                    1182
+                ]
+            ],
+            [
+                [
+                    295,
+                    1189
+                ],
+                [
+                    396,
+                    1189
+                ],
+                [
+                    396,
+                    1218
+                ],
+                [
+                    295,
+                    1218
+                ]
+            ],
+            [
+                [
+                    333,
+                    1228
+                ],
+                [
+                    638,
+                    1232
+                ],
+                [
+                    638,
+                    1260
+                ],
+                [
+                    333,
+                    1257
+                ]
+            ],
+            [
+                [
+                    334,
+                    1265
+                ],
+                [
+                    1211,
+                    1267
+                ],
+                [
+                    1211,
+                    1294
+                ],
+                [
+                    334,
+                    1292
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "Early praise for Reactive Programming with RxJS",
+            "Every significant shift in software development demands rethinking our approach-",
+            "es. Real-time and asynchronous web applications pose a huge challenge in web",
+            "development today. This book does an excellent job explaining how RxJS addresses",
+            "those challenges and teaches you how to rethink your world in terms of Observ-",
+            "ables.",
+            "Zef Hemel",
+            "VP engineering, STX Next",
+            "This book is as hot as reactive programming itself! With great writing, clear expla-",
+            "nations, and practical examples, this is a fantastic resource for learning RxJS.",
+            "Fred Daoud",
+            "Software-development contractor",
+            "Be proactive and learn reactive programming with this book before it's too late.",
+            "Rx.Observable.fromBook(book).subscribe(function(value) {...do amazing stuff...});",
+            "Javier Collado Cabeza",
+            "Senior software developer, NowSecure, Inc.",
+            "A very readable book with great content. This book is eminently useful and provides",
+            "a clear roadmap for learning reactive programming with RxJS with practical ex-",
+            "amples.",
+            "Ramaninder Singh Jhajj",
+            "Software engineer, Area Services & Development, Know-Center, Austria"
+        ],
+        "rec_scores": [
+            0.9713893532752991,
+            0.955729603767395,
+            0.9872447848320007,
+            0.9710904955863953,
+            0.9652447700500488,
+            0.9996368288993835,
+            0.9556975960731506,
+            0.983681857585907,
+            0.966583251953125,
+            0.9681550860404968,
+            0.9926956295967102,
+            0.9984854459762573,
+            0.965656578540802,
+            0.9673182368278503,
+            0.9862512946128845,
+            0.9784878492355347,
+            0.9600880742073059,
+            0.9837898015975952,
+            0.999597430229187,
+            0.963823676109314,
+            0.9799910187721252
+        ],
+        "rec_polys": [
+            [
+                [
+                    460,
+                    381
+                ],
+                [
+                    1121,
+                    381
+                ],
+                [
+                    1121,
+                    414
+                ],
+                [
+                    460,
+                    414
+                ]
+            ],
+            [
+                [
+                    298,
+                    487
+                ],
+                [
+                    1280,
+                    487
+                ],
+                [
+                    1280,
+                    514
+                ],
+                [
+                    298,
+                    514
+                ]
+            ],
+            [
+                [
+                    297,
+                    520
+                ],
+                [
+                    1272,
+                    521
+                ],
+                [
+                    1272,
+                    548
+                ],
+                [
+                    297,
+                    547
+                ]
+            ],
+            [
+                [
+                    299,
+                    558
+                ],
+                [
+                    1278,
+                    558
+                ],
+                [
+                    1278,
+                    583
+                ],
+                [
+                    299,
+                    583
+                ]
+            ],
+            [
+                [
+                    297,
+                    591
+                ],
+                [
+                    1279,
+                    592
+                ],
+                [
+                    1279,
+                    619
+                ],
+                [
+                    297,
+                    618
+                ]
+            ],
+            [
+                [
+                    295,
+                    623
+                ],
+                [
+                    375,
+                    625
+                ],
+                [
+                    374,
+                    655
+                ],
+                [
+                    294,
+                    653
+                ]
+            ],
+            [
+                [
+                    333,
+                    666
+                ],
+                [
+                    467,
+                    666
+                ],
+                [
+                    467,
+                    694
+                ],
+                [
+                    333,
+                    694
+                ]
+            ],
+            [
+                [
+                    335,
+                    704
+                ],
+                [
+                    649,
+                    704
+                ],
+                [
+                    649,
+                    728
+                ],
+                [
+                    335,
+                    728
+                ]
+            ],
+            [
+                [
+                    296,
+                    766
+                ],
+                [
+                    1279,
+                    768
+                ],
+                [
+                    1279,
+                    796
+                ],
+                [
+                    296,
+                    794
+                ]
+            ],
+            [
+                [
+                    298,
+                    805
+                ],
+                [
+                    1257,
+                    805
+                ],
+                [
+                    1257,
+                    829
+                ],
+                [
+                    298,
+                    829
+                ]
+            ],
+            [
+                [
+                    334,
+                    844
+                ],
+                [
+                    483,
+                    844
+                ],
+                [
+                    483,
+                    868
+                ],
+                [
+                    334,
+                    868
+                ]
+            ],
+            [
+                [
+                    336,
+                    880
+                ],
+                [
+                    741,
+                    880
+                ],
+                [
+                    741,
+                    904
+                ],
+                [
+                    336,
+                    904
+                ]
+            ],
+            [
+                [
+                    297,
+                    945
+                ],
+                [
+                    1262,
+                    944
+                ],
+                [
+                    1262,
+                    968
+                ],
+                [
+                    297,
+                    969
+                ]
+            ],
+            [
+                [
+                    298,
+                    978
+                ],
+                [
+                    1278,
+                    980
+                ],
+                [
+                    1278,
+                    1004
+                ],
+                [
+                    298,
+                    1002
+                ]
+            ],
+            [
+                [
+                    334,
+                    1021
+                ],
+                [
+                    612,
+                    1021
+                ],
+                [
+                    612,
+                    1045
+                ],
+                [
+                    334,
+                    1045
+                ]
+            ],
+            [
+                [
+                    336,
+                    1057
+                ],
+                [
+                    861,
+                    1057
+                ],
+                [
+                    861,
+                    1080
+                ],
+                [
+                    336,
+                    1080
+                ]
+            ],
+            [
+                [
+                    298,
+                    1123
+                ],
+                [
+                    1280,
+                    1123
+                ],
+                [
+                    1280,
+                    1147
+                ],
+                [
+                    298,
+                    1147
+                ]
+            ],
+            [
+                [
+                    296,
+                    1155
+                ],
+                [
+                    1274,
+                    1156
+                ],
+                [
+                    1274,
+                    1183
+                ],
+                [
+                    296,
+                    1182
+                ]
+            ],
+            [
+                [
+                    295,
+                    1189
+                ],
+                [
+                    396,
+                    1189
+                ],
+                [
+                    396,
+                    1218
+                ],
+                [
+                    295,
+                    1218
+                ]
+            ],
+            [
+                [
+                    333,
+                    1228
+                ],
+                [
+                    638,
+                    1232
+                ],
+                [
+                    638,
+                    1260
+                ],
+                [
+                    333,
+                    1257
+                ]
+            ],
+            [
+                [
+                    334,
+                    1265
+                ],
+                [
+                    1211,
+                    1267
+                ],
+                [
+                    1211,
+                    1294
+                ],
+                [
+                    334,
+                    1292
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                460,
+                381,
+                1121,
+                414
+            ],
+            [
+                298,
+                487,
+                1280,
+                514
+            ],
+            [
+                297,
+                520,
+                1272,
+                548
+            ],
+            [
+                299,
+                558,
+                1278,
+                583
+            ],
+            [
+                297,
+                591,
+                1279,
+                619
+            ],
+            [
+                294,
+                623,
+                375,
+                655
+            ],
+            [
+                333,
+                666,
+                467,
+                694
+            ],
+            [
+                335,
+                704,
+                649,
+                728
+            ],
+            [
+                296,
+                766,
+                1279,
+                796
+            ],
+            [
+                298,
+                805,
+                1257,
+                829
+            ],
+            [
+                334,
+                844,
+                483,
+                868
+            ],
+            [
+                336,
+                880,
+                741,
+                904
+            ],
+            [
+                297,
+                944,
+                1262,
+                969
+            ],
+            [
+                298,
+                978,
+                1278,
+                1004
+            ],
+            [
+                334,
+                1021,
+                612,
+                1045
+            ],
+            [
+                336,
+                1057,
+                861,
+                1080
+            ],
+            [
+                298,
+                1123,
+                1280,
+                1147
+            ],
+            [
+                296,
+                1155,
+                1274,
+                1183
+            ],
+            [
+                295,
+                1189,
+                396,
+                1218
+            ],
+            [
+                333,
+                1228,
+                638,
+                1260
+            ],
+            [
+                334,
+                1265,
+                1211,
+                1294
+            ]
+        ]
+    }
+}

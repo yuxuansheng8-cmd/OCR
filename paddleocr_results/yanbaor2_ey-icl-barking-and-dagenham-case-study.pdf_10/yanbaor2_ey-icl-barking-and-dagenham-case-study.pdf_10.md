@@ -1,0 +1,11 @@
+Gaining staff support is alsokeyto ensuring thetool'scontinued improvement.Addressingthe challengeofdata linkage specifically,KatyBrownsaid:"Wearedoingmoretocommunicatetousers why, in some instances,theymightnotbeable to view arecord or why it ismatched incorrectly (i.e.,conflicting information in different case managementsystems),which is notthe fault ofOne View directly.At ahigh level,this isto try and liftstaffunderstandingofthe process andto maintain trust/understanding inthesystem."
+
+![](imgs/img_in_image_box_14_715_59_780.jpg)
+
+Clearfeedbackmechanism:itisimportanttotheprojectteamthatimprovementstoOneVieware drivenbyfrontlinestafffeedback.JillGallagherdescribedhowthis worksinpractice:"Frontlinestaff give us somegreat narratives aroundwhat's going onforthem andhowtheneedshavechanged forthepeoplethey're serving.WeareabletotakethatinformationandthenadaptOneViewtomeet thatneed.Thismayinvolvegoingbacktothe individual servicestoaddressdataqualityissues:"We have in some areas gone back to services to address some data quality issues and improve things fromthepointofdata entry,"saidRhodriRowlands.This wasechoedbyKatyBrown:"Ifstafffind information in a case summarytheyknowtobe wrong,then we are doing a big pushfor staffto report it,so wecanlookat it inthebackgroundandamend."
+
+Forexample,stafffeedbackhasledtoincreasedfrequencyofdatacollection.Asdescribedinthe Keychallengessection,dataisextractedatdifferentfrequenciesandcanbeoutofdate.Debt informationusedtobe extractedmonthly, butLBBDhave increasedthe frequencyofthese extracts to weeklybasedonstafffeedback."Wearespeakingtostafftoidentifytheprioritydatasetsanddo what wecanto increasetheir frequencyandmitigatetheimpactof'time'onthedata presented,"saidKatyBrown.
+
+
+
+Informationgovernance(lG):forthe servicedeliveryteam,it'sbeenveryreassuringtoknowthat there isrobustIG.GillWilsondescribesherconfidenceinthetool'slGcompliance:"OneViewhas gotavery,verygoodstructuretoitthatembedstheDataProtectionAct,theEU'sGeneralData ProtectionRegulation,sothat youknow whenever yougo in,youonlyget access to whatisat yourlevel.The formal process aroundthedataprotection, butalsothe formal process around thegovernance structure with theboard andeverything,it all feeds into the managementboard.It's verygood.It's verystrong."

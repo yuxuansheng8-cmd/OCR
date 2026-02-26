@@ -1,0 +1,1012 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/yanbaor2_yanbaoPPT_1517.jpg",
+    "page_index": null,
+    "page_count": null,
+    "width": 1700,
+    "height": 2200,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "McKinsey Health Institute ",
+            "block_bbox": [
+                103,
+                103,
+                707,
+                246
+            ],
+            "block_id": 0,
+            "block_order": null
+        },
+        {
+            "block_label": "doc_title",
+            "block_content": "Addressing employee  burnout:Are you solving  the right problem?",
+            "block_bbox": [
+                449,
+                380,
+                1589,
+                709
+            ],
+            "block_id": 1,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "Employers have invested unprecedented resources in employee mental health and well-being.Withburnoutatall-timehighs,leaders wonderif they can make a difference.Our research suggests theycan.",
+            "block_bbox": [
+                448,
+                756,
+                1575,
+                887
+            ],
+            "block_id": 2,
+            "block_order": 2
+        },
+        {
+            "block_label": "text",
+            "block_content": "This article isacollaborative effortbyJacgueline Brassey,EricaCoe,Martin Dewhurst,Kana Enomoto,RenataGiarola,BradHerbig,andBarbaraJeffery,representingtheviewsoftheMcKinseyHealthInstitute.",
+            "block_bbox": [
+                448,
+                950,
+                1608,
+                1014
+            ],
+            "block_id": 3,
+            "block_order": 3
+        },
+        {
+            "block_label": "footer",
+            "block_content": "©MinoruM/Getty lmages ",
+            "block_bbox": [
+                1434,
+                2018,
+                1590,
+                2034
+            ],
+            "block_id": 4,
+            "block_order": null
+        },
+        {
+            "block_label": "footer",
+            "block_content": "May 2022",
+            "block_bbox": [
+                107,
+                2065,
+                218,
+                2091
+            ],
+            "block_id": 5,
+            "block_order": null
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9674083590507507,
+                "coordinate": [
+                    448.94012451171875,
+                    756.8438720703125,
+                    1575.423583984375,
+                    887.6739501953125
+                ]
+            },
+            {
+                "cls_id": 10,
+                "label": "doc_title",
+                "score": 0.9543310403823853,
+                "coordinate": [
+                    449.97052001953125,
+                    380.5826416015625,
+                    1589.153076171875,
+                    709.127685546875
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9426707029342651,
+                "coordinate": [
+                    448.90185546875,
+                    950.9508056640625,
+                    1608.67578125,
+                    1014.4827880859375
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "footer",
+                "score": 0.7419043183326721,
+                "coordinate": [
+                    1434.621337890625,
+                    2018.221923828125,
+                    1590.005126953125,
+                    2034.513916015625
+                ]
+            },
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.6642441749572754,
+                "coordinate": [
+                    103.47946166992188,
+                    103.025390625,
+                    707.74853515625,
+                    246.71316528320312
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "footer",
+                "score": 0.6074852347373962,
+                "coordinate": [
+                    107.58052825927734,
+                    2065.1083984375,
+                    218.62521362304688,
+                    2091.029296875
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    100,
+                    97
+                ],
+                [
+                    429,
+                    103
+                ],
+                [
+                    428,
+                    184
+                ],
+                [
+                    99,
+                    178
+                ]
+            ],
+            [
+                [
+                    194,
+                    178
+                ],
+                [
+                    717,
+                    178
+                ],
+                [
+                    717,
+                    257
+                ],
+                [
+                    194,
+                    257
+                ]
+            ],
+            [
+                [
+                    449,
+                    377
+                ],
+                [
+                    986,
+                    388
+                ],
+                [
+                    984,
+                    495
+                ],
+                [
+                    446,
+                    484
+                ]
+            ],
+            [
+                [
+                    989,
+                    386
+                ],
+                [
+                    1430,
+                    378
+                ],
+                [
+                    1432,
+                    494
+                ],
+                [
+                    991,
+                    502
+                ]
+            ],
+            [
+                [
+                    452,
+                    494
+                ],
+                [
+                    854,
+                    497
+                ],
+                [
+                    853,
+                    587
+                ],
+                [
+                    451,
+                    584
+                ]
+            ],
+            [
+                [
+                    1246,
+                    487
+                ],
+                [
+                    1606,
+                    487
+                ],
+                [
+                    1606,
+                    612
+                ],
+                [
+                    1246,
+                    612
+                ]
+            ],
+            [
+                [
+                    871,
+                    497
+                ],
+                [
+                    1054,
+                    497
+                ],
+                [
+                    1054,
+                    592
+                ],
+                [
+                    871,
+                    592
+                ]
+            ],
+            [
+                [
+                    1060,
+                    517
+                ],
+                [
+                    1243,
+                    513
+                ],
+                [
+                    1246,
+                    598
+                ],
+                [
+                    1062,
+                    603
+                ]
+            ],
+            [
+                [
+                    446,
+                    602
+                ],
+                [
+                    616,
+                    602
+                ],
+                [
+                    616,
+                    703
+                ],
+                [
+                    446,
+                    703
+                ]
+            ],
+            [
+                [
+                    612,
+                    601
+                ],
+                [
+                    863,
+                    601
+                ],
+                [
+                    863,
+                    720
+                ],
+                [
+                    612,
+                    720
+                ]
+            ],
+            [
+                [
+                    867,
+                    606
+                ],
+                [
+                    1300,
+                    599
+                ],
+                [
+                    1302,
+                    712
+                ],
+                [
+                    868,
+                    719
+                ]
+            ],
+            [
+                [
+                    455,
+                    757
+                ],
+                [
+                    1579,
+                    757
+                ],
+                [
+                    1579,
+                    794
+                ],
+                [
+                    455,
+                    794
+                ]
+            ],
+            [
+                [
+                    453,
+                    805
+                ],
+                [
+                    1569,
+                    805
+                ],
+                [
+                    1569,
+                    842
+                ],
+                [
+                    453,
+                    842
+                ]
+            ],
+            [
+                [
+                    453,
+                    852
+                ],
+                [
+                    1408,
+                    853
+                ],
+                [
+                    1408,
+                    891
+                ],
+                [
+                    453,
+                    890
+                ]
+            ],
+            [
+                [
+                    455,
+                    952
+                ],
+                [
+                    1568,
+                    954
+                ],
+                [
+                    1568,
+                    980
+                ],
+                [
+                    455,
+                    978
+                ]
+            ],
+            [
+                [
+                    456,
+                    991
+                ],
+                [
+                    1613,
+                    991
+                ],
+                [
+                    1613,
+                    1015
+                ],
+                [
+                    456,
+                    1015
+                ]
+            ],
+            [
+                [
+                    1433,
+                    2017
+                ],
+                [
+                    1593,
+                    2019
+                ],
+                [
+                    1593,
+                    2039
+                ],
+                [
+                    1432,
+                    2037
+                ]
+            ],
+            [
+                [
+                    107,
+                    2062
+                ],
+                [
+                    226,
+                    2062
+                ],
+                [
+                    226,
+                    2097
+                ],
+                [
+                    107,
+                    2097
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "McKinsey",
+            "Health Institute",
+            "Addressing",
+            "employee",
+            "burnout:",
+            "solving",
+            "Are",
+            "you",
+            "the",
+            "right",
+            "problem?",
+            "Employers have invested unprecedented resources in employee mental",
+            "health and well-being.Withburnoutatall-timehighs,leaders wonderif",
+            "they can make a difference.Our research suggests theycan.",
+            "This article isacollaborative effortbyJacgueline Brassey,EricaCoe,Martin Dewhurst,Kana Enomoto,",
+            "RenataGiarola,BradHerbig,andBarbaraJeffery,representingtheviewsoftheMcKinseyHealthInstitute.",
+            "©MinoruM/Getty lmages",
+            "May 2022"
+        ],
+        "rec_scores": [
+            0.997563362121582,
+            0.9773118495941162,
+            0.9982420206069946,
+            0.9992471933364868,
+            0.9981515407562256,
+            0.9977908730506897,
+            0.9956727027893066,
+            0.9975890517234802,
+            0.9994502663612366,
+            0.9990377426147461,
+            0.9987744092941284,
+            0.9665499925613403,
+            0.9547455906867981,
+            0.9584160447120667,
+            0.9565351605415344,
+            0.9715290069580078,
+            0.9629248380661011,
+            0.9567448496818542
+        ],
+        "rec_polys": [
+            [
+                [
+                    100,
+                    97
+                ],
+                [
+                    429,
+                    103
+                ],
+                [
+                    428,
+                    184
+                ],
+                [
+                    99,
+                    178
+                ]
+            ],
+            [
+                [
+                    194,
+                    178
+                ],
+                [
+                    717,
+                    178
+                ],
+                [
+                    717,
+                    257
+                ],
+                [
+                    194,
+                    257
+                ]
+            ],
+            [
+                [
+                    449,
+                    377
+                ],
+                [
+                    986,
+                    388
+                ],
+                [
+                    984,
+                    495
+                ],
+                [
+                    446,
+                    484
+                ]
+            ],
+            [
+                [
+                    989,
+                    386
+                ],
+                [
+                    1430,
+                    378
+                ],
+                [
+                    1432,
+                    494
+                ],
+                [
+                    991,
+                    502
+                ]
+            ],
+            [
+                [
+                    452,
+                    494
+                ],
+                [
+                    854,
+                    497
+                ],
+                [
+                    853,
+                    587
+                ],
+                [
+                    451,
+                    584
+                ]
+            ],
+            [
+                [
+                    1246,
+                    487
+                ],
+                [
+                    1606,
+                    487
+                ],
+                [
+                    1606,
+                    612
+                ],
+                [
+                    1246,
+                    612
+                ]
+            ],
+            [
+                [
+                    871,
+                    497
+                ],
+                [
+                    1054,
+                    497
+                ],
+                [
+                    1054,
+                    592
+                ],
+                [
+                    871,
+                    592
+                ]
+            ],
+            [
+                [
+                    1060,
+                    517
+                ],
+                [
+                    1243,
+                    513
+                ],
+                [
+                    1246,
+                    598
+                ],
+                [
+                    1062,
+                    603
+                ]
+            ],
+            [
+                [
+                    446,
+                    602
+                ],
+                [
+                    616,
+                    602
+                ],
+                [
+                    616,
+                    703
+                ],
+                [
+                    446,
+                    703
+                ]
+            ],
+            [
+                [
+                    612,
+                    601
+                ],
+                [
+                    863,
+                    601
+                ],
+                [
+                    863,
+                    720
+                ],
+                [
+                    612,
+                    720
+                ]
+            ],
+            [
+                [
+                    867,
+                    606
+                ],
+                [
+                    1300,
+                    599
+                ],
+                [
+                    1302,
+                    712
+                ],
+                [
+                    868,
+                    719
+                ]
+            ],
+            [
+                [
+                    455,
+                    757
+                ],
+                [
+                    1579,
+                    757
+                ],
+                [
+                    1579,
+                    794
+                ],
+                [
+                    455,
+                    794
+                ]
+            ],
+            [
+                [
+                    453,
+                    805
+                ],
+                [
+                    1569,
+                    805
+                ],
+                [
+                    1569,
+                    842
+                ],
+                [
+                    453,
+                    842
+                ]
+            ],
+            [
+                [
+                    453,
+                    852
+                ],
+                [
+                    1408,
+                    853
+                ],
+                [
+                    1408,
+                    891
+                ],
+                [
+                    453,
+                    890
+                ]
+            ],
+            [
+                [
+                    455,
+                    952
+                ],
+                [
+                    1568,
+                    954
+                ],
+                [
+                    1568,
+                    980
+                ],
+                [
+                    455,
+                    978
+                ]
+            ],
+            [
+                [
+                    456,
+                    991
+                ],
+                [
+                    1613,
+                    991
+                ],
+                [
+                    1613,
+                    1015
+                ],
+                [
+                    456,
+                    1015
+                ]
+            ],
+            [
+                [
+                    1433,
+                    2017
+                ],
+                [
+                    1593,
+                    2019
+                ],
+                [
+                    1593,
+                    2039
+                ],
+                [
+                    1432,
+                    2037
+                ]
+            ],
+            [
+                [
+                    107,
+                    2062
+                ],
+                [
+                    226,
+                    2062
+                ],
+                [
+                    226,
+                    2097
+                ],
+                [
+                    107,
+                    2097
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                99,
+                97,
+                429,
+                184
+            ],
+            [
+                194,
+                178,
+                717,
+                257
+            ],
+            [
+                446,
+                377,
+                986,
+                495
+            ],
+            [
+                989,
+                378,
+                1432,
+                502
+            ],
+            [
+                451,
+                494,
+                854,
+                587
+            ],
+            [
+                1246,
+                487,
+                1606,
+                612
+            ],
+            [
+                871,
+                497,
+                1054,
+                592
+            ],
+            [
+                1060,
+                513,
+                1246,
+                603
+            ],
+            [
+                446,
+                602,
+                616,
+                703
+            ],
+            [
+                612,
+                601,
+                863,
+                720
+            ],
+            [
+                867,
+                599,
+                1302,
+                719
+            ],
+            [
+                455,
+                757,
+                1579,
+                794
+            ],
+            [
+                453,
+                805,
+                1569,
+                842
+            ],
+            [
+                453,
+                852,
+                1408,
+                891
+            ],
+            [
+                455,
+                952,
+                1568,
+                980
+            ],
+            [
+                456,
+                991,
+                1613,
+                1015
+            ],
+            [
+                1432,
+                2017,
+                1593,
+                2039
+            ],
+            [
+                107,
+                2062,
+                226,
+                2097
+            ]
+        ]
+    }
+}

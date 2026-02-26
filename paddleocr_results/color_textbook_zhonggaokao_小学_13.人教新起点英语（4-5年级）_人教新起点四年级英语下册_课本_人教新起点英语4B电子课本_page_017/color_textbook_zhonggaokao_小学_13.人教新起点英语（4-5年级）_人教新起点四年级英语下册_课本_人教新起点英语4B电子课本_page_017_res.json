@@ -1,0 +1,335 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/color_textbook_zhonggaokao_小学_13.人教新起点英语（4-5年级）_人教新起点四年级英语下册_课本_人教新起点英语4B电子课本_page_017.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 1653,
+    "height": 2339,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "doc_title",
+            "block_content": "Unit t2 Cities ",
+            "block_bbox": [
+                131,
+                97,
+                705,
+                191
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "number",
+            "block_content": "12",
+            "block_bbox": [
+                131,
+                2229,
+                188,
+                2269
+            ],
+            "block_id": 1,
+            "block_order": null
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 3,
+                "label": "number",
+                "score": 0.6001356840133667,
+                "coordinate": [
+                    131.48291015625,
+                    2229.8095703125,
+                    188.33380126953125,
+                    2269.42529296875
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.3163667917251587,
+                "coordinate": [
+                    131.23342895507812,
+                    97.52651977539062,
+                    705.124267578125,
+                    191.33160400390625
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    136,
+                    101
+                ],
+                [
+                    338,
+                    101
+                ],
+                [
+                    338,
+                    186
+                ],
+                [
+                    136,
+                    186
+                ]
+            ],
+            [
+                [
+                    293,
+                    93
+                ],
+                [
+                    704,
+                    93
+                ],
+                [
+                    704,
+                    191
+                ],
+                [
+                    293,
+                    191
+                ]
+            ],
+            [
+                [
+                    1054,
+                    966
+                ],
+                [
+                    1100,
+                    966
+                ],
+                [
+                    1100,
+                    1014
+                ],
+                [
+                    1054,
+                    1014
+                ]
+            ],
+            [
+                [
+                    469,
+                    1223
+                ],
+                [
+                    1315,
+                    1146
+                ],
+                [
+                    1321,
+                    1217
+                ],
+                [
+                    475,
+                    1295
+                ]
+            ],
+            [
+                [
+                    137,
+                    2230
+                ],
+                [
+                    188,
+                    2230
+                ],
+                [
+                    188,
+                    2273
+                ],
+                [
+                    137,
+                    2273
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "Unit",
+            "t2 Cities",
+            "®",
+            "Kinnua Street",
+            "12"
+        ],
+        "rec_scores": [
+            0.9967032074928284,
+            0.9619674682617188,
+            0.16188541054725647,
+            0.8145565390586853,
+            0.9993597865104675
+        ],
+        "rec_polys": [
+            [
+                [
+                    136,
+                    101
+                ],
+                [
+                    338,
+                    101
+                ],
+                [
+                    338,
+                    186
+                ],
+                [
+                    136,
+                    186
+                ]
+            ],
+            [
+                [
+                    293,
+                    93
+                ],
+                [
+                    704,
+                    93
+                ],
+                [
+                    704,
+                    191
+                ],
+                [
+                    293,
+                    191
+                ]
+            ],
+            [
+                [
+                    1054,
+                    966
+                ],
+                [
+                    1100,
+                    966
+                ],
+                [
+                    1100,
+                    1014
+                ],
+                [
+                    1054,
+                    1014
+                ]
+            ],
+            [
+                [
+                    469,
+                    1223
+                ],
+                [
+                    1315,
+                    1146
+                ],
+                [
+                    1321,
+                    1217
+                ],
+                [
+                    475,
+                    1295
+                ]
+            ],
+            [
+                [
+                    137,
+                    2230
+                ],
+                [
+                    188,
+                    2230
+                ],
+                [
+                    188,
+                    2273
+                ],
+                [
+                    137,
+                    2273
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                136,
+                101,
+                338,
+                186
+            ],
+            [
+                293,
+                93,
+                704,
+                191
+            ],
+            [
+                1054,
+                966,
+                1100,
+                1014
+            ],
+            [
+                469,
+                1146,
+                1321,
+                1295
+            ],
+            [
+                137,
+                2230,
+                188,
+                2273
+            ]
+        ]
+    }
+}

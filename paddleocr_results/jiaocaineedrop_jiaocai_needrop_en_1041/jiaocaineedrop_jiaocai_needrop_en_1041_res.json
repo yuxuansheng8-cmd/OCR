@@ -1,0 +1,200 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/jiaocaineedrop_jiaocai_needrop_en_1041.jpg",
+    "page_index": null,
+    "page_count": null,
+    "width": 1701,
+    "height": 2292,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "测小灯泡电功率的其他方法",
+            "block_bbox": [
+                300,
+                246,
+                704,
+                283
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "footer",
+            "block_content": "第十讲 电功率突破（中）157",
+            "block_bbox": [
+                1099,
+                2142,
+                1476,
+                2173
+            ],
+            "block_id": 1,
+            "block_order": null
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 14,
+                "label": "footer",
+                "score": 0.8666650652885437,
+                "coordinate": [
+                    1099.03662109375,
+                    2142.135986328125,
+                    1476.3330078125,
+                    2173.368896484375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.44867488741874695,
+                "coordinate": [
+                    300.337158203125,
+                    246.8029327392578,
+                    704.1605224609375,
+                    283.12042236328125
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    300,
+                    248
+                ],
+                [
+                    707,
+                    246
+                ],
+                [
+                    707,
+                    286
+                ],
+                [
+                    300,
+                    289
+                ]
+            ],
+            [
+                [
+                    1099,
+                    2141
+                ],
+                [
+                    1480,
+                    2143
+                ],
+                [
+                    1480,
+                    2181
+                ],
+                [
+                    1099,
+                    2179
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "测小灯泡电功率的其他方法",
+            "第十讲 电功率突破（中）157"
+        ],
+        "rec_scores": [
+            0.9977235794067383,
+            0.9463193416595459
+        ],
+        "rec_polys": [
+            [
+                [
+                    300,
+                    248
+                ],
+                [
+                    707,
+                    246
+                ],
+                [
+                    707,
+                    286
+                ],
+                [
+                    300,
+                    289
+                ]
+            ],
+            [
+                [
+                    1099,
+                    2141
+                ],
+                [
+                    1480,
+                    2143
+                ],
+                [
+                    1480,
+                    2181
+                ],
+                [
+                    1099,
+                    2179
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                300,
+                246,
+                707,
+                289
+            ],
+            [
+                1099,
+                2141,
+                1480,
+                2181
+            ]
+        ]
+    }
+}

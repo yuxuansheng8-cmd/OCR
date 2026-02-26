@@ -1,0 +1,358 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/yanbaopptmerge_yanbaoPPT_805.jpg",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "学习第二节：",
+            "block_bbox": [
+                538,
+                253,
+                1145,
+                362
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "我们的大地给予我们足够的食品，我们将共享。\n",
+            "block_bbox": [
+                157,
+                407,
+                1761,
+                720
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "text",
+            "block_content": "我们的天空给予我们遍地的彩虹，我们将保卫它们。\n",
+            "block_bbox": [
+                159,
+                812,
+                1759,
+                1127
+            ],
+            "block_id": 2,
+            "block_order": 3
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8477699160575867,
+                "coordinate": [
+                    157.29144287109375,
+                    407.56500244140625,
+                    1761.830322265625,
+                    720.5625610351562
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.7514888048171997,
+                "coordinate": [
+                    159.9825439453125,
+                    812.8670654296875,
+                    1759.478271484375,
+                    1127.1422119140625
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.6380597352981567,
+                "coordinate": [
+                    538.8472900390625,
+                    253.75762939453125,
+                    1145.0194091796875,
+                    362.29608154296875
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    539,
+                    242
+                ],
+                [
+                    1145,
+                    244
+                ],
+                [
+                    1145,
+                    377
+                ],
+                [
+                    538,
+                    375
+                ]
+            ],
+            [
+                [
+                    157,
+                    401
+                ],
+                [
+                    1770,
+                    401
+                ],
+                [
+                    1770,
+                    540
+                ],
+                [
+                    157,
+                    540
+                ]
+            ],
+            [
+                [
+                    157,
+                    605
+                ],
+                [
+                    776,
+                    605
+                ],
+                [
+                    776,
+                    744
+                ],
+                [
+                    157,
+                    744
+                ]
+            ],
+            [
+                [
+                    154,
+                    805
+                ],
+                [
+                    1771,
+                    805
+                ],
+                [
+                    1771,
+                    946
+                ],
+                [
+                    154,
+                    946
+                ]
+            ],
+            [
+                [
+                    242,
+                    1012
+                ],
+                [
+                    1078,
+                    1012
+                ],
+                [
+                    1078,
+                    1146
+                ],
+                [
+                    242,
+                    1146
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "学习第二节：",
+            "我们的大地给予我们足够的食品，",
+            "我们将共享。",
+            "我们的天空给予我们遍地的彩虹，",
+            "我们将保卫它们。"
+        ],
+        "rec_scores": [
+            0.9745509624481201,
+            0.9909235835075378,
+            0.999241292476654,
+            0.9961850643157959,
+            0.9993067979812622
+        ],
+        "rec_polys": [
+            [
+                [
+                    539,
+                    242
+                ],
+                [
+                    1145,
+                    244
+                ],
+                [
+                    1145,
+                    377
+                ],
+                [
+                    538,
+                    375
+                ]
+            ],
+            [
+                [
+                    157,
+                    401
+                ],
+                [
+                    1770,
+                    401
+                ],
+                [
+                    1770,
+                    540
+                ],
+                [
+                    157,
+                    540
+                ]
+            ],
+            [
+                [
+                    157,
+                    605
+                ],
+                [
+                    776,
+                    605
+                ],
+                [
+                    776,
+                    744
+                ],
+                [
+                    157,
+                    744
+                ]
+            ],
+            [
+                [
+                    154,
+                    805
+                ],
+                [
+                    1771,
+                    805
+                ],
+                [
+                    1771,
+                    946
+                ],
+                [
+                    154,
+                    946
+                ]
+            ],
+            [
+                [
+                    242,
+                    1012
+                ],
+                [
+                    1078,
+                    1012
+                ],
+                [
+                    1078,
+                    1146
+                ],
+                [
+                    242,
+                    1146
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                538,
+                242,
+                1145,
+                377
+            ],
+            [
+                157,
+                401,
+                1770,
+                540
+            ],
+            [
+                157,
+                605,
+                776,
+                744
+            ],
+            [
+                154,
+                805,
+                1771,
+                946
+            ],
+            [
+                242,
+                1012,
+                1078,
+                1146
+            ]
+        ]
+    }
+}

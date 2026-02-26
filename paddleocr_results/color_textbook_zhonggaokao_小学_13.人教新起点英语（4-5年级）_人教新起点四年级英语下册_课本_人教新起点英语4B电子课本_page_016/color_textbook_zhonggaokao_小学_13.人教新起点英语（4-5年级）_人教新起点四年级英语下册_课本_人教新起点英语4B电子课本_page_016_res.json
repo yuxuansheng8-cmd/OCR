@@ -1,0 +1,336 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/color_textbook_zhonggaokao_小学_13.人教新起点英语（4-5年级）_人教新起点四年级英语下册_课本_人教新起点英语4B电子课本_page_016.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 1653,
+    "height": 2339,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "image",
+            "block_content": "M \n",
+            "block_bbox": [
+                147,
+                120,
+                1502,
+                1632
+            ],
+            "block_id": 0,
+            "block_order": null
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "B Draw the route.",
+            "block_bbox": [
+                124,
+                1650,
+                618,
+                1706
+            ],
+            "block_id": 1,
+            "block_order": 1
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                179,
+                1750,
+                1471,
+                2161
+            ],
+            "block_id": 2,
+            "block_order": null
+        },
+        {
+            "block_label": "number",
+            "block_content": "11",
+            "block_bbox": [
+                1444,
+                2215,
+                1484,
+                2250
+            ],
+            "block_id": 3,
+            "block_order": null
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 1,
+                "label": "image",
+                "score": 0.8800470232963562,
+                "coordinate": [
+                    179.132080078125,
+                    1750.10205078125,
+                    1471.906494140625,
+                    2161.12890625
+                ]
+            },
+            {
+                "cls_id": 1,
+                "label": "image",
+                "score": 0.8200943470001221,
+                "coordinate": [
+                    147.90240478515625,
+                    120.9674072265625,
+                    1502.207275390625,
+                    1632.27099609375
+                ]
+            },
+            {
+                "cls_id": 3,
+                "label": "number",
+                "score": 0.8079816102981567,
+                "coordinate": [
+                    1444.296142578125,
+                    2215.18994140625,
+                    1484.534423828125,
+                    2250.58447265625
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.7263206243515015,
+                "coordinate": [
+                    124.3785400390625,
+                    1650.107666015625,
+                    618.9782104492188,
+                    1706.641357421875
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    1027,
+                    1122
+                ],
+                [
+                    1096,
+                    1122
+                ],
+                [
+                    1096,
+                    1171
+                ],
+                [
+                    1027,
+                    1171
+                ]
+            ],
+            [
+                [
+                    140,
+                    1657
+                ],
+                [
+                    174,
+                    1657
+                ],
+                [
+                    174,
+                    1701
+                ],
+                [
+                    140,
+                    1701
+                ]
+            ],
+            [
+                [
+                    197,
+                    1649
+                ],
+                [
+                    616,
+                    1652
+                ],
+                [
+                    616,
+                    1714
+                ],
+                [
+                    197,
+                    1711
+                ]
+            ],
+            [
+                [
+                    1441,
+                    2213
+                ],
+                [
+                    1491,
+                    2213
+                ],
+                [
+                    1491,
+                    2257
+                ],
+                [
+                    1441,
+                    2257
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "M",
+            "B",
+            "Draw the route.",
+            "11"
+        ],
+        "rec_scores": [
+            0.398532509803772,
+            0.9937697052955627,
+            0.9304078817367554,
+            0.9889891147613525
+        ],
+        "rec_polys": [
+            [
+                [
+                    1027,
+                    1122
+                ],
+                [
+                    1096,
+                    1122
+                ],
+                [
+                    1096,
+                    1171
+                ],
+                [
+                    1027,
+                    1171
+                ]
+            ],
+            [
+                [
+                    140,
+                    1657
+                ],
+                [
+                    174,
+                    1657
+                ],
+                [
+                    174,
+                    1701
+                ],
+                [
+                    140,
+                    1701
+                ]
+            ],
+            [
+                [
+                    197,
+                    1649
+                ],
+                [
+                    616,
+                    1652
+                ],
+                [
+                    616,
+                    1714
+                ],
+                [
+                    197,
+                    1711
+                ]
+            ],
+            [
+                [
+                    1441,
+                    2213
+                ],
+                [
+                    1491,
+                    2213
+                ],
+                [
+                    1491,
+                    2257
+                ],
+                [
+                    1441,
+                    2257
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                1027,
+                1122,
+                1096,
+                1171
+            ],
+            [
+                140,
+                1657,
+                174,
+                1701
+            ],
+            [
+                197,
+                1649,
+                616,
+                1714
+            ],
+            [
+                1441,
+                2213,
+                1491,
+                2257
+            ]
+        ]
+    }
+}

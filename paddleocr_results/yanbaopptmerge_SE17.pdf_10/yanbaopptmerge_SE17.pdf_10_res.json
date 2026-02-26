@@ -1,0 +1,923 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/yanbaopptmerge_SE17.pdf_10.jpg",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Interface Design Principles -I ",
+            "block_bbox": [
+                67,
+                235,
+                1083,
+                300
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "Anticipation—A WebApp should be designed so that it anticipates the use's next move.\n",
+            "block_bbox": [
+                171,
+                357,
+                1783,
+                461
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "text",
+            "block_content": "Communication—The interface should communicate the status of any activity initiatedbytheuser \n",
+            "block_bbox": [
+                172,
+                490,
+                1795,
+                597
+            ],
+            "block_id": 2,
+            "block_order": 3
+        },
+        {
+            "block_label": "text",
+            "block_content": "Consistency—The use of navigation controls, menus, icons,and aesthetics (e.g., color, shape, layout)\n",
+            "block_bbox": [
+                172,
+                622,
+                1676,
+                731
+            ],
+            "block_id": 3,
+            "block_order": 4
+        },
+        {
+            "block_label": "text",
+            "block_content": "Controlled autonomy—The interface should facilitate user movement throughout the WebApp, but it should do so in a manner that enforces navigation conventions that have been established for the application.",
+            "block_bbox": [
+                174,
+                755,
+                1795,
+                923
+            ],
+            "block_id": 4,
+            "block_order": 5
+        },
+        {
+            "block_label": "text",
+            "block_content": "Efficiency—The design of the WebApp and its interface should optimize the user's work efficiency, not the efficiency of the Web engineer who designs and builds it or the client-server environment that executes it.\n",
+            "block_bbox": [
+                171,
+                947,
+                1740,
+                1172
+            ],
+            "block_id": 5,
+            "block_order": 6
+        },
+        {
+            "block_label": "image",
+            "block_content": "",
+            "block_bbox": [
+                0,
+                1260,
+                358,
+                1499
+            ],
+            "block_id": 6,
+            "block_order": null
+        },
+        {
+            "block_label": "number",
+            "block_content": "11",
+            "block_bbox": [
+                1840,
+                1381,
+                1874,
+                1415
+            ],
+            "block_id": 7,
+            "block_order": null
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9751401543617249,
+                "coordinate": [
+                    171.85186767578125,
+                    947.0604248046875,
+                    1740.447998046875,
+                    1172.9300537109375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.974721372127533,
+                "coordinate": [
+                    174.08343505859375,
+                    755.4189453125,
+                    1795.833984375,
+                    923.176025390625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9677706360816956,
+                "coordinate": [
+                    171.8751220703125,
+                    357.452392578125,
+                    1783.10302734375,
+                    461.8927001953125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9671648740768433,
+                "coordinate": [
+                    172.57330322265625,
+                    490.09161376953125,
+                    1795.098876953125,
+                    597.6748657226562
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.966711163520813,
+                "coordinate": [
+                    172.7392578125,
+                    622.7174072265625,
+                    1676.4659423828125,
+                    731.92578125
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.8783447742462158,
+                "coordinate": [
+                    67.18429565429688,
+                    235.34405517578125,
+                    1083.2559814453125,
+                    300.3377685546875
+                ]
+            },
+            {
+                "cls_id": 3,
+                "label": "number",
+                "score": 0.7743757963180542,
+                "coordinate": [
+                    1840.312744140625,
+                    1381.575439453125,
+                    1874.721435546875,
+                    1415.102783203125
+                ]
+            },
+            {
+                "cls_id": 1,
+                "label": "image",
+                "score": 0.5300225615501404,
+                "coordinate": [
+                    0,
+                    1260.3648681640625,
+                    358.7428894042969,
+                    1499.3927001953125
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    139,
+                    231
+                ],
+                [
+                    1090,
+                    233
+                ],
+                [
+                    1090,
+                    304
+                ],
+                [
+                    139,
+                    302
+                ]
+            ],
+            [
+                [
+                    252,
+                    355
+                ],
+                [
+                    1788,
+                    357
+                ],
+                [
+                    1788,
+                    411
+                ],
+                [
+                    252,
+                    409
+                ]
+            ],
+            [
+                [
+                    254,
+                    421
+                ],
+                [
+                    632,
+                    421
+                ],
+                [
+                    632,
+                    465
+                ],
+                [
+                    254,
+                    465
+                ]
+            ],
+            [
+                [
+                    254,
+                    488
+                ],
+                [
+                    1797,
+                    493
+                ],
+                [
+                    1797,
+                    543
+                ],
+                [
+                    254,
+                    538
+                ]
+            ],
+            [
+                [
+                    253,
+                    550
+                ],
+                [
+                    861,
+                    553
+                ],
+                [
+                    861,
+                    600
+                ],
+                [
+                    253,
+                    598
+                ]
+            ],
+            [
+                [
+                    252,
+                    620
+                ],
+                [
+                    1681,
+                    622
+                ],
+                [
+                    1681,
+                    676
+                ],
+                [
+                    252,
+                    674
+                ]
+            ],
+            [
+                [
+                    252,
+                    683
+                ],
+                [
+                    1071,
+                    685
+                ],
+                [
+                    1070,
+                    736
+                ],
+                [
+                    252,
+                    734
+                ]
+            ],
+            [
+                [
+                    253,
+                    753
+                ],
+                [
+                    1781,
+                    753
+                ],
+                [
+                    1781,
+                    806
+                ],
+                [
+                    253,
+                    806
+                ]
+            ],
+            [
+                [
+                    251,
+                    815
+                ],
+                [
+                    1797,
+                    814
+                ],
+                [
+                    1797,
+                    865
+                ],
+                [
+                    251,
+                    866
+                ]
+            ],
+            [
+                [
+                    251,
+                    874
+                ],
+                [
+                    1794,
+                    876
+                ],
+                [
+                    1794,
+                    930
+                ],
+                [
+                    251,
+                    928
+                ]
+            ],
+            [
+                [
+                    252,
+                    945
+                ],
+                [
+                    1643,
+                    944
+                ],
+                [
+                    1643,
+                    998
+                ],
+                [
+                    252,
+                    999
+                ]
+            ],
+            [
+                [
+                    250,
+                    1007
+                ],
+                [
+                    1669,
+                    1005
+                ],
+                [
+                    1669,
+                    1059
+                ],
+                [
+                    250,
+                    1061
+                ]
+            ],
+            [
+                [
+                    252,
+                    1070
+                ],
+                [
+                    1744,
+                    1069
+                ],
+                [
+                    1744,
+                    1120
+                ],
+                [
+                    252,
+                    1121
+                ]
+            ],
+            [
+                [
+                    254,
+                    1131
+                ],
+                [
+                    607,
+                    1131
+                ],
+                [
+                    607,
+                    1176
+                ],
+                [
+                    254,
+                    1176
+                ]
+            ],
+            [
+                [
+                    1839,
+                    1380
+                ],
+                [
+                    1882,
+                    1380
+                ],
+                [
+                    1882,
+                    1419
+                ],
+                [
+                    1839,
+                    1419
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "Interface Design Principles -I",
+            "Anticipation—A WebApp should be designed so that it anticipates the",
+            "use's next move.",
+            "Communication—The interface should communicate the status of any",
+            "activity initiatedbytheuser",
+            "Consistency—The use of navigation controls, menus, icons,and",
+            "aesthetics (e.g., color, shape, layout)",
+            "Controlled autonomy—The interface should facilitate user movement",
+            "throughout the WebApp, but it should do so in a manner that enforces",
+            "navigation conventions that have been established for the application.",
+            "Efficiency—The design of the WebApp and its interface should",
+            "optimize the user's work efficiency, not the efficiency of the Web",
+            "engineer who designs and builds it or the client-server environment",
+            "that executes it.",
+            "11"
+        ],
+        "rec_scores": [
+            0.9640117883682251,
+            0.9464096426963806,
+            0.9537878036499023,
+            0.9677687883377075,
+            0.9612979292869568,
+            0.9532793760299683,
+            0.9444605708122253,
+            0.9538246989250183,
+            0.9613143801689148,
+            0.9776442646980286,
+            0.9598332047462463,
+            0.962413489818573,
+            0.9699774384498596,
+            0.9835810661315918,
+            0.9988999366760254
+        ],
+        "rec_polys": [
+            [
+                [
+                    139,
+                    231
+                ],
+                [
+                    1090,
+                    233
+                ],
+                [
+                    1090,
+                    304
+                ],
+                [
+                    139,
+                    302
+                ]
+            ],
+            [
+                [
+                    252,
+                    355
+                ],
+                [
+                    1788,
+                    357
+                ],
+                [
+                    1788,
+                    411
+                ],
+                [
+                    252,
+                    409
+                ]
+            ],
+            [
+                [
+                    254,
+                    421
+                ],
+                [
+                    632,
+                    421
+                ],
+                [
+                    632,
+                    465
+                ],
+                [
+                    254,
+                    465
+                ]
+            ],
+            [
+                [
+                    254,
+                    488
+                ],
+                [
+                    1797,
+                    493
+                ],
+                [
+                    1797,
+                    543
+                ],
+                [
+                    254,
+                    538
+                ]
+            ],
+            [
+                [
+                    253,
+                    550
+                ],
+                [
+                    861,
+                    553
+                ],
+                [
+                    861,
+                    600
+                ],
+                [
+                    253,
+                    598
+                ]
+            ],
+            [
+                [
+                    252,
+                    620
+                ],
+                [
+                    1681,
+                    622
+                ],
+                [
+                    1681,
+                    676
+                ],
+                [
+                    252,
+                    674
+                ]
+            ],
+            [
+                [
+                    252,
+                    683
+                ],
+                [
+                    1071,
+                    685
+                ],
+                [
+                    1070,
+                    736
+                ],
+                [
+                    252,
+                    734
+                ]
+            ],
+            [
+                [
+                    253,
+                    753
+                ],
+                [
+                    1781,
+                    753
+                ],
+                [
+                    1781,
+                    806
+                ],
+                [
+                    253,
+                    806
+                ]
+            ],
+            [
+                [
+                    251,
+                    815
+                ],
+                [
+                    1797,
+                    814
+                ],
+                [
+                    1797,
+                    865
+                ],
+                [
+                    251,
+                    866
+                ]
+            ],
+            [
+                [
+                    251,
+                    874
+                ],
+                [
+                    1794,
+                    876
+                ],
+                [
+                    1794,
+                    930
+                ],
+                [
+                    251,
+                    928
+                ]
+            ],
+            [
+                [
+                    252,
+                    945
+                ],
+                [
+                    1643,
+                    944
+                ],
+                [
+                    1643,
+                    998
+                ],
+                [
+                    252,
+                    999
+                ]
+            ],
+            [
+                [
+                    250,
+                    1007
+                ],
+                [
+                    1669,
+                    1005
+                ],
+                [
+                    1669,
+                    1059
+                ],
+                [
+                    250,
+                    1061
+                ]
+            ],
+            [
+                [
+                    252,
+                    1070
+                ],
+                [
+                    1744,
+                    1069
+                ],
+                [
+                    1744,
+                    1120
+                ],
+                [
+                    252,
+                    1121
+                ]
+            ],
+            [
+                [
+                    254,
+                    1131
+                ],
+                [
+                    607,
+                    1131
+                ],
+                [
+                    607,
+                    1176
+                ],
+                [
+                    254,
+                    1176
+                ]
+            ],
+            [
+                [
+                    1839,
+                    1380
+                ],
+                [
+                    1882,
+                    1380
+                ],
+                [
+                    1882,
+                    1419
+                ],
+                [
+                    1839,
+                    1419
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                139,
+                231,
+                1090,
+                304
+            ],
+            [
+                252,
+                355,
+                1788,
+                411
+            ],
+            [
+                254,
+                421,
+                632,
+                465
+            ],
+            [
+                254,
+                488,
+                1797,
+                543
+            ],
+            [
+                253,
+                550,
+                861,
+                600
+            ],
+            [
+                252,
+                620,
+                1681,
+                676
+            ],
+            [
+                252,
+                683,
+                1071,
+                736
+            ],
+            [
+                253,
+                753,
+                1781,
+                806
+            ],
+            [
+                251,
+                814,
+                1797,
+                866
+            ],
+            [
+                251,
+                874,
+                1794,
+                930
+            ],
+            [
+                252,
+                944,
+                1643,
+                999
+            ],
+            [
+                250,
+                1005,
+                1669,
+                1061
+            ],
+            [
+                252,
+                1069,
+                1744,
+                1121
+            ],
+            [
+                254,
+                1131,
+                607,
+                1176
+            ],
+            [
+                1839,
+                1380,
+                1882,
+                1419
+            ]
+        ]
+    }
+}

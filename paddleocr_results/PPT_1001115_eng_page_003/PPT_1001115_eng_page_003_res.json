@@ -1,0 +1,697 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/PPT_1001115_eng_page_003.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Who Am I?",
+            "block_bbox": [
+                719,
+                133,
+                1273,
+                231
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "Min-Te Sun (Peter) Sun ",
+            "block_bbox": [
+                113,
+                372,
+                969,
+                451
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "text",
+            "block_content": "- An associate professor of Computer Science &Information Engineering, National Central University ",
+            "block_bbox": [
+                206,
+                488,
+                1821,
+                645
+            ],
+            "block_id": 2,
+            "block_order": 3
+        },
+        {
+            "block_label": "text",
+            "block_content": " Studied in US for a long time (from 1993 ~ 2002)\n",
+            "block_bbox": [
+                209,
+                678,
+                1119,
+                835
+            ],
+            "block_id": 3,
+            "block_order": 4
+        },
+        {
+            "block_label": "text",
+            "block_content": "Worked as a CS professor at Auburn University,Alabama between 2002 and 2008 (before coming back to Taiwan)\n",
+            "block_bbox": [
+                209,
+                868,
+                1880,
+                1111
+            ],
+            "block_id": 4,
+            "block_order": 5
+        },
+        {
+            "block_label": "text",
+            "block_content": "– Have taught CS courses in English for more than 10years \n",
+            "block_bbox": [
+                208,
+                1146,
+                1773,
+                1300
+            ],
+            "block_id": 5,
+            "block_order": 6
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8423030972480774,
+                "coordinate": [
+                    209.44012451171875,
+                    868.48486328125,
+                    1880.862548828125,
+                    1111.92333984375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8278149962425232,
+                "coordinate": [
+                    208.98193359375,
+                    1146.504150390625,
+                    1773.582275390625,
+                    1300.632080078125
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.7663484215736389,
+                "coordinate": [
+                    206.86761474609375,
+                    488.214599609375,
+                    1821.924560546875,
+                    645.5794677734375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.7004542350769043,
+                "coordinate": [
+                    209.97018432617188,
+                    678.2915649414062,
+                    1119.7978515625,
+                    835.3931274414062
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.6699772477149963,
+                "coordinate": [
+                    719.54150390625,
+                    133.3436279296875,
+                    1273.697021484375,
+                    231.8388671875
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.542586624622345,
+                "coordinate": [
+                    113.8641357421875,
+                    372.10693359375,
+                    969.4193115234375,
+                    451.7454833984375
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    712,
+                    115
+                ],
+                [
+                    1299,
+                    115
+                ],
+                [
+                    1299,
+                    254
+                ],
+                [
+                    712,
+                    254
+                ]
+            ],
+            [
+                [
+                    189,
+                    370
+                ],
+                [
+                    971,
+                    370
+                ],
+                [
+                    971,
+                    455
+                ],
+                [
+                    189,
+                    455
+                ]
+            ],
+            [
+                [
+                    252,
+                    487
+                ],
+                [
+                    1633,
+                    487
+                ],
+                [
+                    1633,
+                    558
+                ],
+                [
+                    252,
+                    558
+                ]
+            ],
+            [
+                [
+                    275,
+                    570
+                ],
+                [
+                    1821,
+                    575
+                ],
+                [
+                    1820,
+                    649
+                ],
+                [
+                    275,
+                    645
+                ]
+            ],
+            [
+                [
+                    269,
+                    672
+                ],
+                [
+                    1123,
+                    676
+                ],
+                [
+                    1123,
+                    750
+                ],
+                [
+                    269,
+                    746
+                ]
+            ],
+            [
+                [
+                    277,
+                    762
+                ],
+                [
+                    849,
+                    764
+                ],
+                [
+                    849,
+                    838
+                ],
+                [
+                    277,
+                    836
+                ]
+            ],
+            [
+                [
+                    272,
+                    864
+                ],
+                [
+                    1658,
+                    868
+                ],
+                [
+                    1658,
+                    943
+                ],
+                [
+                    272,
+                    938
+                ]
+            ],
+            [
+                [
+                    273,
+                    952
+                ],
+                [
+                    1885,
+                    952
+                ],
+                [
+                    1885,
+                    1029
+                ],
+                [
+                    273,
+                    1029
+                ]
+            ],
+            [
+                [
+                    270,
+                    1038
+                ],
+                [
+                    590,
+                    1041
+                ],
+                [
+                    589,
+                    1114
+                ],
+                [
+                    269,
+                    1111
+                ]
+            ],
+            [
+                [
+                    211,
+                    1146
+                ],
+                [
+                    1777,
+                    1143
+                ],
+                [
+                    1777,
+                    1217
+                ],
+                [
+                    211,
+                    1220
+                ]
+            ],
+            [
+                [
+                    271,
+                    1244
+                ],
+                [
+                    446,
+                    1241
+                ],
+                [
+                    447,
+                    1306
+                ],
+                [
+                    272,
+                    1309
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "Who Am I?",
+            "Min-Te Sun (Peter) Sun",
+            "- An associate professor of Computer Science &",
+            "Information Engineering, National Central University",
+            " Studied in US for a long time",
+            "(from 1993 ~ 2002)",
+            "Worked as a CS professor at Auburn University,",
+            "Alabama between 2002 and 2008 (before coming back",
+            "to Taiwan)",
+            "– Have taught CS courses in English for more than 10",
+            "years"
+        ],
+        "rec_scores": [
+            0.9401739835739136,
+            0.9799986481666565,
+            0.9598546028137207,
+            0.9867882132530212,
+            0.9463377594947815,
+            0.9477036595344543,
+            0.9868456721305847,
+            0.9888828992843628,
+            0.9938274621963501,
+            0.9730192422866821,
+            0.999262809753418
+        ],
+        "rec_polys": [
+            [
+                [
+                    712,
+                    115
+                ],
+                [
+                    1299,
+                    115
+                ],
+                [
+                    1299,
+                    254
+                ],
+                [
+                    712,
+                    254
+                ]
+            ],
+            [
+                [
+                    189,
+                    370
+                ],
+                [
+                    971,
+                    370
+                ],
+                [
+                    971,
+                    455
+                ],
+                [
+                    189,
+                    455
+                ]
+            ],
+            [
+                [
+                    252,
+                    487
+                ],
+                [
+                    1633,
+                    487
+                ],
+                [
+                    1633,
+                    558
+                ],
+                [
+                    252,
+                    558
+                ]
+            ],
+            [
+                [
+                    275,
+                    570
+                ],
+                [
+                    1821,
+                    575
+                ],
+                [
+                    1820,
+                    649
+                ],
+                [
+                    275,
+                    645
+                ]
+            ],
+            [
+                [
+                    269,
+                    672
+                ],
+                [
+                    1123,
+                    676
+                ],
+                [
+                    1123,
+                    750
+                ],
+                [
+                    269,
+                    746
+                ]
+            ],
+            [
+                [
+                    277,
+                    762
+                ],
+                [
+                    849,
+                    764
+                ],
+                [
+                    849,
+                    838
+                ],
+                [
+                    277,
+                    836
+                ]
+            ],
+            [
+                [
+                    272,
+                    864
+                ],
+                [
+                    1658,
+                    868
+                ],
+                [
+                    1658,
+                    943
+                ],
+                [
+                    272,
+                    938
+                ]
+            ],
+            [
+                [
+                    273,
+                    952
+                ],
+                [
+                    1885,
+                    952
+                ],
+                [
+                    1885,
+                    1029
+                ],
+                [
+                    273,
+                    1029
+                ]
+            ],
+            [
+                [
+                    270,
+                    1038
+                ],
+                [
+                    590,
+                    1041
+                ],
+                [
+                    589,
+                    1114
+                ],
+                [
+                    269,
+                    1111
+                ]
+            ],
+            [
+                [
+                    211,
+                    1146
+                ],
+                [
+                    1777,
+                    1143
+                ],
+                [
+                    1777,
+                    1217
+                ],
+                [
+                    211,
+                    1220
+                ]
+            ],
+            [
+                [
+                    271,
+                    1244
+                ],
+                [
+                    446,
+                    1241
+                ],
+                [
+                    447,
+                    1306
+                ],
+                [
+                    272,
+                    1309
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                712,
+                115,
+                1299,
+                254
+            ],
+            [
+                189,
+                370,
+                971,
+                455
+            ],
+            [
+                252,
+                487,
+                1633,
+                558
+            ],
+            [
+                275,
+                570,
+                1821,
+                649
+            ],
+            [
+                269,
+                672,
+                1123,
+                750
+            ],
+            [
+                277,
+                762,
+                849,
+                838
+            ],
+            [
+                272,
+                864,
+                1658,
+                943
+            ],
+            [
+                273,
+                952,
+                1885,
+                1029
+            ],
+            [
+                269,
+                1038,
+                590,
+                1114
+            ],
+            [
+                211,
+                1143,
+                1777,
+                1220
+            ],
+            [
+                271,
+                1241,
+                447,
+                1309
+            ]
+        ]
+    }
+}

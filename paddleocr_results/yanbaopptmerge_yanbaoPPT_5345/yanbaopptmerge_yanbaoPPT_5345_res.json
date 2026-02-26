@@ -1,0 +1,313 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/yanbaopptmerge_yanbaoPPT_5345.jpg",
+    "page_index": null,
+    "page_count": null,
+    "width": 2667,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "情境导入",
+            "block_bbox": [
+                241,
+                204,
+                611,
+                296
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "小朋友们正在游泳呢！我们根据这个图能列出几个加减法算式呢?\n",
+            "block_bbox": [
+                354,
+                388,
+                2245,
+                583
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "image",
+            "block_content": "山\n\n",
+            "block_bbox": [
+                740,
+                688,
+                2056,
+                1364
+            ],
+            "block_id": 2,
+            "block_order": null
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.950871467590332,
+                "coordinate": [
+                    354.7333984375,
+                    388.8134765625,
+                    2245.345703125,
+                    583.5061645507812
+                ]
+            },
+            {
+                "cls_id": 1,
+                "label": "image",
+                "score": 0.942772626876831,
+                "coordinate": [
+                    740.0863647460938,
+                    688.462646484375,
+                    2056.27001953125,
+                    1364.614990234375
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.8494681715965271,
+                "coordinate": [
+                    241.15444946289062,
+                    204.42855834960938,
+                    611.1103515625,
+                    296.2275085449219
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    244,
+                    206
+                ],
+                [
+                    610,
+                    203
+                ],
+                [
+                    611,
+                    306
+                ],
+                [
+                    244,
+                    308
+                ]
+            ],
+            [
+                [
+                    560,
+                    386
+                ],
+                [
+                    2254,
+                    386
+                ],
+                [
+                    2254,
+                    491
+                ],
+                [
+                    560,
+                    491
+                ]
+            ],
+            [
+                [
+                    363,
+                    500
+                ],
+                [
+                    1212,
+                    492
+                ],
+                [
+                    1213,
+                    591
+                ],
+                [
+                    364,
+                    599
+                ]
+            ],
+            [
+                [
+                    1520,
+                    772
+                ],
+                [
+                    1823,
+                    772
+                ],
+                [
+                    1823,
+                    896
+                ],
+                [
+                    1520,
+                    896
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "情境导入",
+            "小朋友们正在游泳呢！我们根据这个图能列",
+            "出几个加减法算式呢?",
+            "山"
+        ],
+        "rec_scores": [
+            0.9994915127754211,
+            0.9996082782745361,
+            0.9763900637626648,
+            0.8066022992134094
+        ],
+        "rec_polys": [
+            [
+                [
+                    244,
+                    206
+                ],
+                [
+                    610,
+                    203
+                ],
+                [
+                    611,
+                    306
+                ],
+                [
+                    244,
+                    308
+                ]
+            ],
+            [
+                [
+                    560,
+                    386
+                ],
+                [
+                    2254,
+                    386
+                ],
+                [
+                    2254,
+                    491
+                ],
+                [
+                    560,
+                    491
+                ]
+            ],
+            [
+                [
+                    363,
+                    500
+                ],
+                [
+                    1212,
+                    492
+                ],
+                [
+                    1213,
+                    591
+                ],
+                [
+                    364,
+                    599
+                ]
+            ],
+            [
+                [
+                    1520,
+                    772
+                ],
+                [
+                    1823,
+                    772
+                ],
+                [
+                    1823,
+                    896
+                ],
+                [
+                    1520,
+                    896
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                244,
+                203,
+                611,
+                308
+            ],
+            [
+                560,
+                386,
+                2254,
+                491
+            ],
+            [
+                363,
+                492,
+                1213,
+                599
+            ],
+            [
+                1520,
+                772,
+                1823,
+                896
+            ]
+        ]
+    }
+}

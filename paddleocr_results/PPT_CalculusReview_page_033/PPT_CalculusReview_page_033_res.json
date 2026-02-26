@@ -1,0 +1,258 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/PPT_CalculusReview_page_033.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "paragraph_title",
+            "block_content": "Integral Calculus ",
+            "block_bbox": [
+                540,
+                126,
+                1453,
+                258
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\begin{aligned}\\int a x^{n}\\widehat{c}x=a\\frac{x^{(n+1)}}{n+1}+C\\\\\\int a x\\widehat{c}x=a\\frac{x^{2}}{2}+C\\\\\\int a x^{2}\\widehat{c}x=a\\frac{x^{3}}{3}+C\\end{aligned}",
+            "block_bbox": [
+                442,
+                355,
+                1499,
+                1410
+            ],
+            "block_id": 1,
+            "block_order": 2
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.5474854111671448,
+                "coordinate": [
+                    442.2845458984375,
+                    355.7449951171875,
+                    1499.7686767578125,
+                    1410.8402099609375
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.534408450126648,
+                "coordinate": [
+                    540.4342041015625,
+                    126.86909484863281,
+                    1453.4473876953125,
+                    258.6170654296875
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    540,
+                    127
+                ],
+                [
+                    968,
+                    127
+                ],
+                [
+                    968,
+                    265
+                ],
+                [
+                    540,
+                    265
+                ]
+            ],
+            [
+                [
+                    978,
+                    126
+                ],
+                [
+                    1459,
+                    129
+                ],
+                [
+                    1458,
+                    248
+                ],
+                [
+                    978,
+                    245
+                ]
+            ],
+            [
+                [
+                    442,
+                    355
+                ],
+                [
+                    1499,
+                    355
+                ],
+                [
+                    1499,
+                    1410
+                ],
+                [
+                    442,
+                    1410
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "Integral",
+            "Calculus",
+            "\\begin{aligned}\\int a x^{n}\\widehat{c}x=a\\frac{x^{(n+1)}}{n+1}+C\\\\\\int a x\\widehat{c}x=a\\frac{x^{2}}{2}+C\\\\\\int a x^{2}\\widehat{c}x=a\\frac{x^{3}}{3}+C\\end{aligned}"
+        ],
+        "rec_scores": [
+            0.9932441115379333,
+            0.9993101954460144,
+            1
+        ],
+        "rec_polys": [
+            [
+                [
+                    540,
+                    127
+                ],
+                [
+                    968,
+                    127
+                ],
+                [
+                    968,
+                    265
+                ],
+                [
+                    540,
+                    265
+                ]
+            ],
+            [
+                [
+                    978,
+                    126
+                ],
+                [
+                    1459,
+                    129
+                ],
+                [
+                    1458,
+                    248
+                ],
+                [
+                    978,
+                    245
+                ]
+            ],
+            [
+                [
+                    442,
+                    355
+                ],
+                [
+                    1499,
+                    355
+                ],
+                [
+                    1499,
+                    1410
+                ],
+                [
+                    442,
+                    1410
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                540.0,
+                127.0,
+                968.0,
+                265.0
+            ],
+            [
+                978.0,
+                126.0,
+                1459.0,
+                248.0
+            ],
+            [
+                442.2845458984375,
+                355.7449951171875,
+                1499.7686767578125,
+                1410.8402099609375
+            ]
+        ]
+    },
+    "formula_res_list": [
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\begin{aligned}\\int a x^{n}\\widehat{c}x=a\\frac{x^{(n+1)}}{n+1}+C\\\\\\int a x\\widehat{c}x=a\\frac{x^{2}}{2}+C\\\\\\int a x^{2}\\widehat{c}x=a\\frac{x^{3}}{3}+C\\end{aligned}",
+            "formula_region_id": 1,
+            "dt_polys": [
+                442.2845458984375,
+                355.7449951171875,
+                1499.7686767578125,
+                1410.8402099609375
+            ]
+        }
+    ]
+}

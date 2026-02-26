@@ -1,0 +1,743 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/PPT_BaharMartonosi_page_008.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "doc_title",
+            "block_content": "OTHER THINGS TO CONSIDER ",
+            "block_bbox": [
+                109,
+                213,
+                1193,
+                284
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "o Oral communication is different from written communication \n",
+            "block_bbox": [
+                112,
+                366,
+                1571,
+                511
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "text",
+            "block_content": "Keep it simple and focus on a few key points ",
+            "block_bbox": [
+                189,
+                539,
+                1456,
+                602
+            ],
+            "block_id": 2,
+            "block_order": 3
+        },
+        {
+            "block_label": "text",
+            "block_content": "Repeat key insights ",
+            "block_bbox": [
+                192,
+                624,
+                797,
+                684
+            ],
+            "block_id": 3,
+            "block_order": 4
+        },
+        {
+            "block_label": "text",
+            "block_content": "o Be sensitive to your audience ",
+            "block_bbox": [
+                112,
+                712,
+                1085,
+                778
+            ],
+            "block_id": 4,
+            "block_order": 5
+        },
+        {
+            "block_label": "text",
+            "block_content": "The same talk may need to be adjusted for a different audience \n",
+            "block_bbox": [
+                189,
+                803,
+                1700,
+                929
+            ],
+            "block_id": 5,
+            "block_order": 6
+        },
+        {
+            "block_label": "text",
+            "block_content": "Make the audience want to learn more ",
+            "block_bbox": [
+                112,
+                962,
+                1372,
+                1027
+            ],
+            "block_id": 6,
+            "block_order": 7
+        },
+        {
+            "block_label": "text",
+            "block_content": "Handling Q&A is as important as the formal talk itself \n",
+            "block_bbox": [
+                111,
+                1058,
+                1693,
+                1200
+            ],
+            "block_id": 7,
+            "block_order": 8
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8910995721817017,
+                "coordinate": [
+                    111.02923583984375,
+                    1058.166748046875,
+                    1693.424560546875,
+                    1200.198974609375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8816350102424622,
+                "coordinate": [
+                    189.76959228515625,
+                    803.5037841796875,
+                    1700.507080078125,
+                    929.8062744140625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.777561604976654,
+                "coordinate": [
+                    192.20208740234375,
+                    624.21728515625,
+                    797.0436401367188,
+                    684.980224609375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.7715317010879517,
+                "coordinate": [
+                    189.1339111328125,
+                    539.3801879882812,
+                    1456.4661865234375,
+                    602.8267211914062
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.769748330116272,
+                "coordinate": [
+                    112.39923095703125,
+                    962.522705078125,
+                    1372.679931640625,
+                    1027.87939453125
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.7481371760368347,
+                "coordinate": [
+                    109.779052734375,
+                    213.47125244140625,
+                    1193.7833251953125,
+                    284.9057922363281
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.722166121006012,
+                "coordinate": [
+                    112.83950805664062,
+                    712.5504760742188,
+                    1085.2120361328125,
+                    778.6906127929688
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.6685352921485901,
+                "coordinate": [
+                    112.922607421875,
+                    366.32421875,
+                    1571.55517578125,
+                    511.4110107421875
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    115,
+                    207
+                ],
+                [
+                    1204,
+                    219
+                ],
+                [
+                    1203,
+                    303
+                ],
+                [
+                    114,
+                    292
+                ]
+            ],
+            [
+                [
+                    117,
+                    363
+                ],
+                [
+                    1579,
+                    368
+                ],
+                [
+                    1578,
+                    439
+                ],
+                [
+                    117,
+                    434
+                ]
+            ],
+            [
+                [
+                    172,
+                    453
+                ],
+                [
+                    656,
+                    449
+                ],
+                [
+                    656,
+                    513
+                ],
+                [
+                    173,
+                    518
+                ]
+            ],
+            [
+                [
+                    250,
+                    537
+                ],
+                [
+                    1461,
+                    537
+                ],
+                [
+                    1461,
+                    607
+                ],
+                [
+                    250,
+                    607
+                ]
+            ],
+            [
+                [
+                    251,
+                    622
+                ],
+                [
+                    795,
+                    624
+                ],
+                [
+                    795,
+                    690
+                ],
+                [
+                    251,
+                    688
+                ]
+            ],
+            [
+                [
+                    125,
+                    710
+                ],
+                [
+                    1086,
+                    708
+                ],
+                [
+                    1086,
+                    783
+                ],
+                [
+                    125,
+                    785
+                ]
+            ],
+            [
+                [
+                    247,
+                    801
+                ],
+                [
+                    1709,
+                    803
+                ],
+                [
+                    1709,
+                    870
+                ],
+                [
+                    247,
+                    868
+                ]
+            ],
+            [
+                [
+                    254,
+                    875
+                ],
+                [
+                    505,
+                    875
+                ],
+                [
+                    505,
+                    934
+                ],
+                [
+                    254,
+                    934
+                ]
+            ],
+            [
+                [
+                    149,
+                    959
+                ],
+                [
+                    1376,
+                    959
+                ],
+                [
+                    1376,
+                    1030
+                ],
+                [
+                    149,
+                    1030
+                ]
+            ],
+            [
+                [
+                    148,
+                    1056
+                ],
+                [
+                    1703,
+                    1054
+                ],
+                [
+                    1703,
+                    1132
+                ],
+                [
+                    148,
+                    1134
+                ]
+            ],
+            [
+                [
+                    167,
+                    1138
+                ],
+                [
+                    348,
+                    1136
+                ],
+                [
+                    349,
+                    1208
+                ],
+                [
+                    168,
+                    1211
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "OTHER THINGS TO CONSIDER",
+            "o Oral communication is different from written",
+            "communication",
+            "Keep it simple and focus on a few key points",
+            "Repeat key insights",
+            "o Be sensitive to your audience",
+            "The same talk may need to be adjusted for a different",
+            "audience",
+            "Make the audience want to learn more",
+            "Handling Q&A is as important as the formal talk",
+            "itself"
+        ],
+        "rec_scores": [
+            0.9548449516296387,
+            0.9720634818077087,
+            0.9997801184654236,
+            0.969304621219635,
+            0.9858463406562805,
+            0.9810811877250671,
+            0.961040198802948,
+            0.9997470378875732,
+            0.9698473811149597,
+            0.9704358577728271,
+            0.9996595978736877
+        ],
+        "rec_polys": [
+            [
+                [
+                    115,
+                    207
+                ],
+                [
+                    1204,
+                    219
+                ],
+                [
+                    1203,
+                    303
+                ],
+                [
+                    114,
+                    292
+                ]
+            ],
+            [
+                [
+                    117,
+                    363
+                ],
+                [
+                    1579,
+                    368
+                ],
+                [
+                    1578,
+                    439
+                ],
+                [
+                    117,
+                    434
+                ]
+            ],
+            [
+                [
+                    172,
+                    453
+                ],
+                [
+                    656,
+                    449
+                ],
+                [
+                    656,
+                    513
+                ],
+                [
+                    173,
+                    518
+                ]
+            ],
+            [
+                [
+                    250,
+                    537
+                ],
+                [
+                    1461,
+                    537
+                ],
+                [
+                    1461,
+                    607
+                ],
+                [
+                    250,
+                    607
+                ]
+            ],
+            [
+                [
+                    251,
+                    622
+                ],
+                [
+                    795,
+                    624
+                ],
+                [
+                    795,
+                    690
+                ],
+                [
+                    251,
+                    688
+                ]
+            ],
+            [
+                [
+                    125,
+                    710
+                ],
+                [
+                    1086,
+                    708
+                ],
+                [
+                    1086,
+                    783
+                ],
+                [
+                    125,
+                    785
+                ]
+            ],
+            [
+                [
+                    247,
+                    801
+                ],
+                [
+                    1709,
+                    803
+                ],
+                [
+                    1709,
+                    870
+                ],
+                [
+                    247,
+                    868
+                ]
+            ],
+            [
+                [
+                    254,
+                    875
+                ],
+                [
+                    505,
+                    875
+                ],
+                [
+                    505,
+                    934
+                ],
+                [
+                    254,
+                    934
+                ]
+            ],
+            [
+                [
+                    149,
+                    959
+                ],
+                [
+                    1376,
+                    959
+                ],
+                [
+                    1376,
+                    1030
+                ],
+                [
+                    149,
+                    1030
+                ]
+            ],
+            [
+                [
+                    148,
+                    1056
+                ],
+                [
+                    1703,
+                    1054
+                ],
+                [
+                    1703,
+                    1132
+                ],
+                [
+                    148,
+                    1134
+                ]
+            ],
+            [
+                [
+                    167,
+                    1138
+                ],
+                [
+                    348,
+                    1136
+                ],
+                [
+                    349,
+                    1208
+                ],
+                [
+                    168,
+                    1211
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                114,
+                207,
+                1204,
+                303
+            ],
+            [
+                117,
+                363,
+                1579,
+                439
+            ],
+            [
+                172,
+                449,
+                656,
+                518
+            ],
+            [
+                250,
+                537,
+                1461,
+                607
+            ],
+            [
+                251,
+                622,
+                795,
+                690
+            ],
+            [
+                125,
+                708,
+                1086,
+                785
+            ],
+            [
+                247,
+                801,
+                1709,
+                870
+            ],
+            [
+                254,
+                875,
+                505,
+                934
+            ],
+            [
+                149,
+                959,
+                1376,
+                1030
+            ],
+            [
+                148,
+                1054,
+                1703,
+                1134
+            ],
+            [
+                167,
+                1136,
+                349,
+                1211
+            ]
+        ]
+    }
+}

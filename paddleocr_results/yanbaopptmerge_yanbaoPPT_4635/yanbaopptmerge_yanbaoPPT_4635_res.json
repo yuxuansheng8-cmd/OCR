@@ -1,0 +1,380 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/yanbaopptmerge_yanbaoPPT_4635.jpg",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "它们的村子散布在森林边缘的小丘上。这里，很多的黑甲虫村民，熙熙攘攘地往来。",
+            "block_bbox": [
+                123,
+                69,
+                1689,
+                454
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "image",
+            "block_content": "2Uon \n",
+            "block_bbox": [
+                0,
+                464,
+                1999,
+                1500
+            ],
+            "block_id": 1,
+            "block_order": null
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.7599576115608215,
+                "coordinate": [
+                    123.29962158203125,
+                    69.93099975585938,
+                    1689.003662109375,
+                    454.7787170410156
+                ]
+            },
+            {
+                "cls_id": 1,
+                "label": "image",
+                "score": 0.6226916909217834,
+                "coordinate": [
+                    0,
+                    464.1126708984375,
+                    1999.7928466796875,
+                    1500
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    624,
+                    66
+                ],
+                [
+                    1636,
+                    66
+                ],
+                [
+                    1636,
+                    198
+                ],
+                [
+                    624,
+                    198
+                ]
+            ],
+            [
+                [
+                    119,
+                    192
+                ],
+                [
+                    1315,
+                    192
+                ],
+                [
+                    1315,
+                    338
+                ],
+                [
+                    119,
+                    338
+                ]
+            ],
+            [
+                [
+                    1344,
+                    199
+                ],
+                [
+                    1695,
+                    199
+                ],
+                [
+                    1695,
+                    333
+                ],
+                [
+                    1344,
+                    333
+                ]
+            ],
+            [
+                [
+                    122,
+                    327
+                ],
+                [
+                    735,
+                    327
+                ],
+                [
+                    735,
+                    466
+                ],
+                [
+                    122,
+                    466
+                ]
+            ],
+            [
+                [
+                    793,
+                    327
+                ],
+                [
+                    1627,
+                    330
+                ],
+                [
+                    1627,
+                    465
+                ],
+                [
+                    792,
+                    462
+                ]
+            ],
+            [
+                [
+                    1081,
+                    989
+                ],
+                [
+                    1328,
+                    1017
+                ],
+                [
+                    1320,
+                    1091
+                ],
+                [
+                    1072,
+                    1064
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "它们的村子散布在森",
+            "林边缘的小丘上。这里，",
+            "很多的",
+            "黑甲虫村民，",
+            "熙熙攘攘地往来。",
+            "2Uon"
+        ],
+        "rec_scores": [
+            0.9976155757904053,
+            0.9860524535179138,
+            0.9998502731323242,
+            0.9941351413726807,
+            0.9902305006980896,
+            0.2943314015865326
+        ],
+        "rec_polys": [
+            [
+                [
+                    624,
+                    66
+                ],
+                [
+                    1636,
+                    66
+                ],
+                [
+                    1636,
+                    198
+                ],
+                [
+                    624,
+                    198
+                ]
+            ],
+            [
+                [
+                    119,
+                    192
+                ],
+                [
+                    1315,
+                    192
+                ],
+                [
+                    1315,
+                    338
+                ],
+                [
+                    119,
+                    338
+                ]
+            ],
+            [
+                [
+                    1344,
+                    199
+                ],
+                [
+                    1695,
+                    199
+                ],
+                [
+                    1695,
+                    333
+                ],
+                [
+                    1344,
+                    333
+                ]
+            ],
+            [
+                [
+                    122,
+                    327
+                ],
+                [
+                    735,
+                    327
+                ],
+                [
+                    735,
+                    466
+                ],
+                [
+                    122,
+                    466
+                ]
+            ],
+            [
+                [
+                    793,
+                    327
+                ],
+                [
+                    1627,
+                    330
+                ],
+                [
+                    1627,
+                    465
+                ],
+                [
+                    792,
+                    462
+                ]
+            ],
+            [
+                [
+                    1081,
+                    989
+                ],
+                [
+                    1328,
+                    1017
+                ],
+                [
+                    1320,
+                    1091
+                ],
+                [
+                    1072,
+                    1064
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                624,
+                66,
+                1636,
+                198
+            ],
+            [
+                119,
+                192,
+                1315,
+                338
+            ],
+            [
+                1344,
+                199,
+                1695,
+                333
+            ],
+            [
+                122,
+                327,
+                735,
+                466
+            ],
+            [
+                792,
+                327,
+                1627,
+                465
+            ],
+            [
+                1072,
+                989,
+                1328,
+                1091
+            ]
+        ]
+    }
+}

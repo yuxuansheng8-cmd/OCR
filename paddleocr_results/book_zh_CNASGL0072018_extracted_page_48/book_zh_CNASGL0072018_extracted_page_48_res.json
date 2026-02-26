@@ -1,0 +1,1805 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/book_zh_CNASGL0072018_extracted_page_48.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 596,
+    "height": 842,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "CNAS-GL007:2018",
+            "block_bbox": [
+                63,
+                43,
+                141,
+                51
+            ],
+            "block_id": 0,
+            "block_order": null
+        },
+        {
+            "block_label": "number",
+            "block_content": "第46页共119页",
+            "block_bbox": [
+                429,
+                43,
+                513,
+                52
+            ],
+            "block_id": 1,
+            "block_order": null
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\begin{aligned}&u_{3}=\\frac{0.1}{34.8*\\sqrt{3}}=0.166\\%\\\\ &y=(1/2)(10/100)^{-2}=50\\\\ \\end{aligned}",
+            "block_bbox": [
+                148,
+                86,
+                271,
+                135
+            ],
+            "block_id": 2,
+            "block_order": 1
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "6.1.3稳压源波动不确定度分量$u_{a}$ ",
+            "block_bbox": [
+                62,
+                146,
+                242,
+                159
+            ],
+            "block_id": 3,
+            "block_order": 2
+        },
+        {
+            "block_label": "text",
+            "block_content": "稳压源稳压精度0.2%：故",
+            "block_bbox": [
+                83,
+                171,
+                225,
+                183
+            ],
+            "block_id": 4,
+            "block_order": 3
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\begin{aligned}&U=\\left(1\\pm0.2\\%\\right)U_{ 额 }=\\frac{\\left(1\\pm0.2\\%\\right)U_{ 额 }}{R_{A}+R_{W}+R}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}{\\Delta}=\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}{\\Delta}=\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}==\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}==\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}\\Delta}==\\frac{=\\Delta}\\frac{=\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}\\frac{=\\Delta}=\\frac{\\Delta}==\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}==\\frac{\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}=\\Delta}\\frac{=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}\\frac{=\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}\\frac{=\\Delta}\\Delta}==\\frac{\\frac{=\\Delta}\\frac{=\\Delta}\\frac{\\Delta}=\\frac{==\\Delta}\\frac{\\Delta}\\frac{=\\Delta}=\\frac{=\\Delta}\\frac{=\\frac{=\\Delta}\\Delta}=\\frac{\\Delta}\\frac{==\\frac{\\Delta}\\frac{=\\Delta}\\frac{==\\Delta}\\frac{==\\Delta}\\frac{=\\frac{\\Delta}\\frac{\\Delta}=\\Delta}\\frac{=\\frac{=\\Delta}\\Delta}\\frac{==\\frac{\\frac{=\\Delta}\\Delta}=\\frac{=\\frac{\\Delta}\\frac{=\\Delta}\\Delta}==\\frac{=\\frac{\\Delta}=\\frac{\\frac{=\\frac{\\Delta}=\\frac{=\\Delta}\\frac{\\Delta}\\Delta}=\\frac{=\\frac{==\\Delta}\\frac{\\frac{=\\Delta}\\frac{\\frac{\\Delta}=\\frac{\\Delta}==\\frac{\\Delta}\\frac{\\Delta}=\\frac{\\frac{=\\Delta}\\frac{=\\frac{\\Delta}=\\frac{=\\frac{\\frac{\\Delta}\\frac{=\\Delta}\\Delta}\\frac{=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\frac{\\Delta}==\\frac{=\\frac{\\frac{\\frac{\\Delta}\\Delta}\\frac{\\Delta}\\frac{\\frac{\\Delta}\\frac{\\Delta}=\\frac{\\frac{\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}\\frac{\\frac{\\Delta}\\frac{\\frac{=\\Delta}\\frac{\\Delta}\\Delta}\\frac{\\frac{\\Delta}=\\frac{\\Delta}\\frac{\\Delta}\\frac{\\frac{\\Delta}\\frac{\\",
+            "block_bbox": [
+                148,
+                192,
+                245,
+                301
+            ],
+            "block_id": 5,
+            "block_order": 4
+        },
+        {
+            "block_label": "text",
+            "block_content": "均匀分布，估计其可靠性10%。",
+            "block_bbox": [
+                110,
+                311,
+                277,
+                323
+            ],
+            "block_id": 6,
+            "block_order": 5
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\begin{aligned}&u_{4}=0.2\\%/\\sqrt{3}=0.12\\%\\\\ &v=(1/2)(10/100)^{-2}=50\\\\ \\end{aligned}",
+            "block_bbox": [
+                148,
+                335,
+                271,
+                371
+            ],
+            "block_id": 7,
+            "block_order": 6
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "6.2功率",
+            "block_bbox": [
+                62,
+                382,
+                116,
+                396
+            ],
+            "block_id": 8,
+            "block_order": 7
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "6.2.1示值不确定度分量$u_{2}$ ",
+            "block_bbox": [
+                62,
+                409,
+                206,
+                422
+            ],
+            "block_id": 9,
+            "block_order": 8
+        },
+        {
+            "block_label": "text",
+            "block_content": "瓦特表0.5级合格，极限误差为±0.5%，均匀分布，估计其可靠性10%。",
+            "block_bbox": [
+                83,
+                434,
+                468,
+                446
+            ],
+            "block_id": 10,
+            "block_order": 9
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\begin{aligned}&u_{2}=0.5\\%/\\sqrt{3}=0.29\\%\\\\ &y=(1/2)(10/100)^{-2}=50\\\\ \\end{aligned}",
+            "block_bbox": [
+                148,
+                456,
+                271,
+                493
+            ],
+            "block_id": 11,
+            "block_order": 10
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "6.2.2读数不确定度分量$u_{z}$ ,",
+            "block_bbox": [
+                62,
+                504,
+                206,
+                517
+            ],
+            "block_id": 12,
+            "block_order": 11
+        },
+        {
+            "block_label": "text",
+            "block_content": "测量中采用600w量程，分120格，估读误差为1/10格，实际测时读数为38格，均匀分布，估计其可靠性10%。\n",
+            "block_bbox": [
+                62,
+                530,
+                529,
+                565
+            ],
+            "block_id": 13,
+            "block_order": 12
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\begin{aligned}&u_{3}=\\frac{0.1}{38}\\times100\\%=0.26\\%\\\\ &v=(1/2)(10/100)^{-2}=50\\\\ \\end{aligned}",
+            "block_bbox": [
+                148,
+                577,
+                272,
+                625
+            ],
+            "block_id": 14,
+            "block_order": 13
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "6.2.3稳压源波动引起的不确定度$u_{s}$ ",
+            "block_bbox": [
+                62,
+                636,
+                254,
+                649
+            ],
+            "block_id": 15,
+            "block_order": 14
+        },
+        {
+            "block_label": "text",
+            "block_content": "故",
+            "block_bbox": [
+                63,
+                708,
+                77,
+                719
+            ],
+            "block_id": 16,
+            "block_order": 15
+        },
+        {
+            "block_label": "formula",
+            "block_content": "\\begin{aligned}&P=\\frac{U^{2}}{R},\\quad\\Delta P=\\frac{\\partial P}{\\partial U}\\Delta U=\\frac{2U}{R}\\Delta U\\\\ &\\frac{\\Delta P}{P}=\\frac{2\\Delta U}{U}\\\\ \\end{aligned}",
+            "block_bbox": [
+                148,
+                662,
+                319,
+                730
+            ],
+            "block_id": 17,
+            "block_order": 16
+        },
+        {
+            "block_label": "footer",
+            "block_content": "2018年03月01日发布",
+            "block_bbox": [
+                63,
+                780,
+                160,
+                789
+            ],
+            "block_id": 18,
+            "block_order": null
+        },
+        {
+            "block_label": "footer",
+            "block_content": "2018年09月01日实施",
+            "block_bbox": [
+                412,
+                781,
+                508,
+                789
+            ],
+            "block_id": 19,
+            "block_order": null
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.9654648900032043,
+                "coordinate": [
+                    148.51409912109375,
+                    192.807861328125,
+                    245.009033203125,
+                    301.1268005371094
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.9636543393135071,
+                "coordinate": [
+                    148.53396606445312,
+                    577.9740600585938,
+                    272.28912353515625,
+                    625.7550659179688
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.963176429271698,
+                "coordinate": [
+                    148.82376098632812,
+                    86.52992248535156,
+                    271.7856750488281,
+                    135.92965698242188
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.962857186794281,
+                "coordinate": [
+                    62.6436767578125,
+                    530.3162841796875,
+                    529.80615234375,
+                    565.118896484375
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.9603137969970703,
+                "coordinate": [
+                    148.63885498046875,
+                    335.14471435546875,
+                    271.1555480957031,
+                    371.40093994140625
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.9557369947433472,
+                "coordinate": [
+                    148.45108032226562,
+                    456.8753662109375,
+                    271.3035583496094,
+                    493.648193359375
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.9185102581977844,
+                "coordinate": [
+                    62.71238708496094,
+                    146.49977111816406,
+                    242.20777893066406,
+                    159.36619567871094
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.9147770404815674,
+                "coordinate": [
+                    62.55043029785156,
+                    382.91156005859375,
+                    116.07754516601562,
+                    396.14691162109375
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9098989963531494,
+                "coordinate": [
+                    83.85675048828125,
+                    434.52313232421875,
+                    468.1007080078125,
+                    446.57867431640625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9076490998268127,
+                "coordinate": [
+                    83.91363525390625,
+                    171.6331024169922,
+                    225.093017578125,
+                    183.04627990722656
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9051685333251953,
+                "coordinate": [
+                    110.8818359375,
+                    311.7000732421875,
+                    277.1628112792969,
+                    323.26220703125
+                ]
+            },
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.9007875323295593,
+                "coordinate": [
+                    63.615055084228516,
+                    43.03607177734375,
+                    141.6171875,
+                    51.49177551269531
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.899120569229126,
+                "coordinate": [
+                    62.520477294921875,
+                    409.6973876953125,
+                    206.30514526367188,
+                    422.5391845703125
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "footer",
+                "score": 0.896619975566864,
+                "coordinate": [
+                    63.415313720703125,
+                    780.8026733398438,
+                    160.2988739013672,
+                    789.8549194335938
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.8892369866371155,
+                "coordinate": [
+                    62.62574768066406,
+                    504.6884765625,
+                    206.01670837402344,
+                    517.0958251953125
+                ]
+            },
+            {
+                "cls_id": 3,
+                "label": "number",
+                "score": 0.8460435271263123,
+                "coordinate": [
+                    429.24346923828125,
+                    43.085792541503906,
+                    513.4419555664062,
+                    52.040748596191406
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.8417608141899109,
+                "coordinate": [
+                    63.81446838378906,
+                    708.9212646484375,
+                    77.33038330078125,
+                    719.720703125
+                ]
+            },
+            {
+                "cls_id": 14,
+                "label": "footer",
+                "score": 0.8344521522521973,
+                "coordinate": [
+                    412.023681640625,
+                    781.0143432617188,
+                    508.8629150390625,
+                    789.9048461914062
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.6380856037139893,
+                "coordinate": [
+                    62.49787902832031,
+                    636.6881103515625,
+                    254.7400360107422,
+                    649.4498291015625
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.6335304975509644,
+                "coordinate": [
+                    242.26437377929688,
+                    640.083740234375,
+                    253.43710327148438,
+                    650.6640625
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.5842498540878296,
+                "coordinate": [
+                    194.19125366210938,
+                    412.606201171875,
+                    205.53445434570312,
+                    423.795654296875
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.5616908669471741,
+                "coordinate": [
+                    230.16903686523438,
+                    149.98834228515625,
+                    241.19924926757812,
+                    160.3568115234375
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.5528393983840942,
+                "coordinate": [
+                    194.18350219726562,
+                    507.86212158203125,
+                    204.50030517578125,
+                    518.1919555664062
+                ]
+            },
+            {
+                "cls_id": 7,
+                "label": "formula",
+                "score": 0.5380316376686096,
+                "coordinate": [
+                    148.41436767578125,
+                    662.1171875,
+                    319.5404052734375,
+                    730.099365234375
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    64,
+                    42
+                ],
+                [
+                    144,
+                    42
+                ],
+                [
+                    144,
+                    53
+                ],
+                [
+                    64,
+                    53
+                ]
+            ],
+            [
+                [
+                    429,
+                    42
+                ],
+                [
+                    515,
+                    42
+                ],
+                [
+                    515,
+                    53
+                ],
+                [
+                    429,
+                    53
+                ]
+            ],
+            [
+                [
+                    64,
+                    146
+                ],
+                [
+                    232,
+                    146
+                ],
+                [
+                    232,
+                    160
+                ],
+                [
+                    64,
+                    160
+                ]
+            ],
+            [
+                [
+                    87,
+                    172
+                ],
+                [
+                    224,
+                    172
+                ],
+                [
+                    224,
+                    183
+                ],
+                [
+                    87,
+                    183
+                ]
+            ],
+            [
+                [
+                    113,
+                    312
+                ],
+                [
+                    277,
+                    312
+                ],
+                [
+                    277,
+                    323
+                ],
+                [
+                    113,
+                    323
+                ]
+            ],
+            [
+                [
+                    62,
+                    380
+                ],
+                [
+                    119,
+                    380
+                ],
+                [
+                    119,
+                    400
+                ],
+                [
+                    62,
+                    400
+                ]
+            ],
+            [
+                [
+                    64,
+                    409
+                ],
+                [
+                    204,
+                    409
+                ],
+                [
+                    204,
+                    423
+                ],
+                [
+                    64,
+                    423
+                ]
+            ],
+            [
+                [
+                    87,
+                    435
+                ],
+                [
+                    468,
+                    435
+                ],
+                [
+                    468,
+                    446
+                ],
+                [
+                    87,
+                    446
+                ]
+            ],
+            [
+                [
+                    64,
+                    504
+                ],
+                [
+                    206,
+                    504
+                ],
+                [
+                    206,
+                    518
+                ],
+                [
+                    64,
+                    518
+                ]
+            ],
+            [
+                [
+                    87,
+                    531
+                ],
+                [
+                    530,
+                    531
+                ],
+                [
+                    530,
+                    543
+                ],
+                [
+                    87,
+                    543
+                ]
+            ],
+            [
+                [
+                    66,
+                    554
+                ],
+                [
+                    217,
+                    554
+                ],
+                [
+                    217,
+                    566
+                ],
+                [
+                    66,
+                    566
+                ]
+            ],
+            [
+                [
+                    66,
+                    637
+                ],
+                [
+                    241,
+                    637
+                ],
+                [
+                    241,
+                    649
+                ],
+                [
+                    66,
+                    649
+                ]
+            ],
+            [
+                [
+                    63,
+                    707
+                ],
+                [
+                    79,
+                    707
+                ],
+                [
+                    79,
+                    723
+                ],
+                [
+                    63,
+                    723
+                ]
+            ],
+            [
+                [
+                    64,
+                    780
+                ],
+                [
+                    162,
+                    780
+                ],
+                [
+                    162,
+                    791
+                ],
+                [
+                    64,
+                    791
+                ]
+            ],
+            [
+                [
+                    411,
+                    779
+                ],
+                [
+                    510,
+                    780
+                ],
+                [
+                    510,
+                    792
+                ],
+                [
+                    411,
+                    791
+                ]
+            ],
+            [
+                [
+                    148,
+                    192
+                ],
+                [
+                    245,
+                    192
+                ],
+                [
+                    245,
+                    301
+                ],
+                [
+                    148,
+                    301
+                ]
+            ],
+            [
+                [
+                    148,
+                    577
+                ],
+                [
+                    272,
+                    577
+                ],
+                [
+                    272,
+                    625
+                ],
+                [
+                    148,
+                    625
+                ]
+            ],
+            [
+                [
+                    148,
+                    86
+                ],
+                [
+                    271,
+                    86
+                ],
+                [
+                    271,
+                    135
+                ],
+                [
+                    148,
+                    135
+                ]
+            ],
+            [
+                [
+                    148,
+                    335
+                ],
+                [
+                    271,
+                    335
+                ],
+                [
+                    271,
+                    371
+                ],
+                [
+                    148,
+                    371
+                ]
+            ],
+            [
+                [
+                    148,
+                    456
+                ],
+                [
+                    271,
+                    456
+                ],
+                [
+                    271,
+                    493
+                ],
+                [
+                    148,
+                    493
+                ]
+            ],
+            [
+                [
+                    242,
+                    640
+                ],
+                [
+                    253,
+                    640
+                ],
+                [
+                    253,
+                    650
+                ],
+                [
+                    242,
+                    650
+                ]
+            ],
+            [
+                [
+                    194,
+                    412
+                ],
+                [
+                    205,
+                    412
+                ],
+                [
+                    205,
+                    423
+                ],
+                [
+                    194,
+                    423
+                ]
+            ],
+            [
+                [
+                    230,
+                    149
+                ],
+                [
+                    241,
+                    149
+                ],
+                [
+                    241,
+                    160
+                ],
+                [
+                    230,
+                    160
+                ]
+            ],
+            [
+                [
+                    194,
+                    507
+                ],
+                [
+                    204,
+                    507
+                ],
+                [
+                    204,
+                    518
+                ],
+                [
+                    194,
+                    518
+                ]
+            ],
+            [
+                [
+                    148,
+                    662
+                ],
+                [
+                    319,
+                    662
+                ],
+                [
+                    319,
+                    730
+                ],
+                [
+                    148,
+                    730
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "CNAS-GL007:2018",
+            "第46页共119页",
+            "6.1.3稳压源波动不确定度分量",
+            "稳压源稳压精度0.2%：故",
+            "均匀分布，估计其可靠性10%。",
+            "6.2功率",
+            "6.2.1示值不确定度分量",
+            "瓦特表0.5级合格，极限误差为±0.5%，均匀分布，估计其可靠性10%。",
+            "6.2.2读数不确定度分量",
+            "测量中采用600w量程，分120格，估读误差为1/10格，实际测时读数为38格，均",
+            "匀分布，估计其可靠性10%。",
+            "6.2.3稳压源波动引起的不确定度",
+            "故",
+            "2018年03月01日发布",
+            "2018年09月01日实施",
+            "\\begin{aligned}&U=\\left(1\\pm0.2\\%\\right)U_{ 额 }=\\frac{\\left(1\\pm0.2\\%\\right)U_{ 额 }}{R_{A}+R_{W}+R}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}{\\Delta}=\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}{\\Delta}=\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}==\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}==\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}\\Delta}==\\frac{=\\Delta}\\frac{=\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}\\frac{=\\Delta}=\\frac{\\Delta}==\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}==\\frac{\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}=\\Delta}\\frac{=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}\\frac{=\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}\\frac{=\\Delta}\\Delta}==\\frac{\\frac{=\\Delta}\\frac{=\\Delta}\\frac{\\Delta}=\\frac{==\\Delta}\\frac{\\Delta}\\frac{=\\Delta}=\\frac{=\\Delta}\\frac{=\\frac{=\\Delta}\\Delta}=\\frac{\\Delta}\\frac{==\\frac{\\Delta}\\frac{=\\Delta}\\frac{==\\Delta}\\frac{==\\Delta}\\frac{=\\frac{\\Delta}\\frac{\\Delta}=\\Delta}\\frac{=\\frac{=\\Delta}\\Delta}\\frac{==\\frac{\\frac{=\\Delta}\\Delta}=\\frac{=\\frac{\\Delta}\\frac{=\\Delta}\\Delta}==\\frac{=\\frac{\\Delta}=\\frac{\\frac{=\\frac{\\Delta}=\\frac{=\\Delta}\\frac{\\Delta}\\Delta}=\\frac{=\\frac{==\\Delta}\\frac{\\frac{=\\Delta}\\frac{\\frac{\\Delta}=\\frac{\\Delta}==\\frac{\\Delta}\\frac{\\Delta}=\\frac{\\frac{=\\Delta}\\frac{=\\frac{\\Delta}=\\frac{=\\frac{\\frac{\\Delta}\\frac{=\\Delta}\\Delta}\\frac{=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\frac{\\Delta}==\\frac{=\\frac{\\frac{\\frac{\\Delta}\\Delta}\\frac{\\Delta}\\frac{\\frac{\\Delta}\\frac{\\Delta}=\\frac{\\frac{\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}\\frac{\\frac{\\Delta}\\frac{\\frac{=\\Delta}\\frac{\\Delta}\\Delta}\\frac{\\frac{\\Delta}=\\frac{\\Delta}\\frac{\\Delta}\\frac{\\frac{\\Delta}\\frac{\\",
+            "\\begin{aligned}&u_{3}=\\frac{0.1}{38}\\times100\\%=0.26\\%\\\\ &v=(1/2)(10/100)^{-2}=50\\\\ \\end{aligned}",
+            "\\begin{aligned}&u_{3}=\\frac{0.1}{34.8*\\sqrt{3}}=0.166\\%\\\\ &y=(1/2)(10/100)^{-2}=50\\\\ \\end{aligned}",
+            "\\begin{aligned}&u_{4}=0.2\\%/\\sqrt{3}=0.12\\%\\\\ &v=(1/2)(10/100)^{-2}=50\\\\ \\end{aligned}",
+            "\\begin{aligned}&u_{2}=0.5\\%/\\sqrt{3}=0.29\\%\\\\ &y=(1/2)(10/100)^{-2}=50\\\\ \\end{aligned}",
+            "u_{s}",
+            "u_{2}",
+            "u_{a}",
+            "u_{z}",
+            "\\begin{aligned}&P=\\frac{U^{2}}{R},\\quad\\Delta P=\\frac{\\partial P}{\\partial U}\\Delta U=\\frac{2U}{R}\\Delta U\\\\ &\\frac{\\Delta P}{P}=\\frac{2\\Delta U}{U}\\\\ \\end{aligned}"
+        ],
+        "rec_scores": [
+            0.9611998200416565,
+            0.9979408979415894,
+            0.9993122220039368,
+            0.9800555109977722,
+            0.9794588685035706,
+            0.9996902346611023,
+            0.9644155502319336,
+            0.979746401309967,
+            0.9972368478775024,
+            0.9980408549308777,
+            0.9932184219360352,
+            0.9977381229400635,
+            0.9976418018341064,
+            0.9990295767784119,
+            0.9984984993934631,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "rec_polys": [
+            [
+                [
+                    64,
+                    42
+                ],
+                [
+                    144,
+                    42
+                ],
+                [
+                    144,
+                    53
+                ],
+                [
+                    64,
+                    53
+                ]
+            ],
+            [
+                [
+                    429,
+                    42
+                ],
+                [
+                    515,
+                    42
+                ],
+                [
+                    515,
+                    53
+                ],
+                [
+                    429,
+                    53
+                ]
+            ],
+            [
+                [
+                    64,
+                    146
+                ],
+                [
+                    232,
+                    146
+                ],
+                [
+                    232,
+                    160
+                ],
+                [
+                    64,
+                    160
+                ]
+            ],
+            [
+                [
+                    87,
+                    172
+                ],
+                [
+                    224,
+                    172
+                ],
+                [
+                    224,
+                    183
+                ],
+                [
+                    87,
+                    183
+                ]
+            ],
+            [
+                [
+                    113,
+                    312
+                ],
+                [
+                    277,
+                    312
+                ],
+                [
+                    277,
+                    323
+                ],
+                [
+                    113,
+                    323
+                ]
+            ],
+            [
+                [
+                    62,
+                    380
+                ],
+                [
+                    119,
+                    380
+                ],
+                [
+                    119,
+                    400
+                ],
+                [
+                    62,
+                    400
+                ]
+            ],
+            [
+                [
+                    64,
+                    409
+                ],
+                [
+                    204,
+                    409
+                ],
+                [
+                    204,
+                    423
+                ],
+                [
+                    64,
+                    423
+                ]
+            ],
+            [
+                [
+                    87,
+                    435
+                ],
+                [
+                    468,
+                    435
+                ],
+                [
+                    468,
+                    446
+                ],
+                [
+                    87,
+                    446
+                ]
+            ],
+            [
+                [
+                    64,
+                    504
+                ],
+                [
+                    206,
+                    504
+                ],
+                [
+                    206,
+                    518
+                ],
+                [
+                    64,
+                    518
+                ]
+            ],
+            [
+                [
+                    87,
+                    531
+                ],
+                [
+                    530,
+                    531
+                ],
+                [
+                    530,
+                    543
+                ],
+                [
+                    87,
+                    543
+                ]
+            ],
+            [
+                [
+                    66,
+                    554
+                ],
+                [
+                    217,
+                    554
+                ],
+                [
+                    217,
+                    566
+                ],
+                [
+                    66,
+                    566
+                ]
+            ],
+            [
+                [
+                    66,
+                    637
+                ],
+                [
+                    241,
+                    637
+                ],
+                [
+                    241,
+                    649
+                ],
+                [
+                    66,
+                    649
+                ]
+            ],
+            [
+                [
+                    63,
+                    707
+                ],
+                [
+                    79,
+                    707
+                ],
+                [
+                    79,
+                    723
+                ],
+                [
+                    63,
+                    723
+                ]
+            ],
+            [
+                [
+                    64,
+                    780
+                ],
+                [
+                    162,
+                    780
+                ],
+                [
+                    162,
+                    791
+                ],
+                [
+                    64,
+                    791
+                ]
+            ],
+            [
+                [
+                    411,
+                    779
+                ],
+                [
+                    510,
+                    780
+                ],
+                [
+                    510,
+                    792
+                ],
+                [
+                    411,
+                    791
+                ]
+            ],
+            [
+                [
+                    148,
+                    192
+                ],
+                [
+                    245,
+                    192
+                ],
+                [
+                    245,
+                    301
+                ],
+                [
+                    148,
+                    301
+                ]
+            ],
+            [
+                [
+                    148,
+                    577
+                ],
+                [
+                    272,
+                    577
+                ],
+                [
+                    272,
+                    625
+                ],
+                [
+                    148,
+                    625
+                ]
+            ],
+            [
+                [
+                    148,
+                    86
+                ],
+                [
+                    271,
+                    86
+                ],
+                [
+                    271,
+                    135
+                ],
+                [
+                    148,
+                    135
+                ]
+            ],
+            [
+                [
+                    148,
+                    335
+                ],
+                [
+                    271,
+                    335
+                ],
+                [
+                    271,
+                    371
+                ],
+                [
+                    148,
+                    371
+                ]
+            ],
+            [
+                [
+                    148,
+                    456
+                ],
+                [
+                    271,
+                    456
+                ],
+                [
+                    271,
+                    493
+                ],
+                [
+                    148,
+                    493
+                ]
+            ],
+            [
+                [
+                    242,
+                    640
+                ],
+                [
+                    253,
+                    640
+                ],
+                [
+                    253,
+                    650
+                ],
+                [
+                    242,
+                    650
+                ]
+            ],
+            [
+                [
+                    194,
+                    412
+                ],
+                [
+                    205,
+                    412
+                ],
+                [
+                    205,
+                    423
+                ],
+                [
+                    194,
+                    423
+                ]
+            ],
+            [
+                [
+                    230,
+                    149
+                ],
+                [
+                    241,
+                    149
+                ],
+                [
+                    241,
+                    160
+                ],
+                [
+                    230,
+                    160
+                ]
+            ],
+            [
+                [
+                    194,
+                    507
+                ],
+                [
+                    204,
+                    507
+                ],
+                [
+                    204,
+                    518
+                ],
+                [
+                    194,
+                    518
+                ]
+            ],
+            [
+                [
+                    148,
+                    662
+                ],
+                [
+                    319,
+                    662
+                ],
+                [
+                    319,
+                    730
+                ],
+                [
+                    148,
+                    730
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                64.0,
+                42.0,
+                144.0,
+                53.0
+            ],
+            [
+                429.0,
+                42.0,
+                515.0,
+                53.0
+            ],
+            [
+                64.0,
+                146.0,
+                232.0,
+                160.0
+            ],
+            [
+                87.0,
+                172.0,
+                224.0,
+                183.0
+            ],
+            [
+                113.0,
+                312.0,
+                277.0,
+                323.0
+            ],
+            [
+                62.0,
+                380.0,
+                119.0,
+                400.0
+            ],
+            [
+                64.0,
+                409.0,
+                204.0,
+                423.0
+            ],
+            [
+                87.0,
+                435.0,
+                468.0,
+                446.0
+            ],
+            [
+                204.5003204345703,
+                504.0,
+                206.0,
+                518.0
+            ],
+            [
+                87.0,
+                531.0,
+                530.0,
+                543.0
+            ],
+            [
+                66.0,
+                554.0,
+                217.0,
+                566.0
+            ],
+            [
+                66.0,
+                637.0,
+                241.0,
+                649.0
+            ],
+            [
+                63.0,
+                707.0,
+                79.0,
+                723.0
+            ],
+            [
+                64.0,
+                780.0,
+                162.0,
+                791.0
+            ],
+            [
+                411.0,
+                779.0,
+                510.0,
+                792.0
+            ],
+            [
+                148.51409912109375,
+                192.807861328125,
+                245.009033203125,
+                301.1268005371094
+            ],
+            [
+                148.53396606445312,
+                577.9740600585938,
+                272.28912353515625,
+                625.7550659179688
+            ],
+            [
+                148.82376098632812,
+                86.52992248535156,
+                271.7856750488281,
+                135.92965698242188
+            ],
+            [
+                148.63885498046875,
+                335.14471435546875,
+                271.1555480957031,
+                371.40093994140625
+            ],
+            [
+                148.45108032226562,
+                456.8753662109375,
+                271.3035583496094,
+                493.648193359375
+            ],
+            [
+                242.26437377929688,
+                640.083740234375,
+                253.43710327148438,
+                650.6640625
+            ],
+            [
+                194.19125366210938,
+                412.606201171875,
+                205.53445434570312,
+                423.795654296875
+            ],
+            [
+                230.16903686523438,
+                149.98834228515625,
+                241.19924926757812,
+                160.3568115234375
+            ],
+            [
+                194.18350219726562,
+                507.86212158203125,
+                204.50030517578125,
+                518.1919555664062
+            ],
+            [
+                148.41436767578125,
+                662.1171875,
+                319.5404052734375,
+                730.099365234375
+            ]
+        ]
+    },
+    "formula_res_list": [
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\begin{aligned}&U=\\left(1\\pm0.2\\%\\right)U_{ 额 }=\\frac{\\left(1\\pm0.2\\%\\right)U_{ 额 }}{R_{A}+R_{W}+R}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\Delta}{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}{\\Delta}=\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}{\\Delta}=\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}==\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}==\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}\\Delta}==\\frac{=\\Delta}\\frac{=\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}\\frac{=\\Delta}=\\frac{\\Delta}==\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\Delta}==\\frac{\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}=\\Delta}\\frac{=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}\\frac{=\\Delta}=\\frac{\\Delta}=\\frac{=\\Delta}\\frac{=\\Delta}\\Delta}==\\frac{\\frac{=\\Delta}\\frac{=\\Delta}\\frac{\\Delta}=\\frac{==\\Delta}\\frac{\\Delta}\\frac{=\\Delta}=\\frac{=\\Delta}\\frac{=\\frac{=\\Delta}\\Delta}=\\frac{\\Delta}\\frac{==\\frac{\\Delta}\\frac{=\\Delta}\\frac{==\\Delta}\\frac{==\\Delta}\\frac{=\\frac{\\Delta}\\frac{\\Delta}=\\Delta}\\frac{=\\frac{=\\Delta}\\Delta}\\frac{==\\frac{\\frac{=\\Delta}\\Delta}=\\frac{=\\frac{\\Delta}\\frac{=\\Delta}\\Delta}==\\frac{=\\frac{\\Delta}=\\frac{\\frac{=\\frac{\\Delta}=\\frac{=\\Delta}\\frac{\\Delta}\\Delta}=\\frac{=\\frac{==\\Delta}\\frac{\\frac{=\\Delta}\\frac{\\frac{\\Delta}=\\frac{\\Delta}==\\frac{\\Delta}\\frac{\\Delta}=\\frac{\\frac{=\\Delta}\\frac{=\\frac{\\Delta}=\\frac{=\\frac{\\frac{\\Delta}\\frac{=\\Delta}\\Delta}\\frac{=\\frac{\\Delta}=\\frac{\\Delta}=\\frac{\\frac{\\Delta}==\\frac{=\\frac{\\frac{\\frac{\\Delta}\\Delta}\\frac{\\Delta}\\frac{\\frac{\\Delta}\\frac{\\Delta}=\\frac{\\frac{\\frac{\\Delta}=\\Delta}=\\frac{\\Delta}\\frac{\\frac{\\Delta}\\frac{\\frac{=\\Delta}\\frac{\\Delta}\\Delta}\\frac{\\frac{\\Delta}=\\frac{\\Delta}\\frac{\\Delta}\\frac{\\frac{\\Delta}\\frac{\\",
+            "formula_region_id": 1,
+            "dt_polys": [
+                148.51409912109375,
+                192.807861328125,
+                245.009033203125,
+                301.1268005371094
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\begin{aligned}&u_{3}=\\frac{0.1}{38}\\times100\\%=0.26\\%\\\\ &v=(1/2)(10/100)^{-2}=50\\\\ \\end{aligned}",
+            "formula_region_id": 2,
+            "dt_polys": [
+                148.53396606445312,
+                577.9740600585938,
+                272.28912353515625,
+                625.7550659179688
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\begin{aligned}&u_{3}=\\frac{0.1}{34.8*\\sqrt{3}}=0.166\\%\\\\ &y=(1/2)(10/100)^{-2}=50\\\\ \\end{aligned}",
+            "formula_region_id": 3,
+            "dt_polys": [
+                148.82376098632812,
+                86.52992248535156,
+                271.7856750488281,
+                135.92965698242188
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\begin{aligned}&u_{4}=0.2\\%/\\sqrt{3}=0.12\\%\\\\ &v=(1/2)(10/100)^{-2}=50\\\\ \\end{aligned}",
+            "formula_region_id": 4,
+            "dt_polys": [
+                148.63885498046875,
+                335.14471435546875,
+                271.1555480957031,
+                371.40093994140625
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\begin{aligned}&u_{2}=0.5\\%/\\sqrt{3}=0.29\\%\\\\ &y=(1/2)(10/100)^{-2}=50\\\\ \\end{aligned}",
+            "formula_region_id": 5,
+            "dt_polys": [
+                148.45108032226562,
+                456.8753662109375,
+                271.3035583496094,
+                493.648193359375
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "u_{s}",
+            "formula_region_id": 6,
+            "dt_polys": [
+                242.26437377929688,
+                640.083740234375,
+                253.43710327148438,
+                650.6640625
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "u_{2}",
+            "formula_region_id": 7,
+            "dt_polys": [
+                194.19125366210938,
+                412.606201171875,
+                205.53445434570312,
+                423.795654296875
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "u_{a}",
+            "formula_region_id": 8,
+            "dt_polys": [
+                230.16903686523438,
+                149.98834228515625,
+                241.19924926757812,
+                160.3568115234375
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "u_{z}",
+            "formula_region_id": 9,
+            "dt_polys": [
+                194.18350219726562,
+                507.86212158203125,
+                204.50030517578125,
+                518.1919555664062
+            ]
+        },
+        {
+            "input_path": null,
+            "page_index": null,
+            "rec_formula": "\\begin{aligned}&P=\\frac{U^{2}}{R},\\quad\\Delta P=\\frac{\\partial P}{\\partial U}\\Delta U=\\frac{2U}{R}\\Delta U\\\\ &\\frac{\\Delta P}{P}=\\frac{2\\Delta U}{U}\\\\ \\end{aligned}",
+            "formula_region_id": 10,
+            "dt_polys": [
+                148.41436767578125,
+                662.1171875,
+                319.5404052734375,
+                730.099365234375
+            ]
+        }
+    ]
+}

@@ -1,0 +1,561 @@
+{
+    "input_path": "/home/shengyx/LLM/OCR/omni_data/images/images/PPT_all655920_page_003.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 2000,
+    "height": 1500,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_seal_recognition": false,
+        "use_table_recognition": true,
+        "use_formula_recognition": true,
+        "use_chart_recognition": false,
+        "use_region_detection": true,
+        "format_block_content": false,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "doc_title",
+            "block_content": "Info and appointments ",
+            "block_bbox": [
+                432,
+                132,
+                1560,
+                242
+            ],
+            "block_id": 0,
+            "block_order": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "Write me (anna.belladelli@univr.it) for any questions/problems/doubts concerning the course.\n",
+            "block_bbox": [
+                110,
+                354,
+                1663,
+                581
+            ],
+            "block_id": 1,
+            "block_order": 2
+        },
+        {
+            "block_label": "text",
+            "block_content": "Upon request, I will receive students BEFORE or AFTER class. Write me an email in advance and we will arrange an appointment.\n",
+            "block_bbox": [
+                109,
+                715,
+                1797,
+                951
+            ],
+            "block_id": 2,
+            "block_order": 3
+        },
+        {
+            "block_label": "text",
+            "block_content": "I will also circulate the course material in digital form.\n",
+            "block_bbox": [
+                108,
+                1073,
+                1786,
+                1220
+            ],
+            "block_id": 3,
+            "block_order": 4
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9665107727050781,
+                "coordinate": [
+                    109.53826904296875,
+                    715.192626953125,
+                    1797.480224609375,
+                    951.260009765625
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.9638921618461609,
+                "coordinate": [
+                    110.635986328125,
+                    354.045166015625,
+                    1663.207275390625,
+                    581.2044067382812
+                ]
+            },
+            {
+                "cls_id": 2,
+                "label": "text",
+                "score": 0.957992434501648,
+                "coordinate": [
+                    108.69415283203125,
+                    1073.42822265625,
+                    1786.79443359375,
+                    1220.42724609375
+                ]
+            },
+            {
+                "cls_id": 0,
+                "label": "paragraph_title",
+                "score": 0.7110263109207153,
+                "coordinate": [
+                    432.5125732421875,
+                    132.74282836914062,
+                    1560.31494140625,
+                    242.73455810546875
+                ]
+            }
+        ]
+    },
+    "overall_ocr_res": {
+        "input_path": null,
+        "page_index": null,
+        "model_settings": {
+            "use_doc_preprocessor": false,
+            "use_textline_orientation": false
+        },
+        "dt_polys": [
+            [
+                [
+                    424,
+                    123
+                ],
+                [
+                    1575,
+                    139
+                ],
+                [
+                    1573,
+                    262
+                ],
+                [
+                    422,
+                    246
+                ]
+            ],
+            [
+                [
+                    182,
+                    339
+                ],
+                [
+                    1649,
+                    349
+                ],
+                [
+                    1649,
+                    443
+                ],
+                [
+                    181,
+                    433
+                ]
+            ],
+            [
+                [
+                    186,
+                    433
+                ],
+                [
+                    1678,
+                    430
+                ],
+                [
+                    1678,
+                    521
+                ],
+                [
+                    187,
+                    524
+                ]
+            ],
+            [
+                [
+                    193,
+                    534
+                ],
+                [
+                    439,
+                    534
+                ],
+                [
+                    439,
+                    585
+                ],
+                [
+                    193,
+                    585
+                ]
+            ],
+            [
+                [
+                    189,
+                    715
+                ],
+                [
+                    1813,
+                    712
+                ],
+                [
+                    1814,
+                    794
+                ],
+                [
+                    190,
+                    797
+                ]
+            ],
+            [
+                [
+                    184,
+                    792
+                ],
+                [
+                    1781,
+                    792
+                ],
+                [
+                    1781,
+                    872
+                ],
+                [
+                    184,
+                    872
+                ]
+            ],
+            [
+                [
+                    185,
+                    874
+                ],
+                [
+                    1294,
+                    878
+                ],
+                [
+                    1294,
+                    959
+                ],
+                [
+                    184,
+                    954
+                ]
+            ],
+            [
+                [
+                    186,
+                    1067
+                ],
+                [
+                    1799,
+                    1074
+                ],
+                [
+                    1798,
+                    1158
+                ],
+                [
+                    185,
+                    1151
+                ]
+            ],
+            [
+                [
+                    185,
+                    1154
+                ],
+                [
+                    384,
+                    1157
+                ],
+                [
+                    383,
+                    1233
+                ],
+                [
+                    183,
+                    1229
+                ]
+            ]
+        ],
+        "text_det_params": {
+            "limit_side_len": 736,
+            "limit_type": "min",
+            "thresh": 0.3,
+            "max_side_limit": 4000,
+            "box_thresh": 0.6,
+            "unclip_ratio": 1.5
+        },
+        "text_type": "general",
+        "textline_orientation_angles": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+        ],
+        "text_rec_score_thresh": 0.0,
+        "return_word_box": false,
+        "rec_texts": [
+            "Info and appointments",
+            "Write me (anna.belladelli@univr.it) for any",
+            "questions/problems/doubts concerning the",
+            "course.",
+            "Upon request, I will receive students BEFORE or",
+            "AFTER class. Write me an email in advance and",
+            "we will arrange an appointment.",
+            "I will also circulate the course material in digital",
+            "form."
+        ],
+        "rec_scores": [
+            0.9840470552444458,
+            0.9665477871894836,
+            0.9930680990219116,
+            0.9986141920089722,
+            0.9639862775802612,
+            0.965187132358551,
+            0.9870598912239075,
+            0.9660893082618713,
+            0.9993278384208679
+        ],
+        "rec_polys": [
+            [
+                [
+                    424,
+                    123
+                ],
+                [
+                    1575,
+                    139
+                ],
+                [
+                    1573,
+                    262
+                ],
+                [
+                    422,
+                    246
+                ]
+            ],
+            [
+                [
+                    182,
+                    339
+                ],
+                [
+                    1649,
+                    349
+                ],
+                [
+                    1649,
+                    443
+                ],
+                [
+                    181,
+                    433
+                ]
+            ],
+            [
+                [
+                    186,
+                    433
+                ],
+                [
+                    1678,
+                    430
+                ],
+                [
+                    1678,
+                    521
+                ],
+                [
+                    187,
+                    524
+                ]
+            ],
+            [
+                [
+                    193,
+                    534
+                ],
+                [
+                    439,
+                    534
+                ],
+                [
+                    439,
+                    585
+                ],
+                [
+                    193,
+                    585
+                ]
+            ],
+            [
+                [
+                    189,
+                    715
+                ],
+                [
+                    1813,
+                    712
+                ],
+                [
+                    1814,
+                    794
+                ],
+                [
+                    190,
+                    797
+                ]
+            ],
+            [
+                [
+                    184,
+                    792
+                ],
+                [
+                    1781,
+                    792
+                ],
+                [
+                    1781,
+                    872
+                ],
+                [
+                    184,
+                    872
+                ]
+            ],
+            [
+                [
+                    185,
+                    874
+                ],
+                [
+                    1294,
+                    878
+                ],
+                [
+                    1294,
+                    959
+                ],
+                [
+                    184,
+                    954
+                ]
+            ],
+            [
+                [
+                    186,
+                    1067
+                ],
+                [
+                    1799,
+                    1074
+                ],
+                [
+                    1798,
+                    1158
+                ],
+                [
+                    185,
+                    1151
+                ]
+            ],
+            [
+                [
+                    185,
+                    1154
+                ],
+                [
+                    384,
+                    1157
+                ],
+                [
+                    383,
+                    1233
+                ],
+                [
+                    183,
+                    1229
+                ]
+            ]
+        ],
+        "rec_boxes": [
+            [
+                422,
+                123,
+                1575,
+                262
+            ],
+            [
+                181,
+                339,
+                1649,
+                443
+            ],
+            [
+                186,
+                430,
+                1678,
+                524
+            ],
+            [
+                193,
+                534,
+                439,
+                585
+            ],
+            [
+                189,
+                712,
+                1814,
+                797
+            ],
+            [
+                184,
+                792,
+                1781,
+                872
+            ],
+            [
+                184,
+                874,
+                1294,
+                959
+            ],
+            [
+                185,
+                1067,
+                1799,
+                1158
+            ],
+            [
+                183,
+                1154,
+                384,
+                1233
+            ]
+        ]
+    }
+}
